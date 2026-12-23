@@ -1,0 +1,19 @@
+﻿# 个人学习数据（进度 / 日志 / 备份 / 照片），不要提交
+app/data/
+*.log
+
+# 开发过程产物
+_backup/
+_dev/
+shots/
+__pycache__/
+*.pyc
+.tmp/
+
+# 体积较大的第三方词典数据（构建时可自行下载）
+ecdict.csv
+ipa_en_US.txt
+ipa_en_UK.txt
+
+# 设计稿备份
+design/*.bak.html

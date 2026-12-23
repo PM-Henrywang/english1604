@@ -1,0 +1,11230 @@
+[
+ {
+  "word": "a",
+  "phonetic": "/ə, eɪ(ən)/",
+  "pos": "art.",
+  "gloss": "一（个、件……）",
+  "src": "中考词表"
+ },
+ {
+  "word": "a.m.",
+  "phonetic": "/ˌeɪ ˈem/",
+  "pos": "abbr.",
+  "gloss": "上午，午前（ante meridiem）",
+  "src": "人工校对"
+ },
+ {
+  "word": "ability",
+  "phonetic": "/əˈbɪlɪtɪ/",
+  "pos": "n.",
+  "gloss": "能力;才能",
+  "src": "中考词表"
+ },
+ {
+  "word": "able",
+  "phonetic": "/ˈeɪb(ə)l/",
+  "pos": "adj.",
+  "gloss": "能够;有能力的",
+  "src": "中考词表"
+ },
+ {
+  "word": "about",
+  "phonetic": "/əˈbaʊt/",
+  "pos": "adv. & prep.",
+  "gloss": "大约;到处;四处；关于;在各处;四处",
+  "src": "中考词表"
+ },
+ {
+  "word": "above",
+  "phonetic": "/əˈbʌv/",
+  "pos": "prep. & adj. & adv.",
+  "gloss": "在…上面；上面的；在…之上",
+  "src": "中考词表"
+ },
+ {
+  "word": "abroad",
+  "phonetic": "/əˈbrɔːd/",
+  "pos": "adv.",
+  "gloss": "到（在）国外",
+  "src": "中考词表"
+ },
+ {
+  "word": "absent",
+  "phonetic": "/ˈæbsənt/",
+  "pos": "adj. & prep.",
+  "gloss": "缺勤的，缺席的；<美，正式>缺乏，没有",
+  "src": "有道词典"
+ },
+ {
+  "word": "accept",
+  "phonetic": "/əkˈsept/",
+  "pos": "vt.",
+  "gloss": "接受",
+  "src": "中考词表"
+ },
+ {
+  "word": "accident",
+  "phonetic": "/ˈæksɪdənt/",
+  "pos": "n.",
+  "gloss": "事故,意外",
+  "src": "中考词表"
+ },
+ {
+  "word": "according",
+  "phonetic": "/əˈkɔːdɪŋ/",
+  "pos": "prep. & conj.",
+  "gloss": "按照，根据，依照（according to，后接名词或名词短语）；根据，取决于（according as，后接从句）",
+  "src": "有道词典"
+ },
+ {
+  "word": "account",
+  "phonetic": "/əˈkaʊnt/",
+  "pos": "n. & v.",
+  "gloss": "账户，户头；把……视作，认为",
+  "src": "有道词典"
+ },
+ {
+  "word": "ache",
+  "phonetic": "/eɪk/",
+  "pos": "v. & n.",
+  "gloss": "（隐隐地、持续地）疼痛；（身体某部位的）疼痛",
+  "src": "有道词典"
+ },
+ {
+  "word": "achieve",
+  "phonetic": "/əˈtʃiːv/",
+  "pos": "v.",
+  "gloss": "（经努力）达到，取得，实现",
+  "src": "有道词典"
+ },
+ {
+  "word": "across",
+  "phonetic": "/əˈkrɔs/",
+  "pos": "adv.",
+  "gloss": "横过;穿过;另一边,在对面",
+  "src": "中考词表"
+ },
+ {
+  "word": "act",
+  "phonetic": "/ækt/",
+  "pos": "n. & v.",
+  "gloss": "法令，条例；行动,（戏）表演,扮演（角色）",
+  "src": "中考词表"
+ },
+ {
+  "word": "action",
+  "phonetic": "/ˈækʃ(ə)n/",
+  "pos": "n.",
+  "gloss": "行动,行为,举动",
+  "src": "中考词表"
+ },
+ {
+  "word": "active",
+  "phonetic": "/ˈæktɪv/",
+  "pos": "adj.",
+  "gloss": "积极的，主动的",
+  "src": "中考词表"
+ },
+ {
+  "word": "activity",
+  "phonetic": "/ækˈtɪvɪtɪ/",
+  "pos": "n.",
+  "gloss": "活动",
+  "src": "中考词表"
+ },
+ {
+  "word": "actor",
+  "phonetic": "/ˈæktə(r)/",
+  "pos": "n.",
+  "gloss": "演员",
+  "src": "有道词典"
+ },
+ {
+  "word": "actress",
+  "phonetic": "/ˈæktrəs/",
+  "pos": "n.",
+  "gloss": "女演员",
+  "src": "有道词典"
+ },
+ {
+  "word": "actually",
+  "phonetic": "/ˈæktʃuəli/",
+  "pos": "adv.",
+  "gloss": "实际上，事实上",
+  "src": "有道词典"
+ },
+ {
+  "word": "ad",
+  "phonetic": "/æd/",
+  "pos": "n. & abbr.",
+  "gloss": "广告；优势（advantage）",
+  "src": "有道词典"
+ },
+ {
+  "word": "add",
+  "phonetic": "/æd/",
+  "pos": "v. & abbr.",
+  "gloss": "添加，掺入；注意力缺陷障碍，多动症（ADD）",
+  "src": "有道词典"
+ },
+ {
+  "word": "address",
+  "phonetic": "/əˈdres/",
+  "pos": "n. & v.",
+  "gloss": "地址，住址；演说，演讲",
+  "src": "有道词典"
+ },
+ {
+  "word": "admire",
+  "phonetic": "/ədˈmaɪə(r)/",
+  "pos": "v.",
+  "gloss": "钦佩，仰慕",
+  "src": "有道词典"
+ },
+ {
+  "word": "adult",
+  "phonetic": "/ˈædʌlt; əˈdʌlt/",
+  "pos": "n. & adj.",
+  "gloss": "成年人或动物；成年的，发育成熟的",
+  "src": "有道词典"
+ },
+ {
+  "word": "advantage",
+  "phonetic": "/ədˈvɑːntɪdʒ/",
+  "pos": "n.",
+  "gloss": "优点；好处,有利条件",
+  "src": "中考词表"
+ },
+ {
+  "word": "advice",
+  "phonetic": "/ədˈvaɪs/",
+  "pos": "n.",
+  "gloss": "忠告，劝告，建议",
+  "src": "中考词表"
+ },
+ {
+  "word": "advise",
+  "phonetic": "/ədˈvaɪz/",
+  "pos": "v.",
+  "gloss": "通知，告知",
+  "src": "有道词典"
+ },
+ {
+  "word": "afford",
+  "phonetic": "/əˈfɔːd/",
+  "pos": "vt.",
+  "gloss": "负担得起（…的费用）；抽得出（时间）；提供",
+  "src": "中考词表"
+ },
+ {
+  "word": "afraid",
+  "phonetic": "/əˈfreɪd/",
+  "pos": "adj.",
+  "gloss": "害怕的；担心",
+  "src": "中考词表"
+ },
+ {
+  "word": "after",
+  "phonetic": "/ˈɑːftə(r)/",
+  "pos": "adv. & prep. & conj.",
+  "gloss": "在后；后来；在…之后；在…以后",
+  "src": "中考词表"
+ },
+ {
+  "word": "afternoon",
+  "phonetic": "/ɑːftəˈnuːn/",
+  "pos": "n.",
+  "gloss": "下午，午后",
+  "src": "中考词表"
+ },
+ {
+  "word": "again",
+  "phonetic": "/əˈɡeɪn/",
+  "pos": "adv.",
+  "gloss": "再一次；再，又",
+  "src": "中考词表"
+ },
+ {
+  "word": "against",
+  "phonetic": "/əˈɡeɪnst/",
+  "pos": "prep.",
+  "gloss": "对着,反对,倚靠",
+  "src": "中考词表"
+ },
+ {
+  "word": "age",
+  "phonetic": "/eɪdʒ/",
+  "pos": "n.",
+  "gloss": "年龄；时代",
+  "src": "中考词表"
+ },
+ {
+  "word": "ago",
+  "phonetic": "/əˈɡəʊ/",
+  "pos": "adv.",
+  "gloss": "以前",
+  "src": "中考词表"
+ },
+ {
+  "word": "agree",
+  "phonetic": "/əˈɡriː/",
+  "pos": "v.",
+  "gloss": "同意",
+  "src": "中考词表"
+ },
+ {
+  "word": "ahead",
+  "phonetic": "/əˈhed/",
+  "pos": "adv. & adj.",
+  "gloss": "在前面，朝前面；在前的，提前的",
+  "src": "有道词典"
+ },
+ {
+  "word": "AI",
+  "phonetic": "/ˌeɪ ˈaɪ/",
+  "pos": "abbr. & n.",
+  "gloss": "人工智能（Artificial Intelligence）",
+  "src": "人工校对"
+ },
+ {
+  "word": "aid",
+  "phonetic": "/eɪd/",
+  "pos": "n. & v.",
+  "gloss": "帮助；帮助，援助",
+  "src": "有道词典"
+ },
+ {
+  "word": "aim",
+  "phonetic": "/eɪm/",
+  "pos": "n. & v.",
+  "gloss": "目标，目的；瞄准，对准",
+  "src": "有道词典"
+ },
+ {
+  "word": "air",
+  "phonetic": "/eə(r)/",
+  "pos": "n.",
+  "gloss": "空气；大气",
+  "src": "中考词表"
+ },
+ {
+  "word": "airport",
+  "phonetic": "/ˈeəpɔːt/",
+  "pos": "n.",
+  "gloss": "航空站,飞机场",
+  "src": "中考词表"
+ },
+ {
+  "word": "alarm",
+  "phonetic": "/əˈlɑːm/",
+  "pos": "n. & v.",
+  "gloss": "警报；使不安，使恐慌",
+  "src": "有道词典"
+ },
+ {
+  "word": "alive",
+  "phonetic": "/əˈlaɪv/",
+  "pos": "adj.",
+  "gloss": "活着的，存在的",
+  "src": "中考词表"
+ },
+ {
+  "word": "all",
+  "phonetic": "/ɔːl/",
+  "pos": "adv. & adj. & pron.",
+  "gloss": "全部地；全（部）;所有的;总;整；全部;全体",
+  "src": "中考词表"
+ },
+ {
+  "word": "allow",
+  "phonetic": "/əˈlaʊ/",
+  "pos": "vt.",
+  "gloss": "允许，准许",
+  "src": "中考词表"
+ },
+ {
+  "word": "almost",
+  "phonetic": "/ˈɔːlməʊst/",
+  "pos": "adv.",
+  "gloss": "几乎，差不多",
+  "src": "中考词表"
+ },
+ {
+  "word": "alone",
+  "phonetic": "/əˈləʊn/",
+  "pos": "adj.",
+  "gloss": "单独的，孤独的",
+  "src": "中考词表"
+ },
+ {
+  "word": "along",
+  "phonetic": "/əˈlɔŋ; (US) əˈlɔŋ/",
+  "pos": "adv. & prep.",
+  "gloss": "向前；和…一起；一同；沿着",
+  "src": "中考词表"
+ },
+ {
+  "word": "aloud",
+  "phonetic": "/əˈlaʊd/",
+  "pos": "adv.",
+  "gloss": "大声地，出声地",
+  "src": "有道词典"
+ },
+ {
+  "word": "already",
+  "phonetic": "/ɔːlˈredɪ/",
+  "pos": "adv.",
+  "gloss": "已经",
+  "src": "中考词表"
+ },
+ {
+  "word": "also",
+  "phonetic": "/ˈɔːlsəʊ/",
+  "pos": "adv.",
+  "gloss": "也",
+  "src": "中考词表"
+ },
+ {
+  "word": "although",
+  "phonetic": "/ɔːlˈðəʊ/",
+  "pos": "conj.",
+  "gloss": "虽然，尽管",
+  "src": "中考词表"
+ },
+ {
+  "word": "always",
+  "phonetic": "/ˈɔːlweɪz/",
+  "pos": "adv.",
+  "gloss": "总是；一直；永远",
+  "src": "中考词表"
+ },
+ {
+  "word": "amazing",
+  "phonetic": "/əˈmeɪzɪŋ/",
+  "pos": "adj.",
+  "gloss": "惊叹的;震惊的;令人惊讶的",
+  "src": "中考词表"
+ },
+ {
+  "word": "among",
+  "phonetic": "/əˈmʌŋ/",
+  "pos": "prep.",
+  "gloss": "在…中间；在（三个以上）之间",
+  "src": "中考词表"
+ },
+ {
+  "word": "an",
+  "phonetic": "/æn; ən/",
+  "pos": "art.",
+  "gloss": "det. 一个（用于元音前）；一（在元音音素前）",
+  "src": "有道词典"
+ },
+ {
+  "word": "ancient",
+  "phonetic": "/ˈeɪnʃənt/",
+  "pos": "adj. & n.",
+  "gloss": "古代的，远古的；（尤指埃及、希腊和罗马的）古代人",
+  "src": "有道词典"
+ },
+ {
+  "word": "and",
+  "phonetic": "/ənd, ænd/",
+  "pos": "conj.",
+  "gloss": "和；又",
+  "src": "中考词表"
+ },
+ {
+  "word": "angry",
+  "phonetic": "/ˈænɡrɪ/",
+  "pos": "adj.",
+  "gloss": "生气的，愤怒的",
+  "src": "中考词表"
+ },
+ {
+  "word": "animal",
+  "phonetic": "/ˈænɪm(ə)l/",
+  "pos": "n.",
+  "gloss": "动物",
+  "src": "中考词表"
+ },
+ {
+  "word": "another",
+  "phonetic": "/əˈnʌðə(r)/",
+  "pos": "adj. & pron.",
+  "gloss": "再一；另一；别的；另一个",
+  "src": "中考词表"
+ },
+ {
+  "word": "answer",
+  "phonetic": "/ˈɑːnsə(r); (US) ˈænsər/",
+  "pos": "n. & v.",
+  "gloss": "回答,答复;答案；回答,答复;（作出）答案",
+  "src": "中考词表"
+ },
+ {
+  "word": "ant",
+  "phonetic": "/ænt/",
+  "pos": "n.",
+  "gloss": "蚂蚁",
+  "src": "人工校对"
+ },
+ {
+  "word": "any",
+  "phonetic": "/ˈenɪ/",
+  "pos": "pron.",
+  "gloss": "任何的;（用于疑问句、否定句）一些；什么",
+  "src": "中考词表"
+ },
+ {
+  "word": "anybody",
+  "phonetic": "/ˈenibɒdi/",
+  "pos": "pron. & n.",
+  "gloss": "任何人，随便哪一个人；重要人物（常用于否定或疑问）",
+  "src": "有道词典"
+ },
+ {
+  "word": "anyone",
+  "phonetic": "/ˈenɪwʌn/",
+  "pos": "pron.",
+  "gloss": "任何人，无论谁",
+  "src": "中考词表"
+ },
+ {
+  "word": "anything",
+  "phonetic": "/ˈenɪθɪŋ/",
+  "pos": "pron.",
+  "gloss": "什么事（物）；任何事（物）",
+  "src": "中考词表"
+ },
+ {
+  "word": "anyway",
+  "phonetic": "/ˈeniweɪ/",
+  "pos": "adv.",
+  "gloss": "不管怎样，无论如何",
+  "src": "有道词典"
+ },
+ {
+  "word": "anywhere",
+  "phonetic": "/ˈenɪweə(r)/",
+  "pos": "adv.",
+  "gloss": "任何地方",
+  "src": "中考词表"
+ },
+ {
+  "word": "apartment",
+  "phonetic": "/əˈpɑːtmənt/",
+  "pos": "n.",
+  "gloss": "公寓套房",
+  "src": "有道词典"
+ },
+ {
+  "word": "app",
+  "phonetic": "/æp/",
+  "pos": "abbr.",
+  "gloss": "（计算机）应用程序，应用软件",
+  "src": "有道词典"
+ },
+ {
+  "word": "appear",
+  "phonetic": "/əˈpɪə(r)/",
+  "pos": "v.",
+  "gloss": "出现，呈现",
+  "src": "有道词典"
+ },
+ {
+  "word": "apple",
+  "phonetic": "/ˈæp(ə)l/",
+  "pos": "n.",
+  "gloss": "苹果",
+  "src": "中考词表"
+ },
+ {
+  "word": "area",
+  "phonetic": "/ˈeərɪə/",
+  "pos": "n.",
+  "gloss": "面积；地域，区域；范围，领域",
+  "src": "中考词表"
+ },
+ {
+  "word": "argue",
+  "phonetic": "/ˈɑːɡjuː/",
+  "pos": "v.",
+  "gloss": "主张，认为",
+  "src": "有道词典"
+ },
+ {
+  "word": "arm",
+  "phonetic": "/ɑːm/",
+  "pos": "n.",
+  "gloss": "臂,支架,（美）武器,武力",
+  "src": "中考词表"
+ },
+ {
+  "word": "army",
+  "phonetic": "/ˈɑːmɪ/",
+  "pos": "n.",
+  "gloss": "军队",
+  "src": "中考词表"
+ },
+ {
+  "word": "around",
+  "phonetic": "/əˈraʊnd/",
+  "pos": "adv. & prep.",
+  "gloss": "在周围；在附近；在…周围；大约",
+  "src": "中考词表"
+ },
+ {
+  "word": "arrive",
+  "phonetic": "/əˈraɪv/",
+  "pos": "vi.",
+  "gloss": "到达；达到",
+  "src": "中考词表"
+ },
+ {
+  "word": "art",
+  "phonetic": "/ɑːt/",
+  "pos": "n.",
+  "gloss": "艺术，美术；技艺",
+  "src": "中考词表"
+ },
+ {
+  "word": "article",
+  "phonetic": "/ˈɑːtɪk(ə)l/",
+  "pos": "n.",
+  "gloss": "文章;物品;冠词",
+  "src": "中考词表"
+ },
+ {
+  "word": "artist",
+  "phonetic": "/ˈɑːtɪst/",
+  "pos": "n.",
+  "gloss": "艺术家,美术家",
+  "src": "中考词表"
+ },
+ {
+  "word": "as",
+  "phonetic": "/əz, æz/",
+  "pos": "adv. & conj. & prep.",
+  "gloss": "像…一样;当…时；如同；因为；作为，当做",
+  "src": "中考词表"
+ },
+ {
+  "word": "ask",
+  "phonetic": "/ɑːsk/",
+  "pos": "v.",
+  "gloss": "问；请求，要求；邀请",
+  "src": "中考词表"
+ },
+ {
+  "word": "asleep",
+  "phonetic": "/əˈsliːp/",
+  "pos": "adj.",
+  "gloss": "睡着的，熟睡",
+  "src": "中考词表"
+ },
+ {
+  "word": "astronaut",
+  "phonetic": "/ˈæstrənɔːt/",
+  "pos": "n.",
+  "gloss": "宇航员，太空人",
+  "src": "有道词典"
+ },
+ {
+  "word": "at",
+  "phonetic": "/æt/",
+  "pos": "prep.",
+  "gloss": "在（几点钟）;在（某处）",
+  "src": "中考词表"
+ },
+ {
+  "word": "athlete",
+  "phonetic": "/ˈæθliːt/",
+  "pos": "n.",
+  "gloss": "运动员，体育健将",
+  "src": "有道词典"
+ },
+ {
+  "word": "attack",
+  "phonetic": "/əˈtæk/",
+  "pos": "n.",
+  "gloss": "攻击，袭击",
+  "src": "中考词表"
+ },
+ {
+  "word": "attend",
+  "phonetic": "/əˈtend/",
+  "pos": "v.",
+  "gloss": "看护，照料，服侍；出席，参加",
+  "src": "中考词表"
+ },
+ {
+  "word": "attention",
+  "phonetic": "/əˈtenʃ(ə)n/",
+  "pos": "n.",
+  "gloss": "注意，关心",
+  "src": "中考词表"
+ },
+ {
+  "word": "aunt",
+  "phonetic": "/ɑːnt; (US) ænt/",
+  "pos": "n.",
+  "gloss": "伯母；舅母；婶；姑",
+  "src": "中考词表"
+ },
+ {
+  "word": "autumn",
+  "phonetic": "/ˈɔːtəm/",
+  "pos": "n.",
+  "gloss": "秋天，秋季",
+  "src": "中考词表"
+ },
+ {
+  "word": "average",
+  "phonetic": "/ˈævərɪdʒ/",
+  "pos": "n. & adj.",
+  "gloss": "平均水平，一般标准；普通的，平常的",
+  "src": "有道词典"
+ },
+ {
+  "word": "avoid",
+  "phonetic": "/əˈvɔɪd/",
+  "pos": "v.",
+  "gloss": "避免，防止",
+  "src": "有道词典"
+ },
+ {
+  "word": "awake",
+  "phonetic": "/əˈweɪk/",
+  "pos": "v. & adj.",
+  "gloss": "唤醒；醒着的",
+  "src": "中考词表"
+ },
+ {
+  "word": "award",
+  "phonetic": "/əˈwɔːd/",
+  "pos": "n. & v.",
+  "gloss": "奖，奖品；授予，颁发",
+  "src": "有道词典"
+ },
+ {
+  "word": "aware",
+  "phonetic": "/əˈweə(r)/",
+  "pos": "adj.",
+  "gloss": "知道的，明白的",
+  "src": "有道词典"
+ },
+ {
+  "word": "away",
+  "phonetic": "/əˈweɪ/",
+  "pos": "adv.",
+  "gloss": "离开；远离",
+  "src": "中考词表"
+ },
+ {
+  "word": "awful",
+  "phonetic": "/ɔːfu:l/",
+  "pos": "adj.",
+  "gloss": "极坏的、极讨厌的、糟糕的、可怕的",
+  "src": "中考词表"
+ },
+ {
+  "word": "baby",
+  "phonetic": "/ˈbeɪbɪ/",
+  "pos": "n.",
+  "gloss": "婴儿",
+  "src": "中考词表"
+ },
+ {
+  "word": "back",
+  "phonetic": "/bæk/",
+  "pos": "adv. & adj. & n.",
+  "gloss": "回（原处）；向后；后面的；背后，后部",
+  "src": "中考词表"
+ },
+ {
+  "word": "background",
+  "phonetic": "/ˈbækɡraʊnd/",
+  "pos": "n. & adj.",
+  "gloss": "出身背景，学历，经历；背景的，事先的",
+  "src": "有道词典"
+ },
+ {
+  "word": "bad",
+  "phonetic": "/bæd/",
+  "pos": "adj.",
+  "gloss": "坏的；有害的，不利的；严重的",
+  "src": "中考词表"
+ },
+ {
+  "word": "badminton",
+  "phonetic": "/ˈbædmɪntən/",
+  "pos": "n.",
+  "gloss": "羽毛球",
+  "src": "有道词典"
+ },
+ {
+  "word": "bag",
+  "phonetic": "/bæɡ/",
+  "pos": "n. & v.",
+  "gloss": "袋，包；把……装进袋子",
+  "src": "有道词典"
+ },
+ {
+  "word": "balance",
+  "phonetic": "/ˈbæləns/",
+  "pos": "n. & v.",
+  "gloss": "平衡，均衡，均势；保持平衡",
+  "src": "有道词典"
+ },
+ {
+  "word": "ball",
+  "phonetic": "/bɔːl/",
+  "pos": "n.",
+  "gloss": "球；舞会",
+  "src": "中考词表"
+ },
+ {
+  "word": "balloon",
+  "phonetic": "/bəˈluːn/",
+  "pos": "n.",
+  "gloss": "气球",
+  "src": "中考词表"
+ },
+ {
+  "word": "bamboo",
+  "phonetic": "/bæmˈbuː/",
+  "pos": "n.",
+  "gloss": "竹子",
+  "src": "中考词表"
+ },
+ {
+  "word": "banana",
+  "phonetic": "/bəˈnɑːnə; (US) bəˈnænə/",
+  "pos": "n.",
+  "gloss": "香蕉",
+  "src": "中考词表"
+ },
+ {
+  "word": "band",
+  "phonetic": "/bænd/",
+  "pos": "n.",
+  "gloss": "乐队,波段,一伙,一帮,带(状物)",
+  "src": "中考词表"
+ },
+ {
+  "word": "bank",
+  "phonetic": "/bæŋk/",
+  "pos": "n.",
+  "gloss": "（河海湖的）岸，堤, 银行",
+  "src": "中考词表"
+ },
+ {
+  "word": "baseball",
+  "phonetic": "/ˈbeɪsbɔːl/",
+  "pos": "n.",
+  "gloss": "棒球",
+  "src": "中考词表"
+ },
+ {
+  "word": "basic",
+  "phonetic": "/ˈbeɪsɪk/",
+  "pos": "adj. & n.",
+  "gloss": "最重要的，基本的；基本要素，基本原则",
+  "src": "有道词典"
+ },
+ {
+  "word": "basket",
+  "phonetic": "/ˈbɑːskɪt; (US) ˈbæskɪt/",
+  "pos": "n.",
+  "gloss": "篮子",
+  "src": "中考词表"
+ },
+ {
+  "word": "basketball",
+  "phonetic": "/ˈbɑːskɪtbɔːl/",
+  "pos": "n.",
+  "gloss": "篮球",
+  "src": "中考词表"
+ },
+ {
+  "word": "bat",
+  "phonetic": "/bæt/",
+  "pos": "n. & v.",
+  "gloss": "球棒，球拍；用球板（棒）击球",
+  "src": "有道词典"
+ },
+ {
+  "word": "bath",
+  "phonetic": "/bɑːθ; (US) bæθ/",
+  "pos": "n.",
+  "gloss": "洗澡；浴室；澡盆",
+  "src": "中考词表"
+ },
+ {
+  "word": "bathroom",
+  "phonetic": "/ˈbɑːθruːm; ˈbɑːθrʊm/",
+  "pos": "n.",
+  "gloss": "浴室，盥洗室",
+  "src": "有道词典"
+ },
+ {
+  "word": "be",
+  "phonetic": "/biː/",
+  "pos": "v.",
+  "gloss": "是 (am, is, are, was, were, being, been)；成为",
+  "src": "中考词表"
+ },
+ {
+  "word": "beach",
+  "phonetic": "/biːtʃ/",
+  "pos": "n.",
+  "gloss": "海滨，海滩",
+  "src": "中考词表"
+ },
+ {
+  "word": "bean",
+  "phonetic": "/biːn/",
+  "pos": "n. & v.",
+  "gloss": "豆，菜豆，豆科植物；（用某物）击中（某人）头部",
+  "src": "有道词典"
+ },
+ {
+  "word": "bear",
+  "phonetic": "/beə(r)/",
+  "pos": "v. & n.",
+  "gloss": "承受，负担，承担；忍受；容忍；熊",
+  "src": "中考词表"
+ },
+ {
+  "word": "beat",
+  "phonetic": "/biːt/",
+  "pos": "v. & n.",
+  "gloss": "敲打；跳动；打赢；（音乐）节拍",
+  "src": "中考词表"
+ },
+ {
+  "word": "beautiful",
+  "phonetic": "/ˈbjuːtɪf(ə)l/",
+  "pos": "adj.",
+  "gloss": "美，美丽，美观的",
+  "src": "中考词表"
+ },
+ {
+  "word": "because",
+  "phonetic": "/bɪˈkɔz; (US) bɪˈkɔːz/",
+  "pos": "conj.",
+  "gloss": "因为",
+  "src": "中考词表"
+ },
+ {
+  "word": "become",
+  "phonetic": "/bɪˈkʌm/",
+  "pos": "v.",
+  "gloss": "变得；成为",
+  "src": "中考词表"
+ },
+ {
+  "word": "bed",
+  "phonetic": "/bed/",
+  "pos": "n.",
+  "gloss": "床",
+  "src": "中考词表"
+ },
+ {
+  "word": "bedroom",
+  "phonetic": "/ˈbedruːm/",
+  "pos": "n.",
+  "gloss": "寝室，卧室",
+  "src": "中考词表"
+ },
+ {
+  "word": "bee",
+  "phonetic": "/biː/",
+  "pos": "n.",
+  "gloss": "蜜蜂",
+  "src": "中考词表"
+ },
+ {
+  "word": "beef",
+  "phonetic": "/biːf/",
+  "pos": "n.",
+  "gloss": "牛肉",
+  "src": "中考词表"
+ },
+ {
+  "word": "before",
+  "phonetic": "/bɪˈfɔː(r)/",
+  "pos": "prep. & adv. & conj.",
+  "gloss": "在…以前；在…前面；以前；在…之前",
+  "src": "中考词表"
+ },
+ {
+  "word": "begin",
+  "phonetic": "/bɪˈɡɪn/",
+  "pos": "",
+  "gloss": " v. 开始,着手",
+  "src": "中考词表"
+ },
+ {
+  "word": "behave",
+  "phonetic": "/bɪˈheɪv/",
+  "pos": "v.",
+  "gloss": "行为，表现",
+  "src": "有道词典"
+ },
+ {
+  "word": "behind",
+  "phonetic": "/bɪˈhaɪnd/",
+  "pos": "prep. & adv.",
+  "gloss": "(表示位置)在…后面；在后面；向后",
+  "src": "中考词表"
+ },
+ {
+  "word": "believe",
+  "phonetic": "/bɪˈliːv/",
+  "pos": "v.",
+  "gloss": "相信，认为",
+  "src": "中考词表"
+ },
+ {
+  "word": "bell",
+  "phonetic": "/bel/",
+  "pos": "n.",
+  "gloss": "钟,铃;钟(铃)声;钟形物",
+  "src": "中考词表"
+ },
+ {
+  "word": "belong",
+  "phonetic": "/bɪˈlɒŋ/",
+  "pos": "v.",
+  "gloss": "应在……地方，应处于……状况",
+  "src": "有道词典"
+ },
+ {
+  "word": "below",
+  "phonetic": "/bɪˈləʊ/",
+  "pos": "prep.",
+  "gloss": "在…下面",
+  "src": "中考词表"
+ },
+ {
+  "word": "belt",
+  "phonetic": "/belt/",
+  "pos": "n. & v.",
+  "gloss": "腰带，皮带；用腰带系紧",
+  "src": "有道词典"
+ },
+ {
+  "word": "benefit",
+  "phonetic": "/ˈbenɪfɪt/",
+  "pos": "n. & v.",
+  "gloss": "好处，益处；对（某人）有用，使受益",
+  "src": "有道词典"
+ },
+ {
+  "word": "beside",
+  "phonetic": "/bɪˈsaɪd/",
+  "pos": "prep.",
+  "gloss": "在…旁边；靠近",
+  "src": "中考词表"
+ },
+ {
+  "word": "best",
+  "phonetic": "/best/",
+  "pos": "adj. & adv. & n.",
+  "gloss": "最好的,最好地,最；最好的（人或物）",
+  "src": "中考词表"
+ },
+ {
+  "word": "better",
+  "phonetic": "/ˈbetə(r)/",
+  "pos": "adj. & adv. & n.",
+  "gloss": "更好的,更好地；更,更多；较好的事物",
+  "src": "中考词表"
+ },
+ {
+  "word": "between",
+  "phonetic": "/bɪˈtwiːn/",
+  "pos": "prep.",
+  "gloss": "在（两者）之间；在…中间",
+  "src": "中考词表"
+ },
+ {
+  "word": "big",
+  "phonetic": "/bɪɡ/",
+  "pos": "adj.",
+  "gloss": "大的",
+  "src": "中考词表"
+ },
+ {
+  "word": "bike",
+  "phonetic": "/baɪk/",
+  "pos": "n.",
+  "gloss": "自行车",
+  "src": "中考词表"
+ },
+ {
+  "word": "bill",
+  "phonetic": "/bɪl/",
+  "pos": "n.",
+  "gloss": "账单；法案，议案；（美）钞票，纸币",
+  "src": "中考词表"
+ },
+ {
+  "word": "bin",
+  "phonetic": "/bɪn/",
+  "pos": "n. & v.",
+  "gloss": "垃圾桶；把……扔进垃圾箱",
+  "src": "有道词典"
+ },
+ {
+  "word": "biology",
+  "phonetic": "/baiɔlədʒɪ/",
+  "pos": "n.",
+  "gloss": "生物（学）",
+  "src": "中考词表"
+ },
+ {
+  "word": "bird",
+  "phonetic": "/bəːd/",
+  "pos": "n.",
+  "gloss": "鸟",
+  "src": "中考词表"
+ },
+ {
+  "word": "birth",
+  "phonetic": "/bəːθ/",
+  "pos": "n.",
+  "gloss": "出生；诞生",
+  "src": "中考词表"
+ },
+ {
+  "word": "birthday",
+  "phonetic": "/ˈbəːθdeɪ/",
+  "pos": "n.",
+  "gloss": "生日",
+  "src": "中考词表"
+ },
+ {
+  "word": "biscuit",
+  "phonetic": "/ˈbɪskɪt/",
+  "pos": "n.",
+  "gloss": "<英> 饼干，薄薄一片的甜饼",
+  "src": "有道词典"
+ },
+ {
+  "word": "bit",
+  "phonetic": "/bɪt/",
+  "pos": "n.",
+  "gloss": "一点，一些，少量的",
+  "src": "中考词表"
+ },
+ {
+  "word": "black",
+  "phonetic": "/blæk/",
+  "pos": "n. & adj.",
+  "gloss": "黑色；黑色的",
+  "src": "中考词表"
+ },
+ {
+  "word": "blackboard",
+  "phonetic": "/ˈblækbɔːd/",
+  "pos": "n.",
+  "gloss": "黑板",
+  "src": "中考词表"
+ },
+ {
+  "word": "bleed",
+  "phonetic": "/bliːd/",
+  "pos": "v. & n.",
+  "gloss": "流血，出血；流血，出血",
+  "src": "有道词典"
+ },
+ {
+  "word": "blind",
+  "phonetic": "/blaɪnd/",
+  "pos": "adj.",
+  "gloss": "瞎的",
+  "src": "中考词表"
+ },
+ {
+  "word": "block",
+  "phonetic": "/blɒk/",
+  "pos": "n. & v.",
+  "gloss": "大块，一块（木料、石头等）；阻塞，堵塞（道路、管道等）",
+  "src": "有道词典"
+ },
+ {
+  "word": "blood",
+  "phonetic": "/blʌd/",
+  "pos": "n. & v.",
+  "gloss": "血，血液；使取得初次经验",
+  "src": "有道词典"
+ },
+ {
+  "word": "blouse",
+  "phonetic": "/blaʊz; U.S. blaʊs/",
+  "pos": "n.",
+  "gloss": "宽罩衫；（妇女、儿童穿的）短上衣",
+  "src": "中考词表"
+ },
+ {
+  "word": "blow",
+  "phonetic": "/bləʊ/",
+  "pos": "v. & n.",
+  "gloss": "吹；刮风；吹气；击",
+  "src": "中考词表"
+ },
+ {
+  "word": "blue",
+  "phonetic": "/bluː/",
+  "pos": "n. & adj.",
+  "gloss": "蓝色；蓝色的；悲伤的；沮丧的",
+  "src": "中考词表"
+ },
+ {
+  "word": "board",
+  "phonetic": "/bɔːd/",
+  "pos": "n. & v.",
+  "gloss": "木板；布告牌;（政府的）部；上（船、火车、飞机）",
+  "src": "中考词表"
+ },
+ {
+  "word": "boat",
+  "phonetic": "/bəʊt/",
+  "pos": "n.",
+  "gloss": "小船，小舟",
+  "src": "中考词表"
+ },
+ {
+  "word": "body",
+  "phonetic": "/bɔːdi/",
+  "pos": "n.",
+  "gloss": "身体",
+  "src": "中考词表"
+ },
+ {
+  "word": "boil",
+  "phonetic": "/bɔɪl/",
+  "pos": "v. & n.",
+  "gloss": "（使）沸腾，煮沸，烧开；煮沸，沸腾",
+  "src": "有道词典"
+ },
+ {
+  "word": "book",
+  "phonetic": "/bʊk/",
+  "pos": "n. & v.",
+  "gloss": "书；本子；预定，定（房间、车票等）",
+  "src": "中考词表"
+ },
+ {
+  "word": "boring",
+  "phonetic": "/`bɔrɪŋ/",
+  "pos": "adj.",
+  "gloss": "乏味的，无聊的",
+  "src": "中考词表"
+ },
+ {
+  "word": "born",
+  "phonetic": "/bɔːn/",
+  "pos": "adj.",
+  "gloss": "出生的",
+  "src": "中考词表"
+ },
+ {
+  "word": "borrow",
+  "phonetic": "/ˈbɔrəʊ/",
+  "pos": "v.",
+  "gloss": "（向别人）借用；借",
+  "src": "中考词表"
+ },
+ {
+  "word": "boss",
+  "phonetic": "/bɒs/",
+  "pos": "n. & v.",
+  "gloss": "上司，领导，领班；发号施令，对……颐指气使",
+  "src": "有道词典"
+ },
+ {
+  "word": "both",
+  "phonetic": "/bəʊθ/",
+  "pos": "adj. & pron.",
+  "gloss": "两；双；两者；双方",
+  "src": "中考词表"
+ },
+ {
+  "word": "bottle",
+  "phonetic": "/ˈbɔt(ə)l/",
+  "pos": "n.",
+  "gloss": "瓶子",
+  "src": "中考词表"
+ },
+ {
+  "word": "bottom",
+  "phonetic": "/ˈbɔtəm/",
+  "pos": "n.",
+  "gloss": "底部；底",
+  "src": "中考词表"
+ },
+ {
+  "word": "bowl",
+  "phonetic": "/bəʊl/",
+  "pos": "n.",
+  "gloss": "碗",
+  "src": "中考词表"
+ },
+ {
+  "word": "box",
+  "phonetic": "/bɔks/",
+  "pos": "n.",
+  "gloss": "盒子，箱子",
+  "src": "中考词表"
+ },
+ {
+  "word": "boy",
+  "phonetic": "/bɔɪ/",
+  "pos": "n.",
+  "gloss": "男孩",
+  "src": "中考词表"
+ },
+ {
+  "word": "brain",
+  "phonetic": "/breɪn/",
+  "pos": "n.",
+  "gloss": "脑（子）",
+  "src": "中考词表"
+ },
+ {
+  "word": "brave",
+  "phonetic": "/breɪv/",
+  "pos": "adj. & v.",
+  "gloss": "勇敢的，无畏的；勇敢面对",
+  "src": "有道词典"
+ },
+ {
+  "word": "bread",
+  "phonetic": "/bred/",
+  "pos": "n.",
+  "gloss": "面包",
+  "src": "中考词表"
+ },
+ {
+  "word": "break",
+  "phonetic": "/breɪk/",
+  "pos": "n. & v.",
+  "gloss": "间隙,中断,暂停；打破（断，碎）",
+  "src": "中考词表"
+ },
+ {
+  "word": "breakfast",
+  "phonetic": "/ˈbrekfəst/",
+  "pos": "n.",
+  "gloss": "早餐",
+  "src": "中考词表"
+ },
+ {
+  "word": "breath",
+  "phonetic": "/breθ/",
+  "pos": "n.",
+  "gloss": "呼吸，气息",
+  "src": "有道词典"
+ },
+ {
+  "word": "bridge",
+  "phonetic": "/brɪdʒ/",
+  "pos": "n.",
+  "gloss": "桥",
+  "src": "中考词表"
+ },
+ {
+  "word": "bright",
+  "phonetic": "/braɪt/",
+  "pos": "adj.",
+  "gloss": "明亮的；聪明的",
+  "src": "中考词表"
+ },
+ {
+  "word": "bring",
+  "phonetic": "/brɪŋ/",
+  "pos": "vt.",
+  "gloss": "拿来，带来，取来",
+  "src": "中考词表"
+ },
+ {
+  "word": "brother",
+  "phonetic": "/ˈbrʌðə(r)/",
+  "pos": "n.",
+  "gloss": "兄；弟",
+  "src": "中考词表"
+ },
+ {
+  "word": "brown",
+  "phonetic": "/braʊn/",
+  "pos": "n. & adj.",
+  "gloss": "褐色，棕色；褐色的，棕色的",
+  "src": "中考词表"
+ },
+ {
+  "word": "brush",
+  "phonetic": "/brʌʃ/",
+  "pos": "v. & n.",
+  "gloss": "刷；擦；刷子",
+  "src": "中考词表"
+ },
+ {
+  "word": "budget",
+  "phonetic": "/ˈbʌdʒɪt/",
+  "pos": "n. & v.",
+  "gloss": "预算；制定预算，制定开支计划",
+  "src": "有道词典"
+ },
+ {
+  "word": "build",
+  "phonetic": "/bɪld/",
+  "pos": "v.",
+  "gloss": "建筑；造",
+  "src": "中考词表"
+ },
+ {
+  "word": "building",
+  "phonetic": "/ˈbɪldɪŋ/",
+  "pos": "n.",
+  "gloss": "建筑物；房屋；大楼",
+  "src": "中考词表"
+ },
+ {
+  "word": "bully",
+  "phonetic": "/ˈbʊli/",
+  "pos": "n. & v.",
+  "gloss": "恃强凌弱者，横行霸道者；威吓，欺侮",
+  "src": "有道词典"
+ },
+ {
+  "word": "burn",
+  "phonetic": "/bɜːn/",
+  "pos": "v. & n.",
+  "gloss": "燃烧,着火;使烧焦;使晒黑；烧伤;晒伤",
+  "src": "中考词表"
+ },
+ {
+  "word": "bus",
+  "phonetic": "/bʌs/",
+  "pos": "n.",
+  "gloss": "公共汽车",
+  "src": "中考词表"
+ },
+ {
+  "word": "business",
+  "phonetic": "/ˈbɪznɪs/",
+  "pos": "n.",
+  "gloss": "（本分）工作，职业；职责；生意，交易；事业",
+  "src": "中考词表"
+ },
+ {
+  "word": "busy",
+  "phonetic": "/ˈbɪzɪ/",
+  "pos": "adj.",
+  "gloss": "忙（碌）的",
+  "src": "中考词表"
+ },
+ {
+  "word": "but",
+  "phonetic": "/bət, bʌt/",
+  "pos": "conj. & prep.",
+  "gloss": "但是，可是；除了, 除……外",
+  "src": "中考词表"
+ },
+ {
+  "word": "butter",
+  "phonetic": "/ˈbʌtə(r)/",
+  "pos": "n.",
+  "gloss": "黄油，奶油",
+  "src": "中考词表"
+ },
+ {
+  "word": "butterfly",
+  "phonetic": "/ˈbʌtəflaɪ/",
+  "pos": "n.",
+  "gloss": "蝴蝶",
+  "src": "中考词表"
+ },
+ {
+  "word": "buy",
+  "phonetic": "/baɪ/",
+  "pos": "vt.",
+  "gloss": "买",
+  "src": "中考词表"
+ },
+ {
+  "word": "by",
+  "phonetic": "/baɪ/",
+  "pos": "prep.",
+  "gloss": "在…旁；不迟于；被；用",
+  "src": "中考词表"
+ },
+ {
+  "word": "cabbage",
+  "phonetic": "/ˈkæbɪdʒ/",
+  "pos": "n.",
+  "gloss": "卷心菜，洋白菜",
+  "src": "中考词表"
+ },
+ {
+  "word": "cake",
+  "phonetic": "/keɪk/",
+  "pos": "n.",
+  "gloss": "蛋糕，糕点；饼",
+  "src": "中考词表"
+ },
+ {
+  "word": "calendar",
+  "phonetic": "/ˈkælɪndə(r)/",
+  "pos": "n. & v.",
+  "gloss": "日历；把……排进日程表（或时间表），把……记入记事录",
+  "src": "有道词典"
+ },
+ {
+  "word": "call",
+  "phonetic": "/kɔːl/",
+  "pos": "n. & v.",
+  "gloss": "喊，叫；电话，通话；称呼；呼唤",
+  "src": "中考词表"
+ },
+ {
+  "word": "calm",
+  "phonetic": "/kɑːm/",
+  "pos": "adj. & n.",
+  "gloss": "镇静的，沉着的；（精神或情感状态的）镇静，平和",
+  "src": "有道词典"
+ },
+ {
+  "word": "camera",
+  "phonetic": "/ˈkæmərə/",
+  "pos": "n.",
+  "gloss": "照相机；摄像机",
+  "src": "中考词表"
+ },
+ {
+  "word": "camp",
+  "phonetic": "/kæmp/",
+  "pos": "n. & vi.",
+  "gloss": "（夏令）营；野营,宿营",
+  "src": "中考词表"
+ },
+ {
+  "word": "can",
+  "phonetic": "/ken, kæn/",
+  "pos": "v. & n.",
+  "gloss": "可能；能够；可以；（美）罐头",
+  "src": "中考词表"
+ },
+ {
+  "word": "cancel",
+  "phonetic": "/ˈkæns(ə)l/",
+  "pos": "v. & n.",
+  "gloss": "取消（计划好的事情）；取消，撤销",
+  "src": "有道词典"
+ },
+ {
+  "word": "cancer",
+  "phonetic": "/ˈkænsə/",
+  "pos": "n.",
+  "gloss": "癌,癌症,弊端,社会恶习",
+  "src": "中考词表"
+ },
+ {
+  "word": "candle",
+  "phonetic": "/ˈkænd(ə)l/",
+  "pos": "n.",
+  "gloss": "蜡烛",
+  "src": "中考词表"
+ },
+ {
+  "word": "candy",
+  "phonetic": "/ˈkændɪ/",
+  "pos": "n.",
+  "gloss": "糖果",
+  "src": "中考词表"
+ },
+ {
+  "word": "cap",
+  "phonetic": "/kæp/",
+  "pos": "n.",
+  "gloss": "帽子；（瓶子的）盖",
+  "src": "中考词表"
+ },
+ {
+  "word": "capital",
+  "phonetic": "/ˈkæpɪt(ə)l/",
+  "pos": "n.",
+  "gloss": "首都,省会,大写；资本",
+  "src": "中考词表"
+ },
+ {
+  "word": "car",
+  "phonetic": "/kɑː(r)/",
+  "pos": "n.",
+  "gloss": "汽车，小卧车",
+  "src": "中考词表"
+ },
+ {
+  "word": "card",
+  "phonetic": "/kɑːd/",
+  "pos": "n.",
+  "gloss": "卡片；名片；纸牌",
+  "src": "中考词表"
+ },
+ {
+  "word": "care",
+  "phonetic": "/keə(r)/",
+  "pos": "n. & v.",
+  "gloss": "照料，保护；小心；介意…，在乎；关心",
+  "src": "中考词表"
+ },
+ {
+  "word": "careful",
+  "phonetic": "/ˈkeəfʊl/",
+  "pos": "adj.",
+  "gloss": "小心，仔细，谨慎的",
+  "src": "中考词表"
+ },
+ {
+  "word": "careless",
+  "phonetic": "/ˈkeəlɪs/",
+  "pos": "adj.",
+  "gloss": "粗心的，漫不经心的",
+  "src": "中考词表"
+ },
+ {
+  "word": "carrot",
+  "phonetic": "/ˈkærət/",
+  "pos": "n.",
+  "gloss": "胡萝卜",
+  "src": "中考词表"
+ },
+ {
+  "word": "carry",
+  "phonetic": "/ˈkærɪ/",
+  "pos": "vt.",
+  "gloss": "拿，搬，带，提，抬，背，抱，运等",
+  "src": "中考词表"
+ },
+ {
+  "word": "cartoon",
+  "phonetic": "/kɑːˈtuːn/",
+  "pos": "n. & v.",
+  "gloss": "漫画，讽刺画；给……画漫画",
+  "src": "有道词典"
+ },
+ {
+  "word": "case",
+  "phonetic": "/keɪs/",
+  "pos": "n. & v.",
+  "gloss": "具体情况，实例；围绕，包盖",
+  "src": "有道词典"
+ },
+ {
+  "word": "cash",
+  "phonetic": "/kæʃ/",
+  "pos": "n. & v.",
+  "gloss": "现款，现金；兑现（支票）",
+  "src": "有道词典"
+ },
+ {
+  "word": "cat",
+  "phonetic": "/kæt/",
+  "pos": "n.",
+  "gloss": "猫",
+  "src": "中考词表"
+ },
+ {
+  "word": "catch",
+  "phonetic": "/kætʃ/",
+  "pos": "",
+  "gloss": "v. 接住；捉住；赶上；染上（疾病）",
+  "src": "中考词表"
+ },
+ {
+  "word": "cause",
+  "phonetic": "/kɔːz/",
+  "pos": "n. & vt.",
+  "gloss": "原因，起因；促使，引起，使发生",
+  "src": "中考词表"
+ },
+ {
+  "word": "celebrate",
+  "phonetic": "/ˈselɪbreɪt/",
+  "pos": "v.",
+  "gloss": "庆祝",
+  "src": "中考词表"
+ },
+ {
+  "word": "cent",
+  "phonetic": "/sent/",
+  "pos": "n.",
+  "gloss": "美分（100 cents = 1 dollar）",
+  "src": "中考词表"
+ },
+ {
+  "word": "central",
+  "phonetic": "/ˈsentrəl/",
+  "pos": "adj. & n.",
+  "gloss": "中央的，中心的；<美，非正式>活动中心",
+  "src": "有道词典"
+ },
+ {
+  "word": "centre",
+  "phonetic": "/ˈsentə/",
+  "pos": "n.",
+  "gloss": "中心，中央",
+  "src": "中考词表"
+ },
+ {
+  "word": "century",
+  "phonetic": "/ˈsentʃurɪ/",
+  "pos": "n.",
+  "gloss": "世纪，百年",
+  "src": "中考词表"
+ },
+ {
+  "word": "certain",
+  "phonetic": "/ˈsɜːt(ə)n/",
+  "pos": "adj.",
+  "gloss": "（未指明真实名称的）某…；确定的，无疑的；一定会…",
+  "src": "中考词表"
+ },
+ {
+  "word": "chair",
+  "phonetic": "/tʃeə(r)/",
+  "pos": "n.",
+  "gloss": "椅子",
+  "src": "中考词表"
+ },
+ {
+  "word": "chalk",
+  "phonetic": "/tʃɔːk/",
+  "pos": "n.",
+  "gloss": "粉笔",
+  "src": "中考词表"
+ },
+ {
+  "word": "challenge",
+  "phonetic": "/ˈtʃælɪndʒ/",
+  "pos": "n.",
+  "gloss": "挑战(性)",
+  "src": "中考词表"
+ },
+ {
+  "word": "champion",
+  "phonetic": "/ˈtʃæmpiən/",
+  "pos": "n. & v.",
+  "gloss": "冠军，第一名；捍卫，拥护，支持",
+  "src": "有道词典"
+ },
+ {
+  "word": "chance",
+  "phonetic": "/tʃɑːns; (US) tʃæns/",
+  "pos": "n.",
+  "gloss": "机会，可能性",
+  "src": "中考词表"
+ },
+ {
+  "word": "change",
+  "phonetic": "/tʃeɪndʒ/",
+  "pos": "n. & v.",
+  "gloss": "零钱；找头；改变，变化；更换",
+  "src": "中考词表"
+ },
+ {
+  "word": "character",
+  "phonetic": "/ˈkærəktə(r)/",
+  "pos": "n. & v.",
+  "gloss": "性格，品质；<古>刻，写",
+  "src": "有道词典"
+ },
+ {
+  "word": "characteristic",
+  "phonetic": "/ˌkærəktəˈrɪstɪk/",
+  "pos": "n. & adj.",
+  "gloss": "特征，特点，特色；独特的，典型的",
+  "src": "有道词典"
+ },
+ {
+  "word": "charity",
+  "phonetic": "/ˈtʃærəti/",
+  "pos": "n.",
+  "gloss": "慈善组织，慈善机构",
+  "src": "有道词典"
+ },
+ {
+  "word": "chat",
+  "phonetic": "/tʃæt/",
+  "pos": "v. & n.",
+  "gloss": "闲聊，聊天；闲聊，聊天",
+  "src": "有道词典"
+ },
+ {
+  "word": "cheap",
+  "phonetic": "/tʃiːp/",
+  "pos": "adj.",
+  "gloss": "便宜的，贱",
+  "src": "中考词表"
+ },
+ {
+  "word": "cheat",
+  "phonetic": "/tʃiːt/",
+  "pos": "v. & n.",
+  "gloss": "欺骗，行骗；骗子，作弊者",
+  "src": "有道词典"
+ },
+ {
+  "word": "check",
+  "phonetic": "/tʃek/",
+  "pos": "n. & vt.",
+  "gloss": "检查；批改；校对，核对",
+  "src": "中考词表"
+ },
+ {
+  "word": "cheer",
+  "phonetic": "/tʃɪə(r)/",
+  "pos": "n. & v.",
+  "gloss": "欢呼声，喝彩声；欢呼，喝彩",
+  "src": "有道词典"
+ },
+ {
+  "word": "cheese",
+  "phonetic": "/tʃiːz/",
+  "pos": "n.",
+  "gloss": "奶酪",
+  "src": "中考词表"
+ },
+ {
+  "word": "chemistry",
+  "phonetic": "/ˈkemistri/",
+  "pos": "n.",
+  "gloss": "化学",
+  "src": "中考词表"
+ },
+ {
+  "word": "chess",
+  "phonetic": "/tʃes/",
+  "pos": "n.",
+  "gloss": "国际象棋,棋",
+  "src": "中考词表"
+ },
+ {
+  "word": "chicken",
+  "phonetic": "/ˈtʃɪkən/",
+  "pos": "n.",
+  "gloss": "鸡；鸡肉",
+  "src": "中考词表"
+ },
+ {
+  "word": "child",
+  "phonetic": "/tʃaɪld/",
+  "pos": "n.",
+  "gloss": "孩子，儿童",
+  "src": "中考词表"
+ },
+ {
+  "word": "China",
+  "phonetic": "/ˈtʃaɪnə/",
+  "pos": "n.",
+  "gloss": "中国",
+  "src": "中考词表"
+ },
+ {
+  "word": "Chinese",
+  "phonetic": "/tʃaɪˈniːz/",
+  "pos": "adj. & n.",
+  "gloss": "中国的；中国人的；汉语的；中国人",
+  "src": "中考词表"
+ },
+ {
+  "word": "chip",
+  "phonetic": "/tʃɪp/",
+  "pos": "n. & v.",
+  "gloss": "炸薯条，炸薯片；打破，弄缺",
+  "src": "有道词典"
+ },
+ {
+  "word": "chocolate",
+  "phonetic": "/ˈtʃɔklit/",
+  "pos": "n.",
+  "gloss": "巧克力",
+  "src": "中考词表"
+ },
+ {
+  "word": "choice",
+  "phonetic": "/tʃɔɪs/",
+  "pos": "n. & adj.",
+  "gloss": "选择，抉择；上等的，优质的",
+  "src": "有道词典"
+ },
+ {
+  "word": "choose",
+  "phonetic": "/tʃuːz/",
+  "pos": "vt.",
+  "gloss": "选择",
+  "src": "中考词表"
+ },
+ {
+  "word": "chopsticks",
+  "phonetic": "/ˈtʃɒpstɪks/",
+  "pos": "n.",
+  "gloss": "筷子（chopstick 的复数）",
+  "src": "有道词典"
+ },
+ {
+  "word": "chore",
+  "phonetic": "/tʃɔː(r)/",
+  "pos": "n.",
+  "gloss": "家庭杂务，杂活",
+  "src": "有道词典"
+ },
+ {
+  "word": "Christmas",
+  "phonetic": "/ˈkrɪsməs/",
+  "pos": "n.",
+  "gloss": "圣诞节",
+  "src": "中考词表"
+ },
+ {
+  "word": "cinema",
+  "phonetic": "/ˈsɪnimə/",
+  "pos": "n.",
+  "gloss": "电影院；电影",
+  "src": "中考词表"
+ },
+ {
+  "word": "circle",
+  "phonetic": "/ˈsɜːk(ə)l/",
+  "pos": "vt.",
+  "gloss": "圆,环绕",
+  "src": "中考词表"
+ },
+ {
+  "word": "citizen",
+  "phonetic": "/ˈsɪtɪz(ə)n/",
+  "pos": "n.",
+  "gloss": "市民，城镇居民",
+  "src": "有道词典"
+ },
+ {
+  "word": "city",
+  "phonetic": "/ˈsɪtɪ/",
+  "pos": "n.",
+  "gloss": "市，城市，都市",
+  "src": "中考词表"
+ },
+ {
+  "word": "class",
+  "phonetic": "/klɑːs; (US) klæs/",
+  "pos": "n.",
+  "gloss": "（学校的）班；年级；课",
+  "src": "中考词表"
+ },
+ {
+  "word": "classic",
+  "phonetic": "/ˈklæsɪk/",
+  "pos": "adj. & n.",
+  "gloss": "典型的，有代表性的；经典作品，杰作",
+  "src": "有道词典"
+ },
+ {
+  "word": "classmate",
+  "phonetic": "/ˈklɑːsmeɪt/",
+  "pos": "n.",
+  "gloss": "同班同学",
+  "src": "中考词表"
+ },
+ {
+  "word": "classroom",
+  "phonetic": "/ˈklɑːsruːm/",
+  "pos": "n.",
+  "gloss": "教室",
+  "src": "中考词表"
+ },
+ {
+  "word": "clean",
+  "phonetic": "/kliːn/",
+  "pos": "vt. & adj.",
+  "gloss": "弄干净，擦干净；清洁的，干净的",
+  "src": "中考词表"
+ },
+ {
+  "word": "clear",
+  "phonetic": "/klɪə(r)/",
+  "pos": "adj.",
+  "gloss": "清晰；明亮的；清楚的",
+  "src": "中考词表"
+ },
+ {
+  "word": "clever",
+  "phonetic": "/ˈklevə(r)/",
+  "pos": "adj.",
+  "gloss": "聪明的，伶俐的",
+  "src": "中考词表"
+ },
+ {
+  "word": "click",
+  "phonetic": "/klɪk/",
+  "pos": "v. & n.",
+  "gloss": "（用鼠标）点击；短而尖的声音，咔哒声",
+  "src": "有道词典"
+ },
+ {
+  "word": "climate",
+  "phonetic": "/ˈklaɪmət/",
+  "pos": "n.",
+  "gloss": "气候",
+  "src": "有道词典"
+ },
+ {
+  "word": "climb",
+  "phonetic": "/klaɪm/",
+  "pos": "v.",
+  "gloss": "爬，攀登",
+  "src": "中考词表"
+ },
+ {
+  "word": "clock",
+  "phonetic": "/klɔk/",
+  "pos": "n.",
+  "gloss": "钟",
+  "src": "中考词表"
+ },
+ {
+  "word": "close",
+  "phonetic": "/kləʊz/",
+  "pos": "adj. & adv. & vt.",
+  "gloss": "亲密的；近，靠近；关，关闭",
+  "src": "中考词表"
+ },
+ {
+  "word": "clothes",
+  "phonetic": "/klɔðz; (US) kləʊz/",
+  "pos": "n.",
+  "gloss": "衣服；各种衣物",
+  "src": "中考词表"
+ },
+ {
+  "word": "cloud",
+  "phonetic": "/ˈklaʊd/",
+  "pos": "n.",
+  "gloss": "云；云状物；阴影",
+  "src": "中考词表"
+ },
+ {
+  "word": "cloudy",
+  "phonetic": "/ˈklaʊdɪ/",
+  "pos": "adj.",
+  "gloss": "多云的，阴天的",
+  "src": "中考词表"
+ },
+ {
+  "word": "club",
+  "phonetic": "/klʌb/",
+  "pos": "n.",
+  "gloss": "俱乐部；纸牌中的梅花",
+  "src": "中考词表"
+ },
+ {
+  "word": "coach",
+  "phonetic": "/kəʊtʃ/",
+  "pos": "n. & v.",
+  "gloss": "教练；训练，指导",
+  "src": "有道词典"
+ },
+ {
+  "word": "coast",
+  "phonetic": "/kəʊst/",
+  "pos": "n. & v.",
+  "gloss": "海岸，海滨；（人，车辆）滑行",
+  "src": "有道词典"
+ },
+ {
+  "word": "coat",
+  "phonetic": "/kəʊt/",
+  "pos": "n.",
+  "gloss": "外套；涂层；表皮；皮毛",
+  "src": "中考词表"
+ },
+ {
+  "word": "coffee",
+  "phonetic": "/ˈkɔfɪ; (US) ˈkɔːfɪ/",
+  "pos": "n.",
+  "gloss": "咖啡",
+  "src": "中考词表"
+ },
+ {
+  "word": "coin",
+  "phonetic": "/kɔɪn/",
+  "pos": "n.",
+  "gloss": "硬币",
+  "src": "中考词表"
+ },
+ {
+  "word": "cold",
+  "phonetic": "/kəʊld/",
+  "pos": "adj. & n.",
+  "gloss": "冷的，寒的；寒冷；感冒，伤风",
+  "src": "中考词表"
+ },
+ {
+  "word": "collect",
+  "phonetic": "/kəˈlekt/",
+  "pos": "vt.",
+  "gloss": "收集，搜集",
+  "src": "中考词表"
+ },
+ {
+  "word": "college",
+  "phonetic": "/ˈkɔlɪdʒ/",
+  "pos": "n.",
+  "gloss": "学院；专科学校",
+  "src": "中考词表"
+ },
+ {
+  "word": "colour",
+  "phonetic": "/'kʌlə/",
+  "pos": "n. & vt.",
+  "gloss": "颜色；给…着色，涂色",
+  "src": "中考词表"
+ },
+ {
+  "word": "come",
+  "phonetic": "/kʌm/",
+  "pos": "vi.",
+  "gloss": "来，来到",
+  "src": "中考词表"
+ },
+ {
+  "word": "comfortable",
+  "phonetic": "/ˈkʌmfətəb(ə)l; (US) ˈkʌmfərtəbl/",
+  "pos": "adj.",
+  "gloss": "舒服的；安逸的；舒服自在的",
+  "src": "中考词表"
+ },
+ {
+  "word": "common",
+  "phonetic": "/ˈkɔmən/",
+  "pos": "adj.",
+  "gloss": "普通，一般；共有的",
+  "src": "中考词表"
+ },
+ {
+  "word": "communicate",
+  "phonetic": "/kəˈmjuːnɪkeɪt/",
+  "pos": "v.",
+  "gloss": "传递信息，通讯",
+  "src": "有道词典"
+ },
+ {
+  "word": "community",
+  "phonetic": "/kəˈmjuːnəti/",
+  "pos": "n.",
+  "gloss": "社区，社会",
+  "src": "有道词典"
+ },
+ {
+  "word": "company",
+  "phonetic": "/ˈkʌmpənɪ/",
+  "pos": "n.",
+  "gloss": "公司",
+  "src": "中考词表"
+ },
+ {
+  "word": "compare",
+  "phonetic": "/kəmˈpeə(r)/",
+  "pos": "v. & n.",
+  "gloss": "比较，对比；比较",
+  "src": "有道词典"
+ },
+ {
+  "word": "compete",
+  "phonetic": "/kəmˈpiːt/",
+  "pos": "v.",
+  "gloss": "竞争，对抗",
+  "src": "有道词典"
+ },
+ {
+  "word": "complete",
+  "phonetic": "/kəmˈpliːt/",
+  "pos": "adj. & v.",
+  "gloss": "完全的，彻底的；使完整，使完美",
+  "src": "有道词典"
+ },
+ {
+  "word": "computer",
+  "phonetic": "/kəmˈpjuːtə(r)/",
+  "pos": "n.",
+  "gloss": "电子计算机",
+  "src": "中考词表"
+ },
+ {
+  "word": "concert",
+  "phonetic": "/ˈkɔnsət/",
+  "pos": "n.",
+  "gloss": "音乐会；演奏会",
+  "src": "中考词表"
+ },
+ {
+  "word": "condition",
+  "phonetic": "/kənˈdɪʃn/",
+  "pos": "n. & v.",
+  "gloss": "状况，状态；训练，使习惯于",
+  "src": "有道词典"
+ },
+ {
+  "word": "confidence",
+  "phonetic": "/ˈkɒnfɪdəns/",
+  "pos": "n.",
+  "gloss": "自信，信心",
+  "src": "有道词典"
+ },
+ {
+  "word": "congratulation",
+  "phonetic": "/kənɡrætjʊˈleɪʃ(ə)n/",
+  "pos": "n.",
+  "gloss": "祝贺，庆贺",
+  "src": "中考词表"
+ },
+ {
+  "word": "connect",
+  "phonetic": "/kəˈnekt/",
+  "pos": "v.",
+  "gloss": "连接，把…联系起来",
+  "src": "中考词表"
+ },
+ {
+  "word": "consider",
+  "phonetic": "/kənˈsɪdə(r)/",
+  "pos": "v.",
+  "gloss": "考虑，斟酌",
+  "src": "有道词典"
+ },
+ {
+  "word": "continue",
+  "phonetic": "/kənˈtɪnjuː/",
+  "pos": "vi.",
+  "gloss": "继续",
+  "src": "中考词表"
+ },
+ {
+  "word": "control",
+  "phonetic": "/kənˈtrəʊl/",
+  "pos": "n. & v.",
+  "gloss": "（对国家、地区、机构等的）控制权，支配权；控制，掌管",
+  "src": "有道词典"
+ },
+ {
+  "word": "convenient",
+  "phonetic": "/kənˈviːniənt/",
+  "pos": "adj.",
+  "gloss": "方便的，便利的",
+  "src": "有道词典"
+ },
+ {
+  "word": "conversation",
+  "phonetic": "/kɔnvəˈseɪʃ(ə)n/",
+  "pos": "n.",
+  "gloss": "谈话，交谈",
+  "src": "中考词表"
+ },
+ {
+  "word": "cook",
+  "phonetic": "/kʊk/",
+  "pos": "n. & v.",
+  "gloss": "炊事员,厨师；烹调,做饭",
+  "src": "中考词表"
+ },
+ {
+  "word": "cookie",
+  "phonetic": "/ˈkʊkɪ/",
+  "pos": "n.",
+  "gloss": "小甜饼",
+  "src": "中考词表"
+ },
+ {
+  "word": "cool",
+  "phonetic": "/kuːl/",
+  "pos": "adj.",
+  "gloss": "凉的，凉爽的；酷",
+  "src": "中考词表"
+ },
+ {
+  "word": "cooperate",
+  "phonetic": "/kəʊˈɒpəreɪt/",
+  "pos": "v.",
+  "gloss": "合作，协作",
+  "src": "有道词典"
+ },
+ {
+  "word": "copy",
+  "phonetic": "/ˈkɔpɪ/",
+  "pos": "n. & v.",
+  "gloss": "抄本，副本；一本（份，册…）；抄写,复印,拷贝",
+  "src": "中考词表"
+ },
+ {
+  "word": "corn",
+  "phonetic": "/kɔːn/",
+  "pos": "n.",
+  "gloss": "玉米，谷物",
+  "src": "中考词表"
+ },
+ {
+  "word": "corner",
+  "phonetic": "/ˈkɔːnə(r)/",
+  "pos": "n.",
+  "gloss": "角；角落；拐角",
+  "src": "中考词表"
+ },
+ {
+  "word": "correct",
+  "phonetic": "/kəˈrekt/",
+  "pos": "v. & adj.",
+  "gloss": "改正；纠正；正确的，对的；恰当的",
+  "src": "中考词表"
+ },
+ {
+  "word": "cost",
+  "phonetic": "/kɔst; (US) kɔːst/",
+  "pos": "v. & n.",
+  "gloss": "值（钱），花费；价格",
+  "src": "中考词表"
+ },
+ {
+  "word": "cotton",
+  "phonetic": "/ˈkɔt(ə)n/",
+  "pos": "n. & adj.",
+  "gloss": "棉花；棉花的",
+  "src": "中考词表"
+ },
+ {
+  "word": "cough",
+  "phonetic": "/kɔf; (US) kɔːf/",
+  "pos": "n. & vi.",
+  "gloss": "咳嗽",
+  "src": "中考词表"
+ },
+ {
+  "word": "could",
+  "phonetic": "/kʊdˈ/",
+  "pos": "v.",
+  "gloss": "（can的过去式）可以…；（表示许可或请求）可以…，行",
+  "src": "中考词表"
+ },
+ {
+  "word": "count",
+  "phonetic": "/kaʊnt/",
+  "pos": "vt.",
+  "gloss": "数，点数",
+  "src": "中考词表"
+ },
+ {
+  "word": "country",
+  "phonetic": "/ˈkʌntrɪ/",
+  "pos": "n.",
+  "gloss": "国家；农村，乡下",
+  "src": "中考词表"
+ },
+ {
+  "word": "countryside",
+  "phonetic": "/ˈkʌntrɪsaɪd/",
+  "pos": "n.",
+  "gloss": "乡下，农村",
+  "src": "中考词表"
+ },
+ {
+  "word": "couple",
+  "phonetic": "/ˈkʌp(ə)l/",
+  "pos": "n.",
+  "gloss": "夫妇，一对",
+  "src": "中考词表"
+ },
+ {
+  "word": "courage",
+  "phonetic": "/ˈkʌrɪdʒ/",
+  "pos": "n.",
+  "gloss": "勇气，胆量",
+  "src": "有道词典"
+ },
+ {
+  "word": "course",
+  "phonetic": "/kɔːs/",
+  "pos": "n.",
+  "gloss": "过程；经过；课程",
+  "src": "中考词表"
+ },
+ {
+  "word": "cousin",
+  "phonetic": "/ˈkʌz(ə)n/",
+  "pos": "n.",
+  "gloss": "堂（表）兄弟，堂（表）姐妹",
+  "src": "中考词表"
+ },
+ {
+  "word": "cover",
+  "phonetic": "/ˈkʌvə(r)/",
+  "pos": "n. & v.",
+  "gloss": "盖子；罩；覆盖，遮盖；掩盖",
+  "src": "中考词表"
+ },
+ {
+  "word": "cow",
+  "phonetic": "/kaʊ/",
+  "pos": "n.",
+  "gloss": "母牛，奶牛",
+  "src": "中考词表"
+ },
+ {
+  "word": "crazy",
+  "phonetic": "/ˈkreɪzi/",
+  "pos": "adj. & n.",
+  "gloss": "愚蠢的，古怪的，不理智的；疯子",
+  "src": "有道词典"
+ },
+ {
+  "word": "create",
+  "phonetic": "/kriˈeɪt/",
+  "pos": "v.",
+  "gloss": "创造，创建",
+  "src": "有道词典"
+ },
+ {
+  "word": "creative",
+  "phonetic": "/kriˈeɪtɪv/",
+  "pos": "adj. & n.",
+  "gloss": "创造（性）的，创作的；创作者",
+  "src": "有道词典"
+ },
+ {
+  "word": "cross",
+  "phonetic": "/krɔs/",
+  "pos": "adj. & n. & vt.",
+  "gloss": "脾气不好的，易怒的；十字形的东西；越过；穿过",
+  "src": "中考词表"
+ },
+ {
+  "word": "crowded",
+  "phonetic": "/ˈkraʊdɪd/",
+  "pos": "adj. & v.",
+  "gloss": "拥挤的，塞满的；聚集，群集",
+  "src": "有道词典"
+ },
+ {
+  "word": "cry",
+  "phonetic": "/kraɪ/",
+  "pos": "n. & v.",
+  "gloss": "叫喊；哭声；喊叫；哭",
+  "src": "中考词表"
+ },
+ {
+  "word": "cucumber",
+  "phonetic": "/ˈkjuːkʌmbə(r)/",
+  "pos": "n.",
+  "gloss": "黄瓜，胡瓜",
+  "src": "有道词典"
+ },
+ {
+  "word": "culture",
+  "phonetic": "/ˈkʌltʃə(r)/",
+  "pos": "n.",
+  "gloss": "文化",
+  "src": "中考词表"
+ },
+ {
+  "word": "cup",
+  "phonetic": "/kʌp/",
+  "pos": "n.",
+  "gloss": "茶杯",
+  "src": "中考词表"
+ },
+ {
+  "word": "curious",
+  "phonetic": "/ˈkjʊəriəs/",
+  "pos": "adj.",
+  "gloss": "好奇的，求知欲强的",
+  "src": "有道词典"
+ },
+ {
+  "word": "customer",
+  "phonetic": "/ˈkʌstəmə(r)/",
+  "pos": "n.",
+  "gloss": "（商店）顾客，主顾",
+  "src": "中考词表"
+ },
+ {
+  "word": "cut",
+  "phonetic": "/kʌt/",
+  "pos": "v.",
+  "gloss": "切，剪，削，割",
+  "src": "中考词表"
+ },
+ {
+  "word": "cute",
+  "phonetic": "/kju:t/",
+  "pos": "adj.",
+  "gloss": "可爱的",
+  "src": "中考词表"
+ },
+ {
+  "word": "daily",
+  "phonetic": "/ˈdeɪlɪ/",
+  "pos": "adj. & adv. & n.",
+  "gloss": "每日的；日常的；每天；日报",
+  "src": "中考词表"
+ },
+ {
+  "word": "dance",
+  "phonetic": "/dɑːns; (US) dæns/",
+  "pos": "n. & vi.",
+  "gloss": "跳舞",
+  "src": "中考词表"
+ },
+ {
+  "word": "danger",
+  "phonetic": "/ˈdeɪndʒə(r)/",
+  "pos": "n.",
+  "gloss": "危险，风险",
+  "src": "有道词典"
+ },
+ {
+  "word": "dangerous",
+  "phonetic": "/ˈdeɪndʒərəs/",
+  "pos": "adj.",
+  "gloss": "危险的",
+  "src": "中考词表"
+ },
+ {
+  "word": "dark",
+  "phonetic": "/dɑːk/",
+  "pos": "n. & adj.",
+  "gloss": "黑暗；暗处；日暮；黑暗的",
+  "src": "中考词表"
+ },
+ {
+  "word": "date",
+  "phonetic": "/deɪt/",
+  "pos": "n.",
+  "gloss": "日期；约会；枣",
+  "src": "中考词表"
+ },
+ {
+  "word": "daughter",
+  "phonetic": "/ˈdɔːtə(r)/",
+  "pos": "n.",
+  "gloss": "女儿",
+  "src": "中考词表"
+ },
+ {
+  "word": "day",
+  "phonetic": "/deɪ/",
+  "pos": "n.",
+  "gloss": "（一）天，（一）日；白天",
+  "src": "中考词表"
+ },
+ {
+  "word": "dead",
+  "phonetic": "/ded/",
+  "pos": "adj.",
+  "gloss": "死的；无生命的",
+  "src": "中考词表"
+ },
+ {
+  "word": "deaf",
+  "phonetic": "/def/",
+  "pos": "adj.",
+  "gloss": "聋的",
+  "src": "中考词表"
+ },
+ {
+  "word": "deal",
+  "phonetic": "/diːl/",
+  "pos": "n.",
+  "gloss": "量，数额；交易",
+  "src": "中考词表"
+ },
+ {
+  "word": "dear",
+  "phonetic": "/dɪə(r)/",
+  "pos": "int.",
+  "gloss": "（表示惊愕）哎呀！唷！a. 亲爱的；贵的",
+  "src": "中考词表"
+ },
+ {
+  "word": "death",
+  "phonetic": "/deθ/",
+  "pos": "n.",
+  "gloss": "死",
+  "src": "中考词表"
+ },
+ {
+  "word": "decide",
+  "phonetic": "/dɪˈsaɪd/",
+  "pos": "v.",
+  "gloss": "决定；下决心",
+  "src": "中考词表"
+ },
+ {
+  "word": "deep",
+  "phonetic": "/diːp/",
+  "pos": "adj. & adv.",
+  "gloss": "深；深厚",
+  "src": "中考词表"
+ },
+ {
+  "word": "degree",
+  "phonetic": "/dɪˈɡriː/",
+  "pos": "n.",
+  "gloss": "度，度数（温度单位）",
+  "src": "有道词典"
+ },
+ {
+  "word": "delicious",
+  "phonetic": "/dɪˈlɪʃəs/",
+  "pos": "adj.",
+  "gloss": "美味的，可口的",
+  "src": "中考词表"
+ },
+ {
+  "word": "dentist",
+  "phonetic": "/ˈdentɪst/",
+  "pos": "n.",
+  "gloss": "牙科医生",
+  "src": "有道词典"
+ },
+ {
+  "word": "depend",
+  "phonetic": "/dɪˈpend/",
+  "pos": "vi.",
+  "gloss": "依靠，依赖，指望；取决于",
+  "src": "中考词表"
+ },
+ {
+  "word": "describe",
+  "phonetic": "/dɪˈskraɪb/",
+  "pos": "vt.",
+  "gloss": "描写，叙述",
+  "src": "中考词表"
+ },
+ {
+  "word": "desert",
+  "phonetic": "/dɪˈzɜːt/",
+  "pos": "n. & vt.",
+  "gloss": "沙漠；舍弃；遗弃",
+  "src": "中考词表"
+ },
+ {
+  "word": "design",
+  "phonetic": "/dɪˈzaɪn/",
+  "pos": "n. & v.",
+  "gloss": "设计，布局，安排；设计，制图，构思",
+  "src": "有道词典"
+ },
+ {
+  "word": "desk",
+  "phonetic": "/desk/",
+  "pos": "n.",
+  "gloss": "书桌，写字台",
+  "src": "中考词表"
+ },
+ {
+  "word": "develop",
+  "phonetic": "/dɪˈveləp/",
+  "pos": "v. & vt.",
+  "gloss": "（使）发展；开发；冲洗（照片）",
+  "src": "中考词表"
+ },
+ {
+  "word": "dialogue",
+  "phonetic": "/ˈdaɪəlɔɡ; (US) ˈdaɪəlɔːɡ/",
+  "pos": "n.",
+  "gloss": "对话",
+  "src": "中考词表"
+ },
+ {
+  "word": "diary",
+  "phonetic": "/ˈdaɪərɪ/",
+  "pos": "n.",
+  "gloss": "日记；日记簿",
+  "src": "中考词表"
+ },
+ {
+  "word": "dictionary",
+  "phonetic": "/ˈdɪkʃənərɪ; (US) ˈdɪkʃənerɪ/",
+  "pos": "n.",
+  "gloss": "词典，字典",
+  "src": "中考词表"
+ },
+ {
+  "word": "die",
+  "phonetic": "/daɪ/",
+  "pos": "v.",
+  "gloss": "死",
+  "src": "中考词表"
+ },
+ {
+  "word": "diet",
+  "phonetic": "/ˈdaɪət/",
+  "pos": "n. & v.",
+  "gloss": "规定饮食；节食",
+  "src": "有道词典"
+ },
+ {
+  "word": "difference",
+  "phonetic": "/ˈdɪfərəns/",
+  "pos": "n.",
+  "gloss": "不同",
+  "src": "中考词表"
+ },
+ {
+  "word": "different",
+  "phonetic": "/ˈdɪfərənt/",
+  "pos": "adj.",
+  "gloss": "不同的，有差异的",
+  "src": "中考词表"
+ },
+ {
+  "word": "difficult",
+  "phonetic": "/ˈdɪfɪkəlt/",
+  "pos": "adj.",
+  "gloss": "难；艰难；不易相处的",
+  "src": "中考词表"
+ },
+ {
+  "word": "dig",
+  "phonetic": "/dɪɡ/",
+  "pos": "v.",
+  "gloss": "挖（洞沟）,掘",
+  "src": "中考词表"
+ },
+ {
+  "word": "digital",
+  "phonetic": "/ˈdɪdʒɪt(ə)l/",
+  "pos": "adj.",
+  "gloss": ".数字的，数码的",
+  "src": "中考词表"
+ },
+ {
+  "word": "dining",
+  "phonetic": "/ˈdaɪnɪŋ/",
+  "pos": "n. & v.",
+  "gloss": "吃饭，进餐（常作定语构成 dining room、dining table 等就餐相关复合词）；进餐，吃饭（dine 的现在分词，用于进行时或动名词结构）",
+  "src": "有道词典"
+ },
+ {
+  "word": "dinner",
+  "phonetic": "/ˈdɪnə(r)/",
+  "pos": "n.",
+  "gloss": "正餐，宴会",
+  "src": "中考词表"
+ },
+ {
+  "word": "direct",
+  "phonetic": "/dɪˈrekt, daɪˈrekt/",
+  "pos": "adj. & vt.",
+  "gloss": "直接的；直截了当的；指挥；指导",
+  "src": "中考词表"
+ },
+ {
+  "word": "director",
+  "phonetic": "/dɪˈrektə(r)/",
+  "pos": "n.",
+  "gloss": "所长，处长，主任；董事；导演",
+  "src": "中考词表"
+ },
+ {
+  "word": "dirty",
+  "phonetic": "/ˈdɜːtɪ/",
+  "pos": "adj.",
+  "gloss": "脏的",
+  "src": "中考词表"
+ },
+ {
+  "word": "disappoint",
+  "phonetic": "/ˌdɪsəˈpɔɪnt/",
+  "pos": "v.",
+  "gloss": "使失望",
+  "src": "有道词典"
+ },
+ {
+  "word": "disaster",
+  "phonetic": "/dɪˈzɑːstə(r)/",
+  "pos": "n.",
+  "gloss": "灾难，灾害",
+  "src": "有道词典"
+ },
+ {
+  "word": "discover",
+  "phonetic": "/dɪˈskʌvə(r)/",
+  "pos": "vt.",
+  "gloss": "发现",
+  "src": "中考词表"
+ },
+ {
+  "word": "discuss",
+  "phonetic": "/dɪsˈkʌs/",
+  "pos": "vt.",
+  "gloss": "讨论，议论",
+  "src": "中考词表"
+ },
+ {
+  "word": "disease",
+  "phonetic": "/dɪˈziːz/",
+  "pos": "n.",
+  "gloss": "病，疾病",
+  "src": "中考词表"
+ },
+ {
+  "word": "dish",
+  "phonetic": "/dɪʃ/",
+  "pos": "n.",
+  "gloss": "盘，碟；盘装菜；盘形物",
+  "src": "中考词表"
+ },
+ {
+  "word": "divide",
+  "phonetic": "/dɪˈvaɪd/",
+  "pos": "vt.",
+  "gloss": "分，划分",
+  "src": "中考词表"
+ },
+ {
+  "word": "do",
+  "phonetic": "/dʊ, duː/",
+  "pos": "v. & aux.",
+  "gloss": "做，干",
+  "src": "中考词表"
+ },
+ {
+  "word": "doctor",
+  "phonetic": "/ˈdɔktə(r)/",
+  "pos": "n.",
+  "gloss": "医生，大夫；博士",
+  "src": "中考词表"
+ },
+ {
+  "word": "dog",
+  "phonetic": "/dɔɡ; (US) dɔːɡ/",
+  "pos": "n.",
+  "gloss": "狗",
+  "src": "中考词表"
+ },
+ {
+  "word": "doll",
+  "phonetic": "/dɔl; (US) dɔːl/",
+  "pos": "n.",
+  "gloss": "玩偶，玩具娃娃",
+  "src": "中考词表"
+ },
+ {
+  "word": "dollar",
+  "phonetic": "/dɔlə/",
+  "pos": "n.",
+  "gloss": "元（美国、加拿大、澳大利亚等国货币单位）",
+  "src": "中考词表"
+ },
+ {
+  "word": "donate",
+  "phonetic": "/dəʊˈneɪt/",
+  "pos": "v.",
+  "gloss": "捐赠，赠送",
+  "src": "有道词典"
+ },
+ {
+  "word": "door",
+  "phonetic": "/dɔː(r)/",
+  "pos": "n.",
+  "gloss": "门",
+  "src": "中考词表"
+ },
+ {
+  "word": "double",
+  "phonetic": "/ˈdʌb(ə)l/",
+  "pos": "adj. & n.",
+  "gloss": "两倍.双的；两个.双",
+  "src": "中考词表"
+ },
+ {
+  "word": "doubt",
+  "phonetic": "/daʊt/",
+  "pos": "v. & n.",
+  "gloss": "怀疑，不确定；怀疑，不确定",
+  "src": "有道词典"
+ },
+ {
+  "word": "down",
+  "phonetic": "/daʊn/",
+  "pos": "prep. & adv.",
+  "gloss": "沿着，沿…而下；向下",
+  "src": "中考词表"
+ },
+ {
+  "word": "download",
+  "phonetic": "/'daunləud/",
+  "pos": "n. & v.",
+  "gloss": "下载",
+  "src": "中考词表"
+ },
+ {
+  "word": "dragon",
+  "phonetic": "/ˈdræɡən/",
+  "pos": "n.",
+  "gloss": "龙",
+  "src": "中考词表"
+ },
+ {
+  "word": "drama",
+  "phonetic": "/ˈdrɑːmə/",
+  "pos": "n.",
+  "gloss": "剧本，戏剧",
+  "src": "有道词典"
+ },
+ {
+  "word": "draw",
+  "phonetic": "/drɔː/",
+  "pos": "v.",
+  "gloss": "绘画；绘制；拉，拖；提取（金钱）",
+  "src": "中考词表"
+ },
+ {
+  "word": "dream",
+  "phonetic": "/driːm/",
+  "pos": "n. & vt.",
+  "gloss": "梦，梦想",
+  "src": "中考词表"
+ },
+ {
+  "word": "dress",
+  "phonetic": "/dres/",
+  "pos": "n. & v.",
+  "gloss": "女服，连衣裙；(统指)服装；童装；穿衣",
+  "src": "中考词表"
+ },
+ {
+  "word": "drink",
+  "phonetic": "/drɪŋk/",
+  "pos": "n.",
+  "gloss": "饮料；喝酒",
+  "src": "中考词表"
+ },
+ {
+  "word": "drive",
+  "phonetic": "/draɪv/",
+  "pos": "v. & n.",
+  "gloss": "驾车送（人）；驱车出行",
+  "src": "有道词典"
+ },
+ {
+  "word": "driver",
+  "phonetic": "/ˈdraɪvə(r)/",
+  "pos": "n.",
+  "gloss": "司机，驾驶员",
+  "src": "有道词典"
+ },
+ {
+  "word": "drop",
+  "phonetic": "/drɔp/",
+  "pos": "n. & v.",
+  "gloss": "滴；掉下,落下,投递,放弃",
+  "src": "中考词表"
+ },
+ {
+  "word": "dry",
+  "phonetic": "/draɪ/",
+  "pos": "v. & adj.",
+  "gloss": "使…干；弄干；擦干；干的",
+  "src": "中考词表"
+ },
+ {
+  "word": "duck",
+  "phonetic": "/dʌk/",
+  "pos": "n.",
+  "gloss": "鸭子",
+  "src": "中考词表"
+ },
+ {
+  "word": "dumpling",
+  "phonetic": "/ˈdʌmplɪŋ/",
+  "pos": "n.",
+  "gloss": "饺子",
+  "src": "中考词表"
+ },
+ {
+  "word": "during",
+  "phonetic": "/ˈdjuərɪŋ; (US) ˈdɪərɪŋ/",
+  "pos": "prep.",
+  "gloss": "在…期间；在…过程中",
+  "src": "中考词表"
+ },
+ {
+  "word": "duty",
+  "phonetic": "/ˈdjuːtɪ/",
+  "pos": "n.",
+  "gloss": "责任，义务",
+  "src": "中考词表"
+ },
+ {
+  "word": "each",
+  "phonetic": "/iːtʃ/",
+  "pos": "adj. & pron.",
+  "gloss": "每人,每个,每件",
+  "src": "中考词表"
+ },
+ {
+  "word": "eagle",
+  "phonetic": "/ˈiːɡ(ə)l/",
+  "pos": "n. & v.",
+  "gloss": "鹰，雕；（高尔夫）在（某洞）上打出老鹰球",
+  "src": "有道词典"
+ },
+ {
+  "word": "ear",
+  "phonetic": "/ɪə(r)/",
+  "pos": "n.",
+  "gloss": "耳朵.耳状物；听力，听觉",
+  "src": "中考词表"
+ },
+ {
+  "word": "early",
+  "phonetic": "/ɜːlɪ/",
+  "pos": "adj. & adv.",
+  "gloss": "早的；早地",
+  "src": "中考词表"
+ },
+ {
+  "word": "earth",
+  "phonetic": "/ɜːθ/",
+  "pos": "n.",
+  "gloss": "地球；土，泥；大地",
+  "src": "中考词表"
+ },
+ {
+  "word": "earthquake",
+  "phonetic": "/ˈɜːθkweɪk/",
+  "pos": "n.",
+  "gloss": "地震",
+  "src": "中考词表"
+ },
+ {
+  "word": "east",
+  "phonetic": "/iːst/",
+  "pos": "adj. & adv. & n.",
+  "gloss": "东方；东部的；在东方；向东方",
+  "src": "中考词表"
+ },
+ {
+  "word": "easy",
+  "phonetic": "/ˈiːzɪ/",
+  "pos": "adj.",
+  "gloss": "容易的，不费力的",
+  "src": "中考词表"
+ },
+ {
+  "word": "eat",
+  "phonetic": "/iːt/",
+  "pos": "v.",
+  "gloss": "吃",
+  "src": "中考词表"
+ },
+ {
+  "word": "education",
+  "phonetic": "/edjʊːkeɪʃ (ə)n/",
+  "pos": "n.",
+  "gloss": "教育，培养",
+  "src": "中考词表"
+ },
+ {
+  "word": "effect",
+  "phonetic": "/ɪˈfekt/",
+  "pos": "n. & v.",
+  "gloss": "作用，影响；实现，引起",
+  "src": "有道词典"
+ },
+ {
+  "word": "effort",
+  "phonetic": "/ˈefət/",
+  "pos": "n.",
+  "gloss": "努力，艰难的尝试",
+  "src": "有道词典"
+ },
+ {
+  "word": "egg",
+  "phonetic": "/eɡ/",
+  "pos": "n.",
+  "gloss": "蛋；卵",
+  "src": "中考词表"
+ },
+ {
+  "word": "either",
+  "phonetic": "/ˈaɪðə(r)/",
+  "pos": "adj. & conj. & adv.",
+  "gloss": "两方任一方的；二者之一；要么；也",
+  "src": "中考词表"
+ },
+ {
+  "word": "elder",
+  "phonetic": "/ˈeldə(r)/",
+  "pos": "n.",
+  "gloss": "长者；前辈",
+  "src": "中考词表"
+ },
+ {
+  "word": "electric",
+  "phonetic": "/ɪˈlektrɪk/",
+  "pos": "adj. & n.",
+  "gloss": "电的；电路系统",
+  "src": "有道词典"
+ },
+ {
+  "word": "electronic",
+  "phonetic": "/ɪˌlekˈtrɒnɪk/",
+  "pos": "adj.",
+  "gloss": "电子的，电子学的",
+  "src": "有道词典"
+ },
+ {
+  "word": "elephant",
+  "phonetic": "/ˈelɪfənt/",
+  "pos": "n.",
+  "gloss": "象",
+  "src": "中考词表"
+ },
+ {
+  "word": "else",
+  "phonetic": "/els/",
+  "pos": "adv.",
+  "gloss": "别的，其他的",
+  "src": "中考词表"
+ },
+ {
+  "word": "email",
+  "phonetic": "/ˈiːmeɪl/",
+  "pos": "n. & v.",
+  "gloss": "电子邮件；发电子邮件",
+  "src": "人工校对"
+ },
+ {
+  "word": "emergency",
+  "phonetic": "/ɪˈmɜːdʒənsi/",
+  "pos": "n. & adj.",
+  "gloss": "突发事件，紧急情况；紧急情况下的",
+  "src": "有道词典"
+ },
+ {
+  "word": "emperor",
+  "phonetic": "/ˈempərə(r)/",
+  "pos": "n.",
+  "gloss": "皇帝",
+  "src": "有道词典"
+ },
+ {
+  "word": "empress",
+  "phonetic": "/ˈemprəs/",
+  "pos": "n.",
+  "gloss": "皇后，女皇",
+  "src": "有道词典"
+ },
+ {
+  "word": "empty",
+  "phonetic": "/ˈemptɪ/",
+  "pos": "adj.",
+  "gloss": "空的",
+  "src": "中考词表"
+ },
+ {
+  "word": "encourage",
+  "phonetic": "/ɪnˈkʌrɪdʒ/",
+  "pos": "vt.",
+  "gloss": "鼓励",
+  "src": "中考词表"
+ },
+ {
+  "word": "end",
+  "phonetic": "/end/",
+  "pos": "n. & v.",
+  "gloss": "末尾；终点；结束；结束，终止",
+  "src": "中考词表"
+ },
+ {
+  "word": "enemy",
+  "phonetic": "/ˈenɪmɪ/",
+  "pos": "n.",
+  "gloss": "敌人；敌军",
+  "src": "中考词表"
+ },
+ {
+  "word": "energetic",
+  "phonetic": "/ˌenəˈdʒetɪk/",
+  "pos": "adj.",
+  "gloss": "精力充沛的，充满活力的",
+  "src": "有道词典"
+ },
+ {
+  "word": "energy",
+  "phonetic": "/ˈenədʒi/",
+  "pos": "n.",
+  "gloss": "能力，力气",
+  "src": "有道词典"
+ },
+ {
+  "word": "engineer",
+  "phonetic": "/endʒɪˈnɪə(r)/",
+  "pos": "n.",
+  "gloss": "工程师；技师",
+  "src": "中考词表"
+ },
+ {
+  "word": "English",
+  "phonetic": "/ˈɪŋɡlɪʃ/",
+  "pos": "adj. & n.",
+  "gloss": "英国的，英国人的，英语的；英语",
+  "src": "中考词表"
+ },
+ {
+  "word": "enjoy",
+  "phonetic": "/ɪnˈdʒɔɪ/",
+  "pos": "vt.",
+  "gloss": "欣赏；享受乐趣；喜欢",
+  "src": "中考词表"
+ },
+ {
+  "word": "enough",
+  "phonetic": "/ɪˈnʌf/",
+  "pos": "n. & adj. & adv.",
+  "gloss": "足够；充足；充分的；足够地",
+  "src": "中考词表"
+ },
+ {
+  "word": "enter",
+  "phonetic": "/ˈentə(r)/",
+  "pos": "vt.",
+  "gloss": "进入",
+  "src": "中考词表"
+ },
+ {
+  "word": "environment",
+  "phonetic": "/ɪnˈvaɪərənmənt/",
+  "pos": "n.",
+  "gloss": "环境",
+  "src": "中考词表"
+ },
+ {
+  "word": "era",
+  "phonetic": "/ˈɪərə/",
+  "pos": "n.",
+  "gloss": "时代，年代，纪元",
+  "src": "有道词典"
+ },
+ {
+  "word": "eraser",
+  "phonetic": "/ɪˈreɪzə(r)/",
+  "pos": "n.",
+  "gloss": "橡皮擦；黑板擦",
+  "src": "中考词表"
+ },
+ {
+  "word": "especially",
+  "phonetic": "/ɪˈspeʃəlɪ/",
+  "pos": "adv.",
+  "gloss": "特别，尤其",
+  "src": "中考词表"
+ },
+ {
+  "word": "even",
+  "phonetic": "/ˈiːv(ə)n/",
+  "pos": "adv.",
+  "gloss": "甚至，连（…都）；更",
+  "src": "中考词表"
+ },
+ {
+  "word": "evening",
+  "phonetic": "/ˈiːvnɪŋ/",
+  "pos": "n.",
+  "gloss": "傍晚，晚上",
+  "src": "中考词表"
+ },
+ {
+  "word": "event",
+  "phonetic": "/ɪ'vent/",
+  "pos": "n.",
+  "gloss": "事件，大事",
+  "src": "中考词表"
+ },
+ {
+  "word": "ever",
+  "phonetic": "/ˈevə(r)/",
+  "pos": "adv.",
+  "gloss": "曾经；无论何时",
+  "src": "中考词表"
+ },
+ {
+  "word": "every",
+  "phonetic": "/ˈevrɪ/",
+  "pos": "adj.",
+  "gloss": "每一，每个的",
+  "src": "中考词表"
+ },
+ {
+  "word": "everybody",
+  "phonetic": "/ˈevrɪbɔdɪ/",
+  "pos": "pron.",
+  "gloss": "每人，人人",
+  "src": "中考词表"
+ },
+ {
+  "word": "everyday",
+  "phonetic": "/ˈevrɪdeɪ/",
+  "pos": "adj.",
+  "gloss": "每日的；日常的",
+  "src": "中考词表"
+ },
+ {
+  "word": "everyone",
+  "phonetic": "/ˈevrɪwʌn/",
+  "pos": "pron.",
+  "gloss": "每人，人人",
+  "src": "中考词表"
+ },
+ {
+  "word": "everything",
+  "phonetic": "/ˈevrɪθɪŋ/",
+  "pos": "pron.",
+  "gloss": "每件事，事事",
+  "src": "中考词表"
+ },
+ {
+  "word": "everywhere",
+  "phonetic": "/ˈevrɪweə(r)/",
+  "pos": "adv.",
+  "gloss": "到处",
+  "src": "中考词表"
+ },
+ {
+  "word": "exactly",
+  "phonetic": "/ɪɡˈzæktlɪ/",
+  "pos": "adv.",
+  "gloss": "精确地；确切地",
+  "src": "中考词表"
+ },
+ {
+  "word": "exam",
+  "phonetic": "/ɪɡzæmɪˈneɪʃ(ə)n/",
+  "pos": "n.",
+  "gloss": "考试，测试；检查；审查",
+  "src": "中考词表"
+ },
+ {
+  "word": "example",
+  "phonetic": "/ɪɡˈzɑːmp(ə)l; (US) ɪɡˈzæmpl/",
+  "pos": "n.",
+  "gloss": "例子；榜样",
+  "src": "中考词表"
+ },
+ {
+  "word": "excellent",
+  "phonetic": "/ˈeksələnt/",
+  "pos": "adj.",
+  "gloss": "极好的，优秀的",
+  "src": "中考词表"
+ },
+ {
+  "word": "except",
+  "phonetic": "/ɪkˈsept/",
+  "pos": "prep.",
+  "gloss": "除…之外",
+  "src": "中考词表"
+ },
+ {
+  "word": "excited",
+  "phonetic": "/ɪkˈsaɪtɪd/",
+  "pos": "adj. & v.",
+  "gloss": "激动的，兴奋的；使兴奋，使激动",
+  "src": "有道词典"
+ },
+ {
+  "word": "exciting",
+  "phonetic": "/ɪkˈsaɪtɪŋ/",
+  "pos": "adj. & v.",
+  "gloss": "令人兴奋的，令人激动的；使兴奋，使激动",
+  "src": "有道词典"
+ },
+ {
+  "word": "excuse",
+  "phonetic": "/ɪkˈskjuːz/",
+  "pos": "n. & vt.",
+  "gloss": "借口,辩解；原谅,宽恕",
+  "src": "中考词表"
+ },
+ {
+  "word": "exercise",
+  "phonetic": "/ˈeksəsaɪz/",
+  "pos": "n. & vi.",
+  "gloss": "锻炼，做操；练习，习题；锻炼",
+  "src": "中考词表"
+ },
+ {
+  "word": "expect",
+  "phonetic": "/ɪkˈspekt/",
+  "pos": "vt.",
+  "gloss": "预料；盼望；认为",
+  "src": "中考词表"
+ },
+ {
+  "word": "expensive",
+  "phonetic": "/ɪkˈspensɪv/",
+  "pos": "adj.",
+  "gloss": "昂贵的",
+  "src": "中考词表"
+ },
+ {
+  "word": "experience",
+  "phonetic": "/ɪkˈspɪərɪəns/",
+  "pos": "n.",
+  "gloss": "经验；经历",
+  "src": "中考词表"
+ },
+ {
+  "word": "expert",
+  "phonetic": "/ˈekspɜːt/",
+  "pos": "n.",
+  "gloss": "专家，能手",
+  "src": "中考词表"
+ },
+ {
+  "word": "explain",
+  "phonetic": "/ɪksˈpleɪn/",
+  "pos": "vt.",
+  "gloss": "解释，说明",
+  "src": "中考词表"
+ },
+ {
+  "word": "explore",
+  "phonetic": "/ɪkˈsplɔː(r)/",
+  "pos": "v.",
+  "gloss": "探讨，探究",
+  "src": "有道词典"
+ },
+ {
+  "word": "express",
+  "phonetic": "/ɪkˈspres/",
+  "pos": "vt. & n.",
+  "gloss": "表达；表示；表情；快车，特快专递",
+  "src": "中考词表"
+ },
+ {
+  "word": "eye",
+  "phonetic": "/aɪ/",
+  "pos": "n.",
+  "gloss": "眼睛",
+  "src": "中考词表"
+ },
+ {
+  "word": "face",
+  "phonetic": "/feɪs/",
+  "pos": "n. & vt.",
+  "gloss": "脸；面向；面对",
+  "src": "中考词表"
+ },
+ {
+  "word": "fact",
+  "phonetic": "/fækt/",
+  "pos": "n.",
+  "gloss": "事实，现实",
+  "src": "中考词表"
+ },
+ {
+  "word": "factory",
+  "phonetic": "/ˈfæktəri/",
+  "pos": "n.",
+  "gloss": "工厂",
+  "src": "中考词表"
+ },
+ {
+  "word": "fail",
+  "phonetic": "/feɪl/",
+  "pos": "v.",
+  "gloss": "失败；不及格；衰退",
+  "src": "中考词表"
+ },
+ {
+  "word": "fair",
+  "phonetic": "/feə(r)/",
+  "pos": "adj. & adv.",
+  "gloss": "公平的；公平地，公正地",
+  "src": "有道词典"
+ },
+ {
+  "word": "fall",
+  "phonetic": "/fɔːl/",
+  "pos": "v. & n.",
+  "gloss": "降落，落下；落下，跌倒",
+  "src": "有道词典"
+ },
+ {
+  "word": "false",
+  "phonetic": "/fɔːls/",
+  "pos": "adj. & adv.",
+  "gloss": "错误的，不真实的；欺诈地",
+  "src": "有道词典"
+ },
+ {
+  "word": "familiar",
+  "phonetic": "/fəˈmɪliə(r)/",
+  "pos": "adj. & n.",
+  "gloss": "熟悉的；（与女巫共居的）妖精",
+  "src": "有道词典"
+ },
+ {
+  "word": "family",
+  "phonetic": "/ˈfæmɪlɪ/",
+  "pos": "n.",
+  "gloss": "家庭；家族；子女",
+  "src": "中考词表"
+ },
+ {
+  "word": "famous",
+  "phonetic": "/ˈfeɪməs/",
+  "pos": "adj.",
+  "gloss": "著名的",
+  "src": "中考词表"
+ },
+ {
+  "word": "fan",
+  "phonetic": "/fæn/",
+  "pos": "n.",
+  "gloss": "（电影、运动等的）迷；热心的爱好者（支持者）；风扇",
+  "src": "中考词表"
+ },
+ {
+  "word": "fantastic",
+  "phonetic": "/fænˈtæstɪk/",
+  "pos": "adj.",
+  "gloss": "极好的，非常棒的",
+  "src": "有道词典"
+ },
+ {
+  "word": "far",
+  "phonetic": "/fɑː(r)/",
+  "pos": "adj. & adv.",
+  "gloss": "(farther, farthest 或further , furthest)；远的；远地",
+  "src": "中考词表"
+ },
+ {
+  "word": "farm",
+  "phonetic": "/fɑːm/",
+  "pos": "n.",
+  "gloss": "农场；农庄",
+  "src": "中考词表"
+ },
+ {
+  "word": "farmer",
+  "phonetic": "/ˈfɑːmə(r)/",
+  "pos": "n.",
+  "gloss": "农民",
+  "src": "中考词表"
+ },
+ {
+  "word": "fashion",
+  "phonetic": "/ˈfæʃ(ə)n/",
+  "pos": "n. & v.",
+  "gloss": "时髦打扮，流行装扮；（尤指用手工）制作，使成形",
+  "src": "有道词典"
+ },
+ {
+  "word": "fast",
+  "phonetic": "/ˈfɑːst/",
+  "pos": "adj. & adv.",
+  "gloss": "快的，迅速的；紧密的；快地，迅速地；紧密地",
+  "src": "中考词表"
+ },
+ {
+  "word": "fat",
+  "phonetic": "/fæt/",
+  "pos": "n. & adj.",
+  "gloss": "脂肪；胖的；肥的",
+  "src": "中考词表"
+ },
+ {
+  "word": "father",
+  "phonetic": "/ˈfɑːðə(r)/",
+  "pos": "n.",
+  "gloss": "父亲",
+  "src": "中考词表"
+ },
+ {
+  "word": "favourite",
+  "phonetic": "/'feivərit/",
+  "pos": "adj. & n.",
+  "gloss": "(美 favorite)；喜爱的；特别喜爱的人（或物）",
+  "src": "中考词表"
+ },
+ {
+  "word": "fear",
+  "phonetic": "/fiə(r)/",
+  "pos": "n.",
+  "gloss": "害怕；恐惧；担忧",
+  "src": "中考词表"
+ },
+ {
+  "word": "feed",
+  "phonetic": "/fiːd/",
+  "pos": "vt.",
+  "gloss": "喂（养）；饲（养）",
+  "src": "中考词表"
+ },
+ {
+  "word": "feel",
+  "phonetic": "/fiːl/",
+  "pos": "v. &",
+  "gloss": "感觉，觉得；摸，触",
+  "src": "中考词表"
+ },
+ {
+  "word": "feeling",
+  "phonetic": "/ˈfiːlɪŋ/",
+  "pos": "n.",
+  "gloss": "感情；感觉",
+  "src": "中考词表"
+ },
+ {
+  "word": "festival",
+  "phonetic": "/ˈfestɪvəl/",
+  "pos": "n.",
+  "gloss": "节日",
+  "src": "中考词表"
+ },
+ {
+  "word": "fever",
+  "phonetic": "/ˈfiːvə(r)/",
+  "pos": "n.",
+  "gloss": "发烧；发热",
+  "src": "中考词表"
+ },
+ {
+  "word": "few",
+  "phonetic": "/fjuː/",
+  "pos": "pron.",
+  "gloss": "不多;少数;不多的;少数的",
+  "src": "中考词表"
+ },
+ {
+  "word": "field",
+  "phonetic": "/fiːld/",
+  "pos": "n.",
+  "gloss": "田地;牧场;场地",
+  "src": "中考词表"
+ },
+ {
+  "word": "fight",
+  "phonetic": "/faɪt/",
+  "pos": "n.",
+  "gloss": "打仗（架），争论",
+  "src": "中考词表"
+ },
+ {
+  "word": "fill",
+  "phonetic": "/fɪl/",
+  "pos": "vt.",
+  "gloss": "填空，装满",
+  "src": "中考词表"
+ },
+ {
+  "word": "film",
+  "phonetic": "/fɪlm/",
+  "pos": "n.",
+  "gloss": "电影；影片；胶卷",
+  "src": "中考词表"
+ },
+ {
+  "word": "final",
+  "phonetic": "/ˈfaɪn(ə)l/",
+  "pos": "adj.",
+  "gloss": "最后的；终极的",
+  "src": "中考词表"
+ },
+ {
+  "word": "find",
+  "phonetic": "/faɪnd/",
+  "pos": "vt.",
+  "gloss": "(found, found)；找到，发现，感到",
+  "src": "中考词表"
+ },
+ {
+  "word": "fine",
+  "phonetic": "/faɪn/",
+  "pos": "adj.",
+  "gloss": "晴朗的；美好的；（身体）健康的",
+  "src": "中考词表"
+ },
+ {
+  "word": "finger",
+  "phonetic": "/ˈfɪŋɡə(r)/",
+  "pos": "n.",
+  "gloss": "手指",
+  "src": "中考词表"
+ },
+ {
+  "word": "finish",
+  "phonetic": "/ˈfɪnɪʃ/",
+  "pos": "v.",
+  "gloss": "结束；做完",
+  "src": "中考词表"
+ },
+ {
+  "word": "fire",
+  "phonetic": "/ˈfaɪə(r)/",
+  "pos": "n. & vi.",
+  "gloss": "火；火炉；火灾；开火,射击,解雇",
+  "src": "中考词表"
+ },
+ {
+  "word": "fireman",
+  "phonetic": "/ˈfaɪəmən/",
+  "pos": "n.",
+  "gloss": "消防员",
+  "src": "人工校对"
+ },
+ {
+  "word": "firework",
+  "phonetic": "/ˈfaɪəwɜːk/",
+  "pos": "n.",
+  "gloss": "烟火，烟花",
+  "src": "有道词典"
+ },
+ {
+  "word": "fish",
+  "phonetic": "/fɪʃ/",
+  "pos": "n. & vi.",
+  "gloss": "鱼；鱼肉；钓鱼；捕鱼",
+  "src": "中考词表"
+ },
+ {
+  "word": "fit",
+  "phonetic": "/fɪt/",
+  "pos": "adj. & v.",
+  "gloss": "健康的,适合的；（使）适合,安装",
+  "src": "中考词表"
+ },
+ {
+  "word": "fix",
+  "phonetic": "/fɪks/",
+  "pos": "vt.",
+  "gloss": "修理；安装；确定，决定",
+  "src": "中考词表"
+ },
+ {
+  "word": "flag",
+  "phonetic": "/flæɡ/",
+  "pos": "n.",
+  "gloss": "旗；标志；旗舰",
+  "src": "中考词表"
+ },
+ {
+  "word": "flat",
+  "phonetic": "/flæt/",
+  "pos": "adj. & adv.",
+  "gloss": "平的，水平的；水平地",
+  "src": "有道词典"
+ },
+ {
+  "word": "flood",
+  "phonetic": "/flʌd/",
+  "pos": "n. & vt.",
+  "gloss": "洪水；淹没，使泛滥",
+  "src": "中考词表"
+ },
+ {
+  "word": "floor",
+  "phonetic": "/flɔː(r)/",
+  "pos": "n.",
+  "gloss": "地面，地板.（楼房的）层",
+  "src": "中考词表"
+ },
+ {
+  "word": "flower",
+  "phonetic": "/ˈflaʊə(r)/",
+  "pos": "n.",
+  "gloss": "花",
+  "src": "中考词表"
+ },
+ {
+  "word": "flu",
+  "phonetic": "/fluː/",
+  "pos": "n.",
+  "gloss": "流行性感冒，流感",
+  "src": "有道词典"
+ },
+ {
+  "word": "fly",
+  "phonetic": "/flaɪ/",
+  "pos": "vi. & vt. & n.",
+  "gloss": "飞；飞行；飘动；放（风筝、飞机模型等）",
+  "src": "中考词表"
+ },
+ {
+  "word": "focus",
+  "phonetic": "/ˈfəʊkəs/",
+  "pos": "n.",
+  "gloss": "集中（注意力，精力）于，焦点，中心点",
+  "src": "中考词表"
+ },
+ {
+  "word": "fog",
+  "phonetic": "/fɔɡ/",
+  "pos": "n.",
+  "gloss": "雾",
+  "src": "中考词表"
+ },
+ {
+  "word": "folk",
+  "phonetic": "/fəʊk/",
+  "pos": "n. & adj.",
+  "gloss": "人们；民俗的，传统的",
+  "src": "有道词典"
+ },
+ {
+  "word": "follow",
+  "phonetic": "/ˈfɔləʊ/",
+  "pos": "vt.",
+  "gloss": "跟随；仿效；跟得上",
+  "src": "中考词表"
+ },
+ {
+  "word": "food",
+  "phonetic": "/fuːd/",
+  "pos": "n.",
+  "gloss": "食物，食品",
+  "src": "中考词表"
+ },
+ {
+  "word": "fool",
+  "phonetic": "/fuːl/",
+  "pos": "n.",
+  "gloss": "傻子，蠢人",
+  "src": "中考词表"
+ },
+ {
+  "word": "foot",
+  "phonetic": "/fʊt/",
+  "pos": "n.",
+  "gloss": "足，脚；英尺",
+  "src": "中考词表"
+ },
+ {
+  "word": "football",
+  "phonetic": "/ˈfutbɔːl/",
+  "pos": "n.",
+  "gloss": "（英式）足球；（美式）橄榄球",
+  "src": "中考词表"
+ },
+ {
+  "word": "for",
+  "phonetic": "/fə(r), f ɔː (r)/",
+  "pos": "prep. & conj.",
+  "gloss": "为了…；因为…；对于…；对…来说",
+  "src": "中考词表"
+ },
+ {
+  "word": "force",
+  "phonetic": "/fɔːs/",
+  "pos": "n. & v.",
+  "gloss": "暴力，武力；强迫",
+  "src": "有道词典"
+ },
+ {
+  "word": "foreign",
+  "phonetic": "/ˈfɔrən; (US) ˈfɔrɪn/",
+  "pos": "adj.",
+  "gloss": "外国的",
+  "src": "中考词表"
+ },
+ {
+  "word": "forest",
+  "phonetic": "/ˈfɔrɪst/",
+  "pos": "n.",
+  "gloss": "森林",
+  "src": "中考词表"
+ },
+ {
+  "word": "forever",
+  "phonetic": "/fəˈrevə(r)/",
+  "pos": "adv.",
+  "gloss": "永远；永恒的",
+  "src": "中考词表"
+ },
+ {
+  "word": "forget",
+  "phonetic": "/fəˈɡet/",
+  "pos": "v.",
+  "gloss": "忘记；忘掉",
+  "src": "中考词表"
+ },
+ {
+  "word": "fork",
+  "phonetic": "/fɔːk/",
+  "pos": "n.",
+  "gloss": "叉，餐叉",
+  "src": "中考词表"
+ },
+ {
+  "word": "form",
+  "phonetic": "/fɔːm/",
+  "pos": "n.",
+  "gloss": "表格；形式；结构",
+  "src": "中考词表"
+ },
+ {
+  "word": "forward",
+  "phonetic": "/ˈfɔːwəd/",
+  "pos": "adv. & adj.",
+  "gloss": "向前；向前的，前进的",
+  "src": "有道词典"
+ },
+ {
+  "word": "found",
+  "phonetic": "/faʊnd/",
+  "pos": "vt.",
+  "gloss": "成立，建立",
+  "src": "中考词表"
+ },
+ {
+  "word": "fox",
+  "phonetic": "/fɔks/",
+  "pos": "n.",
+  "gloss": "狐狸",
+  "src": "中考词表"
+ },
+ {
+  "word": "free",
+  "phonetic": "/friː/",
+  "pos": "adj.",
+  "gloss": "自由，空闲的；免费的",
+  "src": "中考词表"
+ },
+ {
+  "word": "freeze",
+  "phonetic": "/friːz/",
+  "pos": "vi.",
+  "gloss": "(froze, frozen)；结冰",
+  "src": "中考词表"
+ },
+ {
+  "word": "fresh",
+  "phonetic": "/freʃ/",
+  "pos": "adj.",
+  "gloss": "新鲜的",
+  "src": "中考词表"
+ },
+ {
+  "word": "fridge",
+  "phonetic": "/rɪˈfrɪdʒəreɪtə(r)/",
+  "pos": "n.",
+  "gloss": "冰箱",
+  "src": "中考词表"
+ },
+ {
+  "word": "friend",
+  "phonetic": "/frend/",
+  "pos": "n.",
+  "gloss": "朋友",
+  "src": "中考词表"
+ },
+ {
+  "word": "friendly",
+  "phonetic": "/ˈfrendlɪ/",
+  "pos": "adj.",
+  "gloss": "友好的",
+  "src": "中考词表"
+ },
+ {
+  "word": "friendship",
+  "phonetic": "/ˈfrendʃɪp/",
+  "pos": "n.",
+  "gloss": "友谊，友情",
+  "src": "中考词表"
+ },
+ {
+  "word": "from",
+  "phonetic": "/frəm, frɔm/",
+  "pos": "prep.",
+  "gloss": "从,从…起,来自",
+  "src": "中考词表"
+ },
+ {
+  "word": "front",
+  "phonetic": "/frʌnt/",
+  "pos": "adj. & n.",
+  "gloss": "前面的；前部的；前面；前部",
+  "src": "中考词表"
+ },
+ {
+  "word": "fruit",
+  "phonetic": "/fruːt/",
+  "pos": "n.",
+  "gloss": "水果；果实",
+  "src": "中考词表"
+ },
+ {
+  "word": "full",
+  "phonetic": "/fʊl/",
+  "pos": "adj.",
+  "gloss": "满的，充满的；完全的",
+  "src": "中考词表"
+ },
+ {
+  "word": "fun",
+  "phonetic": "/fʌn/",
+  "pos": "n.",
+  "gloss": "有趣的事，娱乐，玩笑",
+  "src": "中考词表"
+ },
+ {
+  "word": "funny",
+  "phonetic": "/ˈfʌnɪ/",
+  "pos": "adj.",
+  "gloss": "有趣的，滑稽可笑的",
+  "src": "中考词表"
+ },
+ {
+  "word": "future",
+  "phonetic": "/ˈfjuːtʃə(r)/",
+  "pos": "n.",
+  "gloss": "将来、未来",
+  "src": "中考词表"
+ },
+ {
+  "word": "game",
+  "phonetic": "/ɡeɪm/",
+  "pos": "n.",
+  "gloss": "游戏；运动；比赛",
+  "src": "中考词表"
+ },
+ {
+  "word": "garden",
+  "phonetic": "/ˈɡɑːd(ə)n/",
+  "pos": "n.",
+  "gloss": "花园，果园，菜园",
+  "src": "中考词表"
+ },
+ {
+  "word": "gas",
+  "phonetic": "/ɡæs/",
+  "pos": "n. & v.",
+  "gloss": "气体；用毒气杀死",
+  "src": "有道词典"
+ },
+ {
+  "word": "gate",
+  "phonetic": "/ɡeɪt/",
+  "pos": "n.",
+  "gloss": "大门",
+  "src": "中考词表"
+ },
+ {
+  "word": "general",
+  "phonetic": "/ˈdʒenər(ə)l/",
+  "pos": "adj.",
+  "gloss": "大体，笼统的，总的",
+  "src": "中考词表"
+ },
+ {
+  "word": "gentleman",
+  "phonetic": "/ˈdʒentlmən/",
+  "pos": "n.",
+  "gloss": "（称呼或指男子，尤其是不认识的）先生",
+  "src": "有道词典"
+ },
+ {
+  "word": "geography",
+  "phonetic": "/dʒɪˈɔɡrəfɪ/",
+  "pos": "n.",
+  "gloss": "地理学",
+  "src": "中考词表"
+ },
+ {
+  "word": "get",
+  "phonetic": "/ɡet/",
+  "pos": "vt.",
+  "gloss": "成为；得到；具有；到达",
+  "src": "中考词表"
+ },
+ {
+  "word": "gift",
+  "phonetic": "/ɡɪft/",
+  "pos": "n.",
+  "gloss": "赠品；礼物",
+  "src": "中考词表"
+ },
+ {
+  "word": "giraffe",
+  "phonetic": "/dʒəˈrɑːf/",
+  "pos": "n.",
+  "gloss": "长颈鹿",
+  "src": "有道词典"
+ },
+ {
+  "word": "girl",
+  "phonetic": "/ɡɜːl/",
+  "pos": "n.",
+  "gloss": "女孩",
+  "src": "中考词表"
+ },
+ {
+  "word": "give",
+  "phonetic": "/ɡɪv/",
+  "pos": "vt.",
+  "gloss": "给,递给,付出,给予",
+  "src": "中考词表"
+ },
+ {
+  "word": "glad",
+  "phonetic": "/ɡlæd/",
+  "pos": "adj.",
+  "gloss": "高兴的；乐意的",
+  "src": "中考词表"
+ },
+ {
+  "word": "glass",
+  "phonetic": "/ɡlɑːs; (US) ɡlæs/",
+  "pos": "n.",
+  "gloss": "玻璃杯,玻璃；(复)眼镜",
+  "src": "中考词表"
+ },
+ {
+  "word": "glove",
+  "phonetic": "/ɡlʌv/",
+  "pos": "n.",
+  "gloss": "手套",
+  "src": "中考词表"
+ },
+ {
+  "word": "glue",
+  "phonetic": "/ɡluː/",
+  "pos": "n. & v.",
+  "gloss": "胶水；胶合，粘贴",
+  "src": "有道词典"
+ },
+ {
+  "word": "go",
+  "phonetic": "/ɡəʊ/",
+  "pos": "vi. & n.",
+  "gloss": "去；走；驶；通到",
+  "src": "中考词表"
+ },
+ {
+  "word": "goal",
+  "phonetic": "/ɡəʊl/",
+  "pos": "n.",
+  "gloss": "（足球）球门，目标",
+  "src": "中考词表"
+ },
+ {
+  "word": "god",
+  "phonetic": "/ɡɒd/",
+  "pos": "n. & v.",
+  "gloss": "神；膜拜，崇拜",
+  "src": "有道词典"
+ },
+ {
+  "word": "gold",
+  "phonetic": "/ɡəʊld/",
+  "pos": "n.",
+  "gloss": "黄金 a 金的，黄金的",
+  "src": "中考词表"
+ },
+ {
+  "word": "good",
+  "phonetic": "/ɡʊd/",
+  "pos": "adj.",
+  "gloss": "好；良好",
+  "src": "中考词表"
+ },
+ {
+  "word": "goodbye",
+  "phonetic": "/ˌɡʊdˈbaɪ/",
+  "pos": "int.",
+  "gloss": "再见",
+  "src": "有道词典"
+ },
+ {
+  "word": "government",
+  "phonetic": "/ˈɡʌvənmənt/",
+  "pos": "n.",
+  "gloss": "政府",
+  "src": "中考词表"
+ },
+ {
+  "word": "grade",
+  "phonetic": "/ɡreɪd/",
+  "pos": "n.",
+  "gloss": "等级（中小学的）；学年；成绩，分数",
+  "src": "中考词表"
+ },
+ {
+  "word": "graduate",
+  "phonetic": "/ˈɡrædjʊeit ˈɡrædʒueit/",
+  "pos": "v.",
+  "gloss": "毕业",
+  "src": "中考词表"
+ },
+ {
+  "word": "grammar",
+  "phonetic": "/ˈɡræmə(r)/",
+  "pos": "n.",
+  "gloss": "语法",
+  "src": "中考词表"
+ },
+ {
+  "word": "grandfather",
+  "phonetic": "/ˈɡrænfɑːðə(r)/",
+  "pos": "n. & vt.",
+  "gloss": "祖父，外祖父；（法律、政策）使（现有人员、企业、安排等）不受新规定限制，对…予以豁免",
+  "src": "有道词典"
+ },
+ {
+  "word": "grandmother",
+  "phonetic": "/ˈɡrænmʌðə(r)/",
+  "pos": "n.",
+  "gloss": "（外）祖母，奶奶，外婆",
+  "src": "有道词典"
+ },
+ {
+  "word": "grape",
+  "phonetic": "/ɡreɪp/",
+  "pos": "n.",
+  "gloss": "葡萄",
+  "src": "中考词表"
+ },
+ {
+  "word": "grass",
+  "phonetic": "/ɡrɑːs; (US) ɡræs/",
+  "pos": "n.",
+  "gloss": "草；草场；牧草",
+  "src": "中考词表"
+ },
+ {
+  "word": "great",
+  "phonetic": "/ɡreɪt/",
+  "pos": "adj. & adv.",
+  "gloss": "伟大的,重要的,好极了；（口语）好极了，很好",
+  "src": "中考词表"
+ },
+ {
+  "word": "green",
+  "phonetic": "/ɡriːn/",
+  "pos": "adj. & n.",
+  "gloss": "绿色的；青的；绿色",
+  "src": "中考词表"
+ },
+ {
+  "word": "greet",
+  "phonetic": "/ɡriːt/",
+  "pos": "vt.",
+  "gloss": "问候；向…致敬",
+  "src": "中考词表"
+ },
+ {
+  "word": "grey",
+  "phonetic": "/ɡreɪ/",
+  "pos": "adj. & n.",
+  "gloss": "灰色的；灰色，灰色颜料",
+  "src": "有道词典"
+ },
+ {
+  "word": "ground",
+  "phonetic": "/ɡraʊnd/",
+  "pos": "n. & v.",
+  "gloss": "地，地面；以……为根据",
+  "src": "有道词典"
+ },
+ {
+  "word": "group",
+  "phonetic": "/ɡruːp/",
+  "pos": "n.",
+  "gloss": "组，群",
+  "src": "中考词表"
+ },
+ {
+  "word": "grow",
+  "phonetic": "/ɡrəʊ/",
+  "pos": "v.",
+  "gloss": "生长；发育；种植；变成",
+  "src": "中考词表"
+ },
+ {
+  "word": "guard",
+  "phonetic": "/ɡɑːd/",
+  "pos": "n. & v.",
+  "gloss": "卫兵，警卫；守卫，保卫",
+  "src": "有道词典"
+ },
+ {
+  "word": "guess",
+  "phonetic": "/ɡes/",
+  "pos": "vi.",
+  "gloss": "猜",
+  "src": "中考词表"
+ },
+ {
+  "word": "guest",
+  "phonetic": "/ɡest/",
+  "pos": "n.",
+  "gloss": "客人，宾客",
+  "src": "中考词表"
+ },
+ {
+  "word": "guide",
+  "phonetic": "/ɡaɪd/",
+  "pos": "n.",
+  "gloss": "向导，导游者",
+  "src": "中考词表"
+ },
+ {
+  "word": "guitar",
+  "phonetic": "/ɡɪˈtɑː(r)/",
+  "pos": "n.",
+  "gloss": "吉他，六弦琴",
+  "src": "中考词表"
+ },
+ {
+  "word": "gun",
+  "phonetic": "/gʌn/",
+  "pos": "n.",
+  "gloss": "炮，枪",
+  "src": "中考词表"
+ },
+ {
+  "word": "gym",
+  "phonetic": "/dʒɪm/",
+  "pos": "n.",
+  "gloss": "体育馆，健身房",
+  "src": "中考词表"
+ },
+ {
+  "word": "habit",
+  "phonetic": "/ˈhæbɪt/",
+  "pos": "n.",
+  "gloss": "习惯，习性",
+  "src": "中考词表"
+ },
+ {
+  "word": "hair",
+  "phonetic": "/heə(r)/",
+  "pos": "n.",
+  "gloss": "头发",
+  "src": "中考词表"
+ },
+ {
+  "word": "half",
+  "phonetic": "/hɑːf; (US) hæf/",
+  "pos": "adj. & n.",
+  "gloss": "半，一半，半个",
+  "src": "中考词表"
+ },
+ {
+  "word": "hall",
+  "phonetic": "/hɔːl/",
+  "pos": "n.",
+  "gloss": "大厅,会堂,礼堂;过道",
+  "src": "中考词表"
+ },
+ {
+  "word": "hamburger",
+  "phonetic": "/ˈhæmbɜːɡə(r)/",
+  "pos": "n.",
+  "gloss": "汉堡包",
+  "src": "中考词表"
+ },
+ {
+  "word": "hand",
+  "phonetic": "/hænd/",
+  "pos": "n. & v.",
+  "gloss": "手；指针；递;给;交付;交上",
+  "src": "中考词表"
+ },
+ {
+  "word": "handsome",
+  "phonetic": "/ˈhænsəm/",
+  "pos": "adj.",
+  "gloss": "（男子）英俊的，帅气的",
+  "src": "有道词典"
+ },
+ {
+  "word": "hang",
+  "phonetic": "/hæŋ/",
+  "pos": "v.",
+  "gloss": "悬挂，吊着；把…吊起  hang (hung, hung) 绞死",
+  "src": "中考词表"
+ },
+ {
+  "word": "happen",
+  "phonetic": "/ˈhæpən/",
+  "pos": "vi.",
+  "gloss": "（偶然）发生,碰巧",
+  "src": "中考词表"
+ },
+ {
+  "word": "happy",
+  "phonetic": "/ˈhæpɪ/",
+  "pos": "adj.",
+  "gloss": "幸福；快乐的，高兴的",
+  "src": "中考词表"
+ },
+ {
+  "word": "hard",
+  "phonetic": "/hɑːd/",
+  "pos": "adv. & adj.",
+  "gloss": "努力地；猛烈地；硬的；困难的",
+  "src": "中考词表"
+ },
+ {
+  "word": "hardly",
+  "phonetic": "/ˈhɑːdlɪ/",
+  "pos": "adv.",
+  "gloss": "几乎不",
+  "src": "中考词表"
+ },
+ {
+  "word": "harm",
+  "phonetic": "/hɑːm/",
+  "pos": "n. & v.",
+  "gloss": "伤害；损伤",
+  "src": "中考词表"
+ },
+ {
+  "word": "hat",
+  "phonetic": "/hæt/",
+  "pos": "n.",
+  "gloss": "帽子(一般指有边的)；礼帽",
+  "src": "中考词表"
+ },
+ {
+  "word": "hate",
+  "phonetic": "/heɪt/",
+  "pos": "vt. & n.",
+  "gloss": "恨，讨厌",
+  "src": "中考词表"
+ },
+ {
+  "word": "have",
+  "phonetic": "/hæv/",
+  "pos": "vt.",
+  "gloss": "有；吃；喝；进行",
+  "src": "中考词表"
+ },
+ {
+  "word": "he",
+  "phonetic": "/heɪ/",
+  "pos": "pron.",
+  "gloss": "他",
+  "src": "中考词表"
+ },
+ {
+  "word": "head",
+  "phonetic": "/hed/",
+  "pos": "n. & adj. & v.",
+  "gloss": "头；头脑；首脑；标题",
+  "src": "中考词表"
+ },
+ {
+  "word": "health",
+  "phonetic": "/helθ/",
+  "pos": "n.",
+  "gloss": "健康，卫生",
+  "src": "中考词表"
+ },
+ {
+  "word": "healthy",
+  "phonetic": "/ˈhelθɪ/",
+  "pos": "adj.",
+  "gloss": "健康的，健壮的",
+  "src": "中考词表"
+ },
+ {
+  "word": "hear",
+  "phonetic": "/hɪə(r)/",
+  "pos": "v.",
+  "gloss": "听见；听说",
+  "src": "中考词表"
+ },
+ {
+  "word": "heart",
+  "phonetic": "/hɑːt/",
+  "pos": "n.",
+  "gloss": "心,心脏,纸牌中的红桃",
+  "src": "中考词表"
+ },
+ {
+  "word": "heat",
+  "phonetic": "/hiːt/",
+  "pos": "n. & vt.",
+  "gloss": "热；把…加热",
+  "src": "中考词表"
+ },
+ {
+  "word": "heavy",
+  "phonetic": "/ˈhevɪ/",
+  "pos": "adj.",
+  "gloss": "重的",
+  "src": "中考词表"
+ },
+ {
+  "word": "height",
+  "phonetic": "/haɪt/",
+  "pos": "n.",
+  "gloss": "身高",
+  "src": "有道词典"
+ },
+ {
+  "word": "hello",
+  "phonetic": "/həˈləʊ/",
+  "pos": "int.",
+  "gloss": "喂；你好（表示打招呼，问候或唤起注意）",
+  "src": "中考词表"
+ },
+ {
+  "word": "help",
+  "phonetic": "/help/",
+  "pos": "n. & vt.",
+  "gloss": "帮助，帮忙",
+  "src": "中考词表"
+ },
+ {
+  "word": "helpful",
+  "phonetic": "/ˈhelpfʊl/",
+  "pos": "adj.",
+  "gloss": "有帮助的，有益的",
+  "src": "中考词表"
+ },
+ {
+  "word": "hen",
+  "phonetic": "/hen/",
+  "pos": "n.",
+  "gloss": "母鸡",
+  "src": "中考词表"
+ },
+ {
+  "word": "her",
+  "phonetic": "/hɜː(r)/",
+  "pos": "pron.",
+  "gloss": "她(宾格),她的",
+  "src": "中考词表"
+ },
+ {
+  "word": "here",
+  "phonetic": "/hɪə(r)/",
+  "pos": "adv.",
+  "gloss": "这里，在这里；向这里",
+  "src": "中考词表"
+ },
+ {
+  "word": "hero",
+  "phonetic": "/ˈhɪərəʊ/",
+  "pos": "n.",
+  "gloss": "英雄，勇士，男主角",
+  "src": "中考词表"
+ },
+ {
+  "word": "hers",
+  "phonetic": "/hɜːz/",
+  "pos": "pron.",
+  "gloss": "她的",
+  "src": "中考词表"
+ },
+ {
+  "word": "herself",
+  "phonetic": "/hɜːˈself/",
+  "pos": "pron.",
+  "gloss": "她自己",
+  "src": "中考词表"
+ },
+ {
+  "word": "hi",
+  "phonetic": "/haɪ/",
+  "pos": "int.",
+  "gloss": "你好（表示打招呼、问候或唤起注意）",
+  "src": "中考词表"
+ },
+ {
+  "word": "hide",
+  "phonetic": "/haɪd/",
+  "pos": "v.",
+  "gloss": "把…藏起来，隐藏",
+  "src": "中考词表"
+ },
+ {
+  "word": "high",
+  "phonetic": "/haɪ/",
+  "pos": "adj. & adv.",
+  "gloss": "高的;高度的；高地",
+  "src": "中考词表"
+ },
+ {
+  "word": "hike",
+  "phonetic": "/haɪk/",
+  "pos": "n. & v.",
+  "gloss": "徒步旅行，远足；远足，徒步旅行",
+  "src": "有道词典"
+ },
+ {
+  "word": "hill",
+  "phonetic": "/hɪl/",
+  "pos": "n.",
+  "gloss": "小山;丘陵;土堆;斜坡",
+  "src": "中考词表"
+ },
+ {
+  "word": "him",
+  "phonetic": "/hɪm/",
+  "pos": "pron.",
+  "gloss": "他（宾格）",
+  "src": "中考词表"
+ },
+ {
+  "word": "himself",
+  "phonetic": "/hɪmˈself/",
+  "pos": "pron.",
+  "gloss": "他自己",
+  "src": "中考词表"
+ },
+ {
+  "word": "his",
+  "phonetic": "/hɪz/",
+  "pos": "pron.",
+  "gloss": "他的",
+  "src": "中考词表"
+ },
+ {
+  "word": "history",
+  "phonetic": "/ˈhɪstərɪ/",
+  "pos": "n.",
+  "gloss": "历史，历史学",
+  "src": "中考词表"
+ },
+ {
+  "word": "hit",
+  "phonetic": "/hɪt/",
+  "pos": "n. & vt.",
+  "gloss": "打,撞,击中",
+  "src": "中考词表"
+ },
+ {
+  "word": "hobby",
+  "phonetic": "/ˈhɔbi/",
+  "pos": "n.",
+  "gloss": "业余爱好，嗜好",
+  "src": "中考词表"
+ },
+ {
+  "word": "hold",
+  "phonetic": "/həʊld/",
+  "pos": "vt.",
+  "gloss": "拿；抱；握住；举行",
+  "src": "中考词表"
+ },
+ {
+  "word": "hole",
+  "phonetic": "/həʊl/",
+  "pos": "n.",
+  "gloss": "洞，坑",
+  "src": "中考词表"
+ },
+ {
+  "word": "holiday",
+  "phonetic": "/ˈhɔlədi/",
+  "pos": "n.",
+  "gloss": "假日；假期",
+  "src": "中考词表"
+ },
+ {
+  "word": "home",
+  "phonetic": "/həʊm/",
+  "pos": "n. & adv.",
+  "gloss": "家；到家；回家",
+  "src": "中考词表"
+ },
+ {
+  "word": "hometown",
+  "phonetic": "/ˈhəʊmtaʊn/",
+  "pos": "n.",
+  "gloss": "故乡",
+  "src": "中考词表"
+ },
+ {
+  "word": "homework",
+  "phonetic": "/ˈhəʊmwɜːk/",
+  "pos": "n.",
+  "gloss": "家庭作业",
+  "src": "中考词表"
+ },
+ {
+  "word": "honest",
+  "phonetic": "/ˈɔnɪst/",
+  "pos": "adj.",
+  "gloss": "诚实的，正直的",
+  "src": "中考词表"
+ },
+ {
+  "word": "honey",
+  "phonetic": "/ˈhʌni/",
+  "pos": "n. & v.",
+  "gloss": "蜂蜜；对……说甜言蜜语",
+  "src": "有道词典"
+ },
+ {
+  "word": "honour",
+  "phonetic": "/ˈɒnə(r)/",
+  "pos": "n. & v.",
+  "gloss": "尊敬；尊敬",
+  "src": "有道词典"
+ },
+ {
+  "word": "hope",
+  "phonetic": "/həʊp/",
+  "pos": "n. & v.",
+  "gloss": "希望",
+  "src": "中考词表"
+ },
+ {
+  "word": "horse",
+  "phonetic": "/hɔːs/",
+  "pos": "n.",
+  "gloss": "马",
+  "src": "中考词表"
+ },
+ {
+  "word": "hospital",
+  "phonetic": "/ˈhɔspɪt(ə)l/",
+  "pos": "n.",
+  "gloss": "医院",
+  "src": "中考词表"
+ },
+ {
+  "word": "host",
+  "phonetic": "/həʊst/",
+  "pos": "n. & v.",
+  "gloss": "主人；主办，做……的东道主",
+  "src": "有道词典"
+ },
+ {
+  "word": "hostess",
+  "phonetic": "/ˈhəʊstəs/",
+  "pos": "n.",
+  "gloss": "女主人，女东道主",
+  "src": "有道词典"
+ },
+ {
+  "word": "hot",
+  "phonetic": "/hɔt,hʌt/",
+  "pos": "adj.",
+  "gloss": "热的",
+  "src": "中考词表"
+ },
+ {
+  "word": "hotel",
+  "phonetic": "/həʊˈtel/",
+  "pos": "n.",
+  "gloss": "旅馆，饭店，宾馆",
+  "src": "中考词表"
+ },
+ {
+  "word": "hour",
+  "phonetic": "/ˈaʊə(r)/",
+  "pos": "n.",
+  "gloss": "小时",
+  "src": "中考词表"
+ },
+ {
+  "word": "house",
+  "phonetic": "/haʊs/",
+  "pos": "n.",
+  "gloss": "房子；住宅",
+  "src": "中考词表"
+ },
+ {
+  "word": "housework",
+  "phonetic": "/ˈhaʊswɜːk/",
+  "pos": "n.",
+  "gloss": "家务劳动",
+  "src": "中考词表"
+ },
+ {
+  "word": "how",
+  "phonetic": "/haʊ/",
+  "pos": "adv.",
+  "gloss": "怎样,如何；多么",
+  "src": "中考词表"
+ },
+ {
+  "word": "however",
+  "phonetic": "/haʊˈevə(r)/",
+  "pos": "adv. & conj.",
+  "gloss": "可是；然而，可是，尽管如此",
+  "src": "中考词表"
+ },
+ {
+  "word": "hug",
+  "phonetic": "/hʌɡ/",
+  "pos": "v.",
+  "gloss": "拥抱",
+  "src": "中考词表"
+ },
+ {
+  "word": "huge",
+  "phonetic": "/hjuːdʒ/",
+  "pos": "adj.",
+  "gloss": "巨大的，庞大的",
+  "src": "中考词表"
+ },
+ {
+  "word": "human",
+  "phonetic": "/ˈhjuːmən/",
+  "pos": "adj.",
+  "gloss": "人的，人类的",
+  "src": "中考词表"
+ },
+ {
+  "word": "humour",
+  "phonetic": "/ˈhjuːmə(r)/",
+  "pos": "n. & v.",
+  "gloss": "幽默，幽默感；迁就，迎合",
+  "src": "有道词典"
+ },
+ {
+  "word": "hungry",
+  "phonetic": "/ˈhʌŋɡrɪ/",
+  "pos": "adj.",
+  "gloss": "（饥）饿的",
+  "src": "中考词表"
+ },
+ {
+  "word": "hunt",
+  "phonetic": "/hʌnt/",
+  "pos": "v. & n.",
+  "gloss": "打猎，猎取；搜索，寻找",
+  "src": "有道词典"
+ },
+ {
+  "word": "hurry",
+  "phonetic": "/ˈhʌrɪ/",
+  "pos": "vi.",
+  "gloss": "赶快；急忙",
+  "src": "中考词表"
+ },
+ {
+  "word": "hurt",
+  "phonetic": "/hɜːt/",
+  "pos": "vt.",
+  "gloss": "伤害，受伤；伤人感情",
+  "src": "中考词表"
+ },
+ {
+  "word": "husband",
+  "phonetic": "/ˈhʌzbənd/",
+  "pos": "n.",
+  "gloss": "丈夫",
+  "src": "中考词表"
+ },
+ {
+  "word": "I",
+  "phonetic": "/aɪ/",
+  "pos": "pron.",
+  "gloss": "我",
+  "src": "中考词表"
+ },
+ {
+  "word": "ice",
+  "phonetic": "/aɪs/",
+  "pos": "n.",
+  "gloss": "冰",
+  "src": "中考词表"
+ },
+ {
+  "word": "idea",
+  "phonetic": "/aɪˈdɪə/",
+  "pos": "n.",
+  "gloss": "主意,意见,打算,想法",
+  "src": "中考词表"
+ },
+ {
+  "word": "if",
+  "phonetic": "/ɪf/",
+  "pos": "conj.",
+  "gloss": "如果,假使,是否,是不是",
+  "src": "中考词表"
+ },
+ {
+  "word": "ill",
+  "phonetic": "/ɪl/",
+  "pos": "adj.",
+  "gloss": "有病的；不健康的",
+  "src": "中考词表"
+ },
+ {
+  "word": "illness",
+  "phonetic": "/ˈɪlnɪs/",
+  "pos": "n.",
+  "gloss": "疾病",
+  "src": "中考词表"
+ },
+ {
+  "word": "imagine",
+  "phonetic": "/ɪˈmædʒɪn/",
+  "pos": "vt.",
+  "gloss": "想像，设想",
+  "src": "中考词表"
+ },
+ {
+  "word": "important",
+  "phonetic": "/ɪmˈpɔːtənt/",
+  "pos": "adj.",
+  "gloss": "重要的",
+  "src": "中考词表"
+ },
+ {
+  "word": "impossible",
+  "phonetic": "/ɪmˈpɔsɪb(ə)l/",
+  "pos": "adj.",
+  "gloss": "不可能的",
+  "src": "中考词表"
+ },
+ {
+  "word": "improve",
+  "phonetic": "/ɪmˈpruːv/",
+  "pos": "vt.",
+  "gloss": "改进，更新",
+  "src": "中考词表"
+ },
+ {
+  "word": "in",
+  "phonetic": "/ɪn/",
+  "pos": "prep. & adv.",
+  "gloss": "在…里(内)；在；在家，在内，向内",
+  "src": "中考词表"
+ },
+ {
+  "word": "include",
+  "phonetic": "/ɪnˈkluːd/",
+  "pos": "vt.",
+  "gloss": "包含，包括",
+  "src": "中考词表"
+ },
+ {
+  "word": "increase",
+  "phonetic": "/ɪnˈkriːs/",
+  "pos": "v. & n.",
+  "gloss": "增加，繁殖",
+  "src": "中考词表"
+ },
+ {
+  "word": "industry",
+  "phonetic": "/ˈɪndəstri/",
+  "pos": "n.",
+  "gloss": "工业，生产制造",
+  "src": "有道词典"
+ },
+ {
+  "word": "influence",
+  "phonetic": "/ˈɪnfluəns/",
+  "pos": "n. & v.",
+  "gloss": "影响，作用；影响，对……起作用",
+  "src": "有道词典"
+ },
+ {
+  "word": "information",
+  "phonetic": "/ɪnfəˈmeɪʃ(ə)n/",
+  "pos": "n.",
+  "gloss": "信息",
+  "src": "中考词表"
+ },
+ {
+  "word": "insect",
+  "phonetic": "/ˈɪnsekt/",
+  "pos": "n.",
+  "gloss": "昆虫",
+  "src": "中考词表"
+ },
+ {
+  "word": "inside",
+  "phonetic": "/ɪnˈsaɪd/",
+  "pos": "prep. & adv.",
+  "gloss": "在…里面；在里面",
+  "src": "中考词表"
+ },
+ {
+  "word": "instead",
+  "phonetic": "/ɪnˈsted/",
+  "pos": "adv.",
+  "gloss": "代替，顶替，反而",
+  "src": "有道词典"
+ },
+ {
+  "word": "instruction",
+  "phonetic": "/ɪnˈstrʌkʃ(ə)n/",
+  "pos": "n.",
+  "gloss": "说明,须知;教导",
+  "src": "中考词表"
+ },
+ {
+  "word": "instrument",
+  "phonetic": "/ˈɪnstrəmənt/",
+  "pos": "n. & v.",
+  "gloss": "器械；给……装备测量仪器",
+  "src": "有道词典"
+ },
+ {
+  "word": "interest",
+  "phonetic": "/ˈɪntrɪst/",
+  "pos": "n.",
+  "gloss": "兴趣，趣味;利息",
+  "src": "中考词表"
+ },
+ {
+  "word": "interesting",
+  "phonetic": "/ˈɪntrɪstɪŋ/",
+  "pos": "adj.",
+  "gloss": "有趣的",
+  "src": "中考词表"
+ },
+ {
+  "word": "international",
+  "phonetic": "/ɪntəˈnæʃən(ə)l/",
+  "pos": "adj.",
+  "gloss": "国际的",
+  "src": "中考词表"
+ },
+ {
+  "word": "Internet",
+  "phonetic": "/ˈɪntənet/",
+  "pos": "n.",
+  "gloss": "互联网，英特网",
+  "src": "中考词表"
+ },
+ {
+  "word": "interview",
+  "phonetic": "/ˈɪntəvjuː/",
+  "pos": "v. & n.",
+  "gloss": "面试，面谈；面试，面谈",
+  "src": "有道词典"
+ },
+ {
+  "word": "into",
+  "phonetic": "/ˈɪntʊ, ˈɪntə/",
+  "pos": "prep.",
+  "gloss": "到…里;向内；变成",
+  "src": "中考词表"
+ },
+ {
+  "word": "introduce",
+  "phonetic": "/ɪntrəˈdjuːs; (US) -duːs/",
+  "pos": "vt.",
+  "gloss": "介绍",
+  "src": "中考词表"
+ },
+ {
+  "word": "invent",
+  "phonetic": "/ɪnˈvent/",
+  "pos": "vt.",
+  "gloss": "发明，创造",
+  "src": "中考词表"
+ },
+ {
+  "word": "invite",
+  "phonetic": "/ɪnˈvaɪt/",
+  "pos": "vt.",
+  "gloss": "邀请，招待",
+  "src": "中考词表"
+ },
+ {
+  "word": "island",
+  "phonetic": "/ˈaɪlənd/",
+  "pos": "n.",
+  "gloss": "岛",
+  "src": "中考词表"
+ },
+ {
+  "word": "it",
+  "phonetic": "/ɪt/",
+  "pos": "pron.",
+  "gloss": "它",
+  "src": "中考词表"
+ },
+ {
+  "word": "its",
+  "phonetic": "/ɪts/",
+  "pos": "pron.",
+  "gloss": "它的",
+  "src": "中考词表"
+ },
+ {
+  "word": "itself",
+  "phonetic": "/ɪtˈself/",
+  "pos": "pron.",
+  "gloss": "它自己",
+  "src": "中考词表"
+ },
+ {
+  "word": "jacket",
+  "phonetic": "/ˈdʒækɪt/",
+  "pos": "n.",
+  "gloss": "短上衣，夹克衫",
+  "src": "中考词表"
+ },
+ {
+  "word": "jeans",
+  "phonetic": "/dʒiːnz/",
+  "pos": "n.",
+  "gloss": "牛仔裤（复数）",
+  "src": "人工校对"
+ },
+ {
+  "word": "job",
+  "phonetic": "/dʒɔb/",
+  "pos": "n.",
+  "gloss": "（一份）工作",
+  "src": "中考词表"
+ },
+ {
+  "word": "jog",
+  "phonetic": "/dʒɒɡ/",
+  "pos": "v. & n.",
+  "gloss": "慢跑；慢跑锻炼",
+  "src": "有道词典"
+ },
+ {
+  "word": "join",
+  "phonetic": "/dʒɔɪn/",
+  "pos": "v.",
+  "gloss": "参加,加入;连接;会合",
+  "src": "中考词表"
+ },
+ {
+  "word": "joke",
+  "phonetic": "/dʒəʊk/",
+  "pos": "n.",
+  "gloss": "笑话",
+  "src": "中考词表"
+ },
+ {
+  "word": "journey",
+  "phonetic": "/ˈdʒɜːnɪ/",
+  "pos": "n.",
+  "gloss": "旅行，路程",
+  "src": "中考词表"
+ },
+ {
+  "word": "joy",
+  "phonetic": "/dʒɔɪ/",
+  "pos": "n.",
+  "gloss": "欢乐，高兴，乐趣",
+  "src": "中考词表"
+ },
+ {
+  "word": "judge",
+  "phonetic": "/dʒʌdʒ/",
+  "pos": "n. & vt.",
+  "gloss": "裁判；审判员；法官；判断，断定",
+  "src": "中考词表"
+ },
+ {
+  "word": "juice",
+  "phonetic": "/dʒuːs/",
+  "pos": "n.",
+  "gloss": "汁、液",
+  "src": "中考词表"
+ },
+ {
+  "word": "jump",
+  "phonetic": "/dʒʌmp/",
+  "pos": "n. & v.",
+  "gloss": "跳跃；跳变；惊起；猛扑",
+  "src": "中考词表"
+ },
+ {
+  "word": "junior",
+  "phonetic": "/ˈdʒuːnɪə(r)/",
+  "pos": "adj.",
+  "gloss": "初级的；年少的",
+  "src": "中考词表"
+ },
+ {
+  "word": "just",
+  "phonetic": "/dʒʌst/",
+  "pos": "adv. & adj.",
+  "gloss": "刚才；恰好；不过；仅",
+  "src": "中考词表"
+ },
+ {
+  "word": "keep",
+  "phonetic": "/kiːp/",
+  "pos": "v. & vt.",
+  "gloss": "保持；保存；继续不断；培育，饲养",
+  "src": "中考词表"
+ },
+ {
+  "word": "key",
+  "phonetic": "/kiː/",
+  "pos": "n.",
+  "gloss": "钥匙;答案;键;关键",
+  "src": "中考词表"
+ },
+ {
+  "word": "keyboard",
+  "phonetic": "/kiːbɔːd/",
+  "pos": "n.",
+  "gloss": "键盘",
+  "src": "中考词表"
+ },
+ {
+  "word": "kick",
+  "phonetic": "/kɪk/",
+  "pos": "v. & n.",
+  "gloss": "踢",
+  "src": "中考词表"
+ },
+ {
+  "word": "kid",
+  "phonetic": "/kɪd/",
+  "pos": "n.",
+  "gloss": "小孩",
+  "src": "中考词表"
+ },
+ {
+  "word": "kill",
+  "phonetic": "/kɪl/",
+  "pos": "v.",
+  "gloss": "杀死，弄死",
+  "src": "中考词表"
+ },
+ {
+  "word": "kilo",
+  "phonetic": "/ˈkiːləʊ/",
+  "pos": "n.",
+  "gloss": "千克；千米",
+  "src": "中考词表"
+ },
+ {
+  "word": "kilometre",
+  "phonetic": "/'kiləumi:tə(r)/",
+  "pos": "n.",
+  "gloss": "千米（公里）",
+  "src": "中考词表"
+ },
+ {
+  "word": "kind",
+  "phonetic": "/kaɪnd/",
+  "pos": "n. & adj.",
+  "gloss": "种;类；善良,友好的",
+  "src": "中考词表"
+ },
+ {
+  "word": "king",
+  "phonetic": "/kɪŋ/",
+  "pos": "n.",
+  "gloss": "国王",
+  "src": "中考词表"
+ },
+ {
+  "word": "kiss",
+  "phonetic": "/kɪs/",
+  "pos": "n. & vt.",
+  "gloss": "吻，亲吻",
+  "src": "中考词表"
+ },
+ {
+  "word": "kitchen",
+  "phonetic": "/ˈkɪtʃɪn/",
+  "pos": "n.",
+  "gloss": "厨房",
+  "src": "中考词表"
+ },
+ {
+  "word": "kite",
+  "phonetic": "/kaɪt/",
+  "pos": "n.",
+  "gloss": "风筝",
+  "src": "中考词表"
+ },
+ {
+  "word": "knee",
+  "phonetic": "/niː/",
+  "pos": "n.",
+  "gloss": "膝盖",
+  "src": "中考词表"
+ },
+ {
+  "word": "knife",
+  "phonetic": "/naɪf/",
+  "pos": "n.",
+  "gloss": "(复 knives)；小刀;匕首;刀片",
+  "src": "中考词表"
+ },
+ {
+  "word": "knock",
+  "phonetic": "/nɔk/",
+  "pos": "n. & v.",
+  "gloss": "敲；打；击",
+  "src": "中考词表"
+ },
+ {
+  "word": "know",
+  "phonetic": "/nəʊ/",
+  "pos": "v.",
+  "gloss": "知道，了解；认识；懂得",
+  "src": "中考词表"
+ },
+ {
+  "word": "knowledge",
+  "phonetic": "/ˈnɔlɪdʒ/",
+  "pos": "n.",
+  "gloss": "知识，学问",
+  "src": "中考词表"
+ },
+ {
+  "word": "lab",
+  "phonetic": "/læb/",
+  "pos": "",
+  "gloss": "= laboratory n. 实验室",
+  "src": "中考词表"
+ },
+ {
+  "word": "lady",
+  "phonetic": "/ˈleɪdɪ/",
+  "pos": "n.",
+  "gloss": "女士，夫人",
+  "src": "中考词表"
+ },
+ {
+  "word": "lake",
+  "phonetic": "/leɪk/",
+  "pos": "n.",
+  "gloss": "湖",
+  "src": "中考词表"
+ },
+ {
+  "word": "lamp",
+  "phonetic": "/læmp/",
+  "pos": "n.",
+  "gloss": "灯，油灯；光源",
+  "src": "中考词表"
+ },
+ {
+  "word": "land",
+  "phonetic": "/lænd/",
+  "pos": "n. & v.",
+  "gloss": "陆地,土地；登岸(陆)降落",
+  "src": "中考词表"
+ },
+ {
+  "word": "landscape",
+  "phonetic": "/ˈlændskeɪp/",
+  "pos": "n. & v.",
+  "gloss": "（陆上，尤指乡村的）风景，景色；对……做景观美化，美化……的环境",
+  "src": "有道词典"
+ },
+ {
+  "word": "language",
+  "phonetic": "/ˈlæŋɡwɪdʒ/",
+  "pos": "n.",
+  "gloss": "语言",
+  "src": "中考词表"
+ },
+ {
+  "word": "lantern",
+  "phonetic": "/ˈlæntən/",
+  "pos": "n.",
+  "gloss": "灯笼，提灯",
+  "src": "有道词典"
+ },
+ {
+  "word": "laptop",
+  "phonetic": "/ˈlæptɒp/",
+  "pos": "n.",
+  "gloss": "膝上型计算机，便携式电脑（=laptop computer）",
+  "src": "有道词典"
+ },
+ {
+  "word": "large",
+  "phonetic": "/lɑːdʒ/",
+  "pos": "adj.",
+  "gloss": "大的；巨大的",
+  "src": "中考词表"
+ },
+ {
+  "word": "last",
+  "phonetic": "/lɑːst; (US) læst/",
+  "pos": "adj. & adv. & n. & v.",
+  "gloss": "最后的；最后地；最后；持续",
+  "src": "中考词表"
+ },
+ {
+  "word": "late",
+  "phonetic": "/leɪt/",
+  "pos": "adj. & adv.",
+  "gloss": "晚的,迟的；晚地,迟地",
+  "src": "中考词表"
+ },
+ {
+  "word": "later",
+  "phonetic": "/ˈleɪtə(r)/",
+  "pos": "adj.",
+  "gloss": "晚些的，迟些的",
+  "src": "中考词表"
+ },
+ {
+  "word": "laugh",
+  "phonetic": "/lɑːf/",
+  "pos": "n. & v.",
+  "gloss": "笑，大笑；嘲笑",
+  "src": "中考词表"
+ },
+ {
+  "word": "law",
+  "phonetic": "/lɔː/",
+  "pos": "n.",
+  "gloss": "法律，法令；定律",
+  "src": "中考词表"
+ },
+ {
+  "word": "lawyer",
+  "phonetic": "/ˈlɔɪə(r)/",
+  "pos": "n. & v.",
+  "gloss": "律师；从事法律工作，当律师",
+  "src": "有道词典"
+ },
+ {
+  "word": "lay",
+  "phonetic": "/leɪ/",
+  "pos": "vt.",
+  "gloss": "放，搁",
+  "src": "中考词表"
+ },
+ {
+  "word": "lazy",
+  "phonetic": "/ˈleɪzɪ/",
+  "pos": "adj.",
+  "gloss": "懒惰的",
+  "src": "中考词表"
+ },
+ {
+  "word": "lead",
+  "phonetic": "/liːd/",
+  "pos": "v. & n.",
+  "gloss": "领导，带领；铅",
+  "src": "中考词表"
+ },
+ {
+  "word": "leaf",
+  "phonetic": "/liːf/",
+  "pos": "n.",
+  "gloss": "（树，菜）叶",
+  "src": "中考词表"
+ },
+ {
+  "word": "learn",
+  "phonetic": "/lɜːn/",
+  "pos": "vt.",
+  "gloss": "学，学习，学会",
+  "src": "中考词表"
+ },
+ {
+  "word": "least",
+  "phonetic": "/liːst/",
+  "pos": "n.",
+  "gloss": "最少，最少量",
+  "src": "中考词表"
+ },
+ {
+  "word": "leave",
+  "phonetic": "/liːv/",
+  "pos": "v.",
+  "gloss": "离开;把…留下，剩下",
+  "src": "中考词表"
+ },
+ {
+  "word": "left",
+  "phonetic": "/left/",
+  "pos": "adj. & adv. & n.",
+  "gloss": "左边的；向左；左,左边",
+  "src": "中考词表"
+ },
+ {
+  "word": "leg",
+  "phonetic": "/leɡ/",
+  "pos": "n.",
+  "gloss": "腿；腿脚；支柱",
+  "src": "中考词表"
+ },
+ {
+  "word": "lemon",
+  "phonetic": "/ˈlemən/",
+  "pos": "n. & adj.",
+  "gloss": "柠檬；柠檬色的",
+  "src": "有道词典"
+ },
+ {
+  "word": "lend",
+  "phonetic": "/lend/",
+  "pos": "vt.",
+  "gloss": "借(出),把…借给",
+  "src": "中考词表"
+ },
+ {
+  "word": "less",
+  "phonetic": "/les/",
+  "pos": "adj. & adv.",
+  "gloss": "少于,小于",
+  "src": "中考词表"
+ },
+ {
+  "word": "lesson",
+  "phonetic": "/ˈles(ə)n/",
+  "pos": "n. & vt.",
+  "gloss": "一节课，一课时；<古>给……上课",
+  "src": "有道词典"
+ },
+ {
+  "word": "let",
+  "phonetic": "/let/",
+  "pos": "vt.",
+  "gloss": "让",
+  "src": "中考词表"
+ },
+ {
+  "word": "letter",
+  "phonetic": "/ˈletə(r)/",
+  "pos": "n.",
+  "gloss": "信；字母",
+  "src": "中考词表"
+ },
+ {
+  "word": "level",
+  "phonetic": "/ˈlev(ə)l/",
+  "pos": "n. & adj.",
+  "gloss": "数量，程度；平坦的，水平的",
+  "src": "有道词典"
+ },
+ {
+  "word": "library",
+  "phonetic": "/ˈlaibrəri; (US) ˈlaibreri/",
+  "pos": "n.",
+  "gloss": "图书馆，图书室",
+  "src": "中考词表"
+ },
+ {
+  "word": "lie",
+  "phonetic": "/lai/",
+  "pos": "v. & n. & vi.",
+  "gloss": "躺;卧;平放;位于；(lied,lied) 说谎",
+  "src": "中考词表"
+ },
+ {
+  "word": "life",
+  "phonetic": "/laif/",
+  "pos": "n.",
+  "gloss": "生命；生涯；生活；人生",
+  "src": "中考词表"
+ },
+ {
+  "word": "lift",
+  "phonetic": "/lift/",
+  "pos": "v. & n.",
+  "gloss": "举起，抬起；（云、烟等）消散；（英）电梯",
+  "src": "中考词表"
+ },
+ {
+  "word": "light",
+  "phonetic": "/laɪt/",
+  "pos": "n. & vt. & adj.",
+  "gloss": "光，光亮；灯，灯光；点（火），点燃；明亮的",
+  "src": "中考词表"
+ },
+ {
+  "word": "lightning",
+  "phonetic": "/ˈlaɪtnɪŋ/",
+  "pos": "n. & adj.",
+  "gloss": "闪电；闪电般的，很快的",
+  "src": "有道词典"
+ },
+ {
+  "word": "like",
+  "phonetic": "/laɪk/",
+  "pos": "prep. & vt.",
+  "gloss": "像，跟…一样；喜欢，喜爱",
+  "src": "中考词表"
+ },
+ {
+  "word": "likely",
+  "phonetic": "/ˈlaɪkli/",
+  "pos": "adj. & adv.",
+  "gloss": "可能发生的；大概，很可能",
+  "src": "有道词典"
+ },
+ {
+  "word": "line",
+  "phonetic": "/laɪn/",
+  "pos": "n. & v.",
+  "gloss": "绳索，线，排，行，线路；画线于，（使）成行",
+  "src": "中考词表"
+ },
+ {
+  "word": "lion",
+  "phonetic": "/ˈlaɪən/",
+  "pos": "n.",
+  "gloss": "狮子",
+  "src": "中考词表"
+ },
+ {
+  "word": "list",
+  "phonetic": "/lɪst/",
+  "pos": "n.",
+  "gloss": "一览表，清单",
+  "src": "中考词表"
+ },
+ {
+  "word": "listen",
+  "phonetic": "/ˈlɪs(ə)n/",
+  "pos": "vi.",
+  "gloss": "听,仔细听",
+  "src": "中考词表"
+ },
+ {
+  "word": "literature",
+  "phonetic": "/ˈlɪtrətʃə(r); ˈlɪtərətʃə/",
+  "pos": "n.",
+  "gloss": "文学，文学作品",
+  "src": "有道词典"
+ },
+ {
+  "word": "litter",
+  "phonetic": "/ˈlɪtə(r)/",
+  "pos": "v.",
+  "gloss": "乱丢杂物",
+  "src": "中考词表"
+ },
+ {
+  "word": "little",
+  "phonetic": "/ˈlɪt(ə)l/",
+  "pos": "adj. & adv. & n.",
+  "gloss": "小的,少的；很少地, 稍许；没有多少",
+  "src": "中考词表"
+ },
+ {
+  "word": "live",
+  "phonetic": "/lɪv/",
+  "pos": "vi. & adj.",
+  "gloss": "生活;居住;活着；活的,活着的;现场（直播）的",
+  "src": "中考词表"
+ },
+ {
+  "word": "lively",
+  "phonetic": "/ˈlaɪvlɪ/",
+  "pos": "adj.",
+  "gloss": "活泼的;充满生气的",
+  "src": "中考词表"
+ },
+ {
+  "word": "local",
+  "phonetic": "/ˈləʊk(ə)l/",
+  "pos": "adj. & n.",
+  "gloss": "当地的，地方的；当地人，本地人",
+  "src": "有道词典"
+ },
+ {
+  "word": "lock",
+  "phonetic": "/lɔk/",
+  "pos": "n. & vt.",
+  "gloss": "锁；锁，锁上",
+  "src": "中考词表"
+ },
+ {
+  "word": "lonely",
+  "phonetic": "/ˈləʊnlɪ/",
+  "pos": "adj.",
+  "gloss": "孤独的，寂寞的",
+  "src": "中考词表"
+ },
+ {
+  "word": "long",
+  "phonetic": "/lɔŋ; (US) lɔːŋ/",
+  "pos": "adj. & adv.",
+  "gloss": "长的，远；长久",
+  "src": "中考词表"
+ },
+ {
+  "word": "look",
+  "phonetic": "/lʊk/",
+  "pos": "n. & v.",
+  "gloss": "看，瞧；看，观看；看起来",
+  "src": "中考词表"
+ },
+ {
+  "word": "lose",
+  "phonetic": "/luːz/",
+  "pos": "vt.",
+  "gloss": "失去，丢失",
+  "src": "中考词表"
+ },
+ {
+  "word": "loss",
+  "phonetic": "/lɒs/",
+  "pos": "n.",
+  "gloss": "失去，丧失",
+  "src": "有道词典"
+ },
+ {
+  "word": "lost",
+  "phonetic": "/lɒst/",
+  "pos": "adj. & v.",
+  "gloss": "迷路的，迷失的；遗失，丢失",
+  "src": "有道词典"
+ },
+ {
+  "word": "lot",
+  "phonetic": "/lɔt/",
+  "pos": "n.",
+  "gloss": "许多，好些",
+  "src": "中考词表"
+ },
+ {
+  "word": "loud",
+  "phonetic": "/laʊd/",
+  "pos": "adj.",
+  "gloss": "大声的",
+  "src": "中考词表"
+ },
+ {
+  "word": "love",
+  "phonetic": "/lʌv/",
+  "pos": "n. & vt.",
+  "gloss": "爱；热爱;很喜欢",
+  "src": "中考词表"
+ },
+ {
+  "word": "lovely",
+  "phonetic": "/ˈlʌvlɪ/",
+  "pos": "adj.",
+  "gloss": "美好的，可爱的",
+  "src": "中考词表"
+ },
+ {
+  "word": "low",
+  "phonetic": "/ləʊ/",
+  "pos": "adj. & adv.",
+  "gloss": "低；矮",
+  "src": "中考词表"
+ },
+ {
+  "word": "luck",
+  "phonetic": "/lʌk/",
+  "pos": "n.",
+  "gloss": "运气，好运",
+  "src": "中考词表"
+ },
+ {
+  "word": "lunch",
+  "phonetic": "/lʌntʃ/",
+  "pos": "n.",
+  "gloss": "午餐，午饭",
+  "src": "中考词表"
+ },
+ {
+  "word": "machine",
+  "phonetic": "/məˈʃiːn/",
+  "pos": "n.",
+  "gloss": "机器",
+  "src": "中考词表"
+ },
+ {
+  "word": "mad",
+  "phonetic": "/mæd/",
+  "pos": "adj.",
+  "gloss": "生气的，气愤的",
+  "src": "有道词典"
+ },
+ {
+  "word": "madam",
+  "phonetic": "/ˈmædəm/",
+  "pos": "n.",
+  "gloss": "夫人，女士，太太（对不知名女子的礼貌称呼）",
+  "src": "有道词典"
+ },
+ {
+  "word": "magazine",
+  "phonetic": "/mæɡəˈziːn/",
+  "pos": "n.",
+  "gloss": "杂志",
+  "src": "中考词表"
+ },
+ {
+  "word": "magic",
+  "phonetic": "/ˈmædʒɪk/",
+  "pos": "adj.",
+  "gloss": "有魔力的",
+  "src": "中考词表"
+ },
+ {
+  "word": "main",
+  "phonetic": "/meɪn/",
+  "pos": "adj.",
+  "gloss": "主要的",
+  "src": "中考词表"
+ },
+ {
+  "word": "make",
+  "phonetic": "/meɪk/",
+  "pos": "vt.",
+  "gloss": "制造,做;使得",
+  "src": "中考词表"
+ },
+ {
+  "word": "mall",
+  "phonetic": "/mɔːl; mæl/",
+  "pos": "n.",
+  "gloss": "购物中心，步行商业区",
+  "src": "有道词典"
+ },
+ {
+  "word": "man",
+  "phonetic": "/mæn/",
+  "pos": "n.",
+  "gloss": "成年男人;人类",
+  "src": "中考词表"
+ },
+ {
+  "word": "manage",
+  "phonetic": "/ˈmænɪdʒ/",
+  "pos": "v.",
+  "gloss": "管理；设法对付",
+  "src": "中考词表"
+ },
+ {
+  "word": "manner",
+  "phonetic": "/ˈmænə(r)/",
+  "pos": "n.",
+  "gloss": "态度，举止",
+  "src": "有道词典"
+ },
+ {
+  "word": "many",
+  "phonetic": "/ˈmenɪ/",
+  "pos": "pron. & adj.",
+  "gloss": "许多人（或物）；许多的",
+  "src": "中考词表"
+ },
+ {
+  "word": "map",
+  "phonetic": "/mæp/",
+  "pos": "n.",
+  "gloss": "地图",
+  "src": "中考词表"
+ },
+ {
+  "word": "mark",
+  "phonetic": "/mɑːk/",
+  "pos": "n. & vt.",
+  "gloss": "标记；标明,作记号于",
+  "src": "中考词表"
+ },
+ {
+  "word": "market",
+  "phonetic": "/ˈmɑːkɪt/",
+  "pos": "n.",
+  "gloss": "市场，集市",
+  "src": "中考词表"
+ },
+ {
+  "word": "marry",
+  "phonetic": "/ˈmærɪ/",
+  "pos": "v.",
+  "gloss": "（使）成婚，结婚",
+  "src": "中考词表"
+ },
+ {
+  "word": "master",
+  "phonetic": "/ˈmɑːstə(r)/",
+  "pos": "n. & v.",
+  "gloss": "雇主，主子；精通，掌握",
+  "src": "有道词典"
+ },
+ {
+  "word": "match",
+  "phonetic": "/mætʃ/",
+  "pos": "vt. & n.",
+  "gloss": "使相配，使成对；比赛，竞赛；火柴",
+  "src": "中考词表"
+ },
+ {
+  "word": "material",
+  "phonetic": "/məˈtɪəriəl/",
+  "pos": "n. & adj.",
+  "gloss": "衣料，布料；物质的，非精神上的",
+  "src": "有道词典"
+ },
+ {
+  "word": "maths",
+  "phonetic": "/mæθs/",
+  "pos": "n.",
+  "gloss": "数学",
+  "src": "人工校对"
+ },
+ {
+  "word": "matter",
+  "phonetic": "/ˈmætə(r)/",
+  "pos": "n. & vi.",
+  "gloss": "要紧事，要紧, 事情；问题；要紧，有重大关系",
+  "src": "中考词表"
+ },
+ {
+  "word": "may",
+  "phonetic": "/meɪ/",
+  "pos": "n.",
+  "gloss": "5月",
+  "src": "中考词表"
+ },
+ {
+  "word": "maybe",
+  "phonetic": "/ˈmeɪbiː/",
+  "pos": "adv.",
+  "gloss": "可能，大概，也许",
+  "src": "中考词表"
+ },
+ {
+  "word": "me",
+  "phonetic": "/miː, mɪ/",
+  "pos": "pron.",
+  "gloss": "我（宾格）",
+  "src": "中考词表"
+ },
+ {
+  "word": "meal",
+  "phonetic": "/miːl/",
+  "pos": "n.",
+  "gloss": "一餐（饭）",
+  "src": "中考词表"
+ },
+ {
+  "word": "mean",
+  "phonetic": "/miːn/",
+  "pos": "vt.",
+  "gloss": "意思,意指",
+  "src": "中考词表"
+ },
+ {
+  "word": "meaning",
+  "phonetic": "/ˈmiːnɪŋ/",
+  "pos": "n.",
+  "gloss": "意思，含意",
+  "src": "中考词表"
+ },
+ {
+  "word": "meat",
+  "phonetic": "/miːt/",
+  "pos": "n.",
+  "gloss": "（猪、牛、羊等的）肉",
+  "src": "中考词表"
+ },
+ {
+  "word": "medal",
+  "phonetic": "/ˈmed(ə)l/",
+  "pos": "n. & v.",
+  "gloss": "奖牌，勋章，纪念章；赢得奖章",
+  "src": "有道词典"
+ },
+ {
+  "word": "medical",
+  "phonetic": "/ˈmedɪk(ə)l/",
+  "pos": "adj. & n.",
+  "gloss": "医学的，医疗的；体格检查，健康检查",
+  "src": "有道词典"
+ },
+ {
+  "word": "medicine",
+  "phonetic": "/ˈmedsn; ˈmedɪsn/",
+  "pos": "n. & v.",
+  "gloss": "药物，药剂；用药物治疗，给……用药",
+  "src": "有道词典"
+ },
+ {
+  "word": "medium",
+  "phonetic": "/ˈmiːdiəm/",
+  "pos": "n. & adj.",
+  "gloss": "媒介，媒体；中等的，中间的，适中的",
+  "src": "有道词典"
+ },
+ {
+  "word": "meet",
+  "phonetic": "/miːt/",
+  "pos": "n.",
+  "gloss": "遇见，见到 会；集会",
+  "src": "中考词表"
+ },
+ {
+  "word": "meeting",
+  "phonetic": "/ˈmiːtɪŋ/",
+  "pos": "n.",
+  "gloss": "会,集会,会见,汇合点",
+  "src": "中考词表"
+ },
+ {
+  "word": "member",
+  "phonetic": "/ˈmembə(r)/",
+  "pos": "n.",
+  "gloss": "成员，会员",
+  "src": "中考词表"
+ },
+ {
+  "word": "mention",
+  "phonetic": "/ˈmenʃ(ə)n/",
+  "pos": "n. & vt.",
+  "gloss": "提及；记载；提到，说起",
+  "src": "中考词表"
+ },
+ {
+  "word": "menu",
+  "phonetic": "/ˈmenjuː/",
+  "pos": "n.",
+  "gloss": "菜单",
+  "src": "中考词表"
+ },
+ {
+  "word": "mess",
+  "phonetic": "/mes/",
+  "pos": "n. & v.",
+  "gloss": "肮脏，杂乱；弄脏，弄乱",
+  "src": "有道词典"
+ },
+ {
+  "word": "message",
+  "phonetic": "/ˈmesɪdʒ/",
+  "pos": "n.",
+  "gloss": "消息，音信",
+  "src": "中考词表"
+ },
+ {
+  "word": "method",
+  "phonetic": "/ˈmeθəd/",
+  "pos": "n.",
+  "gloss": "方法，办法",
+  "src": "有道词典"
+ },
+ {
+  "word": "metre",
+  "phonetic": "/'mi:tə/",
+  "pos": "n.",
+  "gloss": "米，公尺",
+  "src": "中考词表"
+ },
+ {
+  "word": "middle",
+  "phonetic": "/ˈmɪd(ə)l/",
+  "pos": "n.",
+  "gloss": "中间;当中;中级的",
+  "src": "中考词表"
+ },
+ {
+  "word": "might",
+  "phonetic": "/maɪt/",
+  "pos": "v. aux.",
+  "gloss": "(may的过去式，助动词) 可能，也许，或许",
+  "src": "中考词表"
+ },
+ {
+  "word": "mile",
+  "phonetic": "/maɪl/",
+  "pos": "n.",
+  "gloss": "英里",
+  "src": "中考词表"
+ },
+ {
+  "word": "milk",
+  "phonetic": "/mɪlk/",
+  "pos": "n. & vt.",
+  "gloss": "牛奶；挤奶",
+  "src": "中考词表"
+ },
+ {
+  "word": "mind",
+  "phonetic": "/maɪnd/",
+  "pos": "n. & v.",
+  "gloss": "思想,想法；介意,关心",
+  "src": "中考词表"
+ },
+ {
+  "word": "mine",
+  "phonetic": "/maɪn/",
+  "pos": "n. & vt. & pron.",
+  "gloss": "矿藏,矿山；开采(矿物)；我的",
+  "src": "中考词表"
+ },
+ {
+  "word": "minute",
+  "phonetic": "/ˈmɪnɪt/",
+  "pos": "n.",
+  "gloss": "分钟;一会儿，瞬间",
+  "src": "中考词表"
+ },
+ {
+  "word": "mirror",
+  "phonetic": "/ˈmɪrə(r)/",
+  "pos": "n.",
+  "gloss": "镜子",
+  "src": "中考词表"
+ },
+ {
+  "word": "Miss",
+  "phonetic": "/mɪs/",
+  "pos": "vt.",
+  "gloss": "失去，错过，缺",
+  "src": "中考词表"
+ },
+ {
+  "word": "mistake",
+  "phonetic": "/mɪsˈteɪk/",
+  "pos": "n. & vt.",
+  "gloss": "错误；弄错",
+  "src": "中考词表"
+ },
+ {
+  "word": "mix",
+  "phonetic": "/mɪks/",
+  "pos": "v. & n.",
+  "gloss": "（使）混合，（使）调和；混合体",
+  "src": "有道词典"
+ },
+ {
+  "word": "mobile",
+  "phonetic": "/ˈməubaɪl; (US) məubl/",
+  "pos": "adj.",
+  "gloss": "活动的，可移动的",
+  "src": "中考词表"
+ },
+ {
+  "word": "model",
+  "phonetic": "/ˈmɔd(ə)l/",
+  "pos": "n.",
+  "gloss": "模型,原形,范例,模范",
+  "src": "中考词表"
+ },
+ {
+  "word": "modern",
+  "phonetic": "/ˈmɔd(ə)n/",
+  "pos": "adj.",
+  "gloss": "现代的",
+  "src": "中考词表"
+ },
+ {
+  "word": "moment",
+  "phonetic": "/ˈməumənt/",
+  "pos": "n.",
+  "gloss": "片刻，瞬间",
+  "src": "中考词表"
+ },
+ {
+  "word": "money",
+  "phonetic": "/ˈmʌnɪ/",
+  "pos": "n.",
+  "gloss": "钱；货币",
+  "src": "中考词表"
+ },
+ {
+  "word": "monkey",
+  "phonetic": "/ˈmʌŋkɪ/",
+  "pos": "n.",
+  "gloss": "猴子",
+  "src": "中考词表"
+ },
+ {
+  "word": "month",
+  "phonetic": "/mʌnθ/",
+  "pos": "n.",
+  "gloss": "月，月份",
+  "src": "中考词表"
+ },
+ {
+  "word": "moon",
+  "phonetic": "/muːn/",
+  "pos": "n.",
+  "gloss": "月球；月光；月状物",
+  "src": "中考词表"
+ },
+ {
+  "word": "more",
+  "phonetic": "/mɔː(r)/",
+  "pos": "adv. & n.",
+  "gloss": "另外的;较多的;而且;更；更多的量",
+  "src": "中考词表"
+ },
+ {
+  "word": "morning",
+  "phonetic": "/ˈmɔːnɪŋ/",
+  "pos": "n.",
+  "gloss": "早晨，上午",
+  "src": "中考词表"
+ },
+ {
+  "word": "most",
+  "phonetic": "/məʊst; (US) mɔːst/",
+  "pos": "adj. & adv. & n.",
+  "gloss": "最多；大部分,大多数",
+  "src": "中考词表"
+ },
+ {
+  "word": "mother",
+  "phonetic": "/ˈmʌðə(r)/",
+  "pos": "n.",
+  "gloss": "母亲",
+  "src": "中考词表"
+ },
+ {
+  "word": "mountain",
+  "phonetic": "/ˈmaʊntɪn(z)/",
+  "pos": "n.",
+  "gloss": "山，山脉",
+  "src": "中考词表"
+ },
+ {
+  "word": "mouse",
+  "phonetic": "/maʊs/",
+  "pos": "n.",
+  "gloss": "鼠，耗子；（计算机）鼠标",
+  "src": "中考词表"
+ },
+ {
+  "word": "mouth",
+  "phonetic": "/maʊθ/",
+  "pos": "n.",
+  "gloss": "嘴，口",
+  "src": "中考词表"
+ },
+ {
+  "word": "move",
+  "phonetic": "/muːv/",
+  "pos": "v.",
+  "gloss": "移动，搬动，搬家",
+  "src": "中考词表"
+ },
+ {
+  "word": "movie",
+  "phonetic": "/ˈmuːvɪ/",
+  "pos": "n.",
+  "gloss": "（口语）电影",
+  "src": "中考词表"
+ },
+ {
+  "word": "Mr",
+  "phonetic": "/ˈmɪstə(r)/",
+  "pos": "n.",
+  "gloss": "先生（用于姓名前）",
+  "src": "中考词表"
+ },
+ {
+  "word": "Mrs",
+  "phonetic": "/ˈmɪsɪz/",
+  "pos": "n.",
+  "gloss": "夫人, 太太（称呼已婚妇女）",
+  "src": "中考词表"
+ },
+ {
+  "word": "Ms",
+  "phonetic": "/mɪz/",
+  "pos": "n.",
+  "gloss": "女士(用在婚姻状况不明的女子姓名前)",
+  "src": "中考词表"
+ },
+ {
+  "word": "much",
+  "phonetic": "/mʌtʃ/",
+  "pos": "adv.",
+  "gloss": "许多，大量，非常，更加",
+  "src": "中考词表"
+ },
+ {
+  "word": "museum",
+  "phonetic": "/mjuːˈzɪəm/",
+  "pos": "n.",
+  "gloss": "博物馆，博物院",
+  "src": "中考词表"
+ },
+ {
+  "word": "music",
+  "phonetic": "/ˈmjuːzɪk/",
+  "pos": "n.",
+  "gloss": "音乐，乐曲",
+  "src": "中考词表"
+ },
+ {
+  "word": "must",
+  "phonetic": "/mʌst/",
+  "pos": "v.",
+  "gloss": "必须,应当;必定是",
+  "src": "中考词表"
+ },
+ {
+  "word": "mutton",
+  "phonetic": "/ˈmʌt(ə)n/",
+  "pos": "n.",
+  "gloss": "羊肉",
+  "src": "中考词表"
+ },
+ {
+  "word": "my",
+  "phonetic": "/maɪ/",
+  "pos": "pron.",
+  "gloss": "我的",
+  "src": "中考词表"
+ },
+ {
+  "word": "myself",
+  "phonetic": "/maɪˈself/",
+  "pos": "pron.",
+  "gloss": "我自己",
+  "src": "中考词表"
+ },
+ {
+  "word": "name",
+  "phonetic": "/neɪm/",
+  "pos": "n. & vt.",
+  "gloss": "名字,姓名,名称；命名,名叫",
+  "src": "中考词表"
+ },
+ {
+  "word": "narrow",
+  "phonetic": "/ˈnærəʊ/",
+  "pos": "adj.",
+  "gloss": "狭窄的",
+  "src": "中考词表"
+ },
+ {
+  "word": "nation",
+  "phonetic": "/ˈneɪʃ(ə)n/",
+  "pos": "n.",
+  "gloss": "民族，国家",
+  "src": "中考词表"
+ },
+ {
+  "word": "nature",
+  "phonetic": "/ˈneɪtʃə(r)/",
+  "pos": "n.",
+  "gloss": "自然, 性质，种类",
+  "src": "中考词表"
+ },
+ {
+  "word": "near",
+  "phonetic": "/nɪə(r)/",
+  "pos": "adj. & adv. & prep.",
+  "gloss": "近的；附近，邻近；在…附近，靠近",
+  "src": "中考词表"
+ },
+ {
+  "word": "nearly",
+  "phonetic": "/ˈnɪəlɪ/",
+  "pos": "adv.",
+  "gloss": "将近，几乎",
+  "src": "中考词表"
+ },
+ {
+  "word": "necessary",
+  "phonetic": "/ˈnesisərɪ; (US) ˈnesəserɪ/",
+  "pos": "adj.",
+  "gloss": "必需的，必要的",
+  "src": "中考词表"
+ },
+ {
+  "word": "neck",
+  "phonetic": "/nek/",
+  "pos": "n.",
+  "gloss": "颈，脖子",
+  "src": "中考词表"
+ },
+ {
+  "word": "need",
+  "phonetic": "/niːd/",
+  "pos": "n. & aux. & v.",
+  "gloss": "需要,需求；需要,必须",
+  "src": "中考词表"
+ },
+ {
+  "word": "negative",
+  "phonetic": "/ˈneɡətɪv/",
+  "pos": "adj. & n.",
+  "gloss": "有害的，负面的；底片，负片",
+  "src": "有道词典"
+ },
+ {
+  "word": "neighbour",
+  "phonetic": "/ˈneibə(r)/",
+  "pos": "n.",
+  "gloss": "邻居，邻人",
+  "src": "中考词表"
+ },
+ {
+  "word": "neither",
+  "phonetic": "/ˈnaɪðə(r), ˈniːðə(r)/",
+  "pos": "adj.",
+  "gloss": "（两者）都不;也不",
+  "src": "中考词表"
+ },
+ {
+  "word": "nervous",
+  "phonetic": "/ˈnəːvəs/",
+  "pos": "adj.",
+  "gloss": "紧张不安的",
+  "src": "中考词表"
+ },
+ {
+  "word": "never",
+  "phonetic": "/ˈnevə(r)/",
+  "pos": "adv.",
+  "gloss": "决不，从来没有",
+  "src": "中考词表"
+ },
+ {
+  "word": "new",
+  "phonetic": "/njuː; (US) nuː/",
+  "pos": "adj.",
+  "gloss": "新的；新鲜的",
+  "src": "中考词表"
+ },
+ {
+  "word": "news",
+  "phonetic": "/njuːz; (US) nuːz/",
+  "pos": "n.",
+  "gloss": "新闻，消息",
+  "src": "中考词表"
+ },
+ {
+  "word": "newspaper",
+  "phonetic": "/njuːzˈpeɪpə(r); (US) nuːzˈpeɪpə(r)/",
+  "pos": "n.",
+  "gloss": "报纸",
+  "src": "中考词表"
+ },
+ {
+  "word": "next",
+  "phonetic": "/nekst/",
+  "pos": "adj. & adv.",
+  "gloss": "下一个的,紧挨着的，隔壁的；随后，然后，下一步",
+  "src": "中考词表"
+ },
+ {
+  "word": "nice",
+  "phonetic": "/naɪs/",
+  "pos": "adj.",
+  "gloss": "令人愉快;好的,漂亮的",
+  "src": "中考词表"
+ },
+ {
+  "word": "night",
+  "phonetic": "/naɪt/",
+  "pos": "n.",
+  "gloss": "夜；夜间",
+  "src": "中考词表"
+ },
+ {
+  "word": "no",
+  "phonetic": "/nəʊ/",
+  "pos": "adv. & adj.",
+  "gloss": "不,不是；没有,无,不",
+  "src": "中考词表"
+ },
+ {
+  "word": "nobody",
+  "phonetic": "/ˈnəʊbədɪ/",
+  "pos": "n. & pron.",
+  "gloss": "渺小人物；没有人，谁也不",
+  "src": "中考词表"
+ },
+ {
+  "word": "nod",
+  "phonetic": "/nɔd/",
+  "pos": "vi.",
+  "gloss": "点头",
+  "src": "中考词表"
+ },
+ {
+  "word": "noise",
+  "phonetic": "/nɔɪz/",
+  "pos": "n.",
+  "gloss": "声音，噪声，喧闹声",
+  "src": "中考词表"
+ },
+ {
+  "word": "none",
+  "phonetic": "/nʌn/",
+  "pos": "pron.",
+  "gloss": "无任何东西, 无一人",
+  "src": "中考词表"
+ },
+ {
+  "word": "noodle",
+  "phonetic": "/ˈnuːd(ə)l/",
+  "pos": "n.",
+  "gloss": "面条",
+  "src": "中考词表"
+ },
+ {
+  "word": "noon",
+  "phonetic": "/nuːn/",
+  "pos": "n.",
+  "gloss": "中午，正午",
+  "src": "中考词表"
+ },
+ {
+  "word": "nor",
+  "phonetic": "/nɔː(r)/",
+  "pos": "conj.",
+  "gloss": "也不",
+  "src": "中考词表"
+ },
+ {
+  "word": "normal",
+  "phonetic": "/ˈnɔːm(ə)l/",
+  "pos": "n. & adj.",
+  "gloss": "正常的（状态）",
+  "src": "中考词表"
+ },
+ {
+  "word": "north",
+  "phonetic": "/nɔːθ/",
+  "pos": "adj. & adv. & n.",
+  "gloss": "北的;朝北的；向（在,从）北方；北;北方;北部",
+  "src": "中考词表"
+ },
+ {
+  "word": "nose",
+  "phonetic": "/nəʊz/",
+  "pos": "n.",
+  "gloss": "鼻子",
+  "src": "中考词表"
+ },
+ {
+  "word": "not",
+  "phonetic": "/nɔt/",
+  "pos": "adv.",
+  "gloss": "不，没",
+  "src": "中考词表"
+ },
+ {
+  "word": "note",
+  "phonetic": "/nəʊt/",
+  "pos": "n.",
+  "gloss": "便条，笔记，注释；钞票，音调",
+  "src": "中考词表"
+ },
+ {
+  "word": "notebook",
+  "phonetic": "/ˈnəʊtbʊk/",
+  "pos": "n.",
+  "gloss": "笔记簿",
+  "src": "中考词表"
+ },
+ {
+  "word": "nothing",
+  "phonetic": "/ˈnʌθɪŋ/",
+  "pos": "n.",
+  "gloss": "没有东西,没有什么",
+  "src": "中考词表"
+ },
+ {
+  "word": "notice",
+  "phonetic": "/ˈnəʊtɪs/",
+  "pos": "n. & vt.",
+  "gloss": "布告，通告；注意；注意，注意到",
+  "src": "中考词表"
+ },
+ {
+  "word": "novel",
+  "phonetic": "/ˈnɔv(ə)l/",
+  "pos": "n.",
+  "gloss": "（长篇）小说",
+  "src": "中考词表"
+ },
+ {
+  "word": "now",
+  "phonetic": "/naʊ/",
+  "pos": "adv.",
+  "gloss": "现在",
+  "src": "中考词表"
+ },
+ {
+  "word": "number",
+  "phonetic": "/ˈnʌmbə(r)/",
+  "pos": "n.",
+  "gloss": "数,数字,号码,数量",
+  "src": "中考词表"
+ },
+ {
+  "word": "nurse",
+  "phonetic": "/nəːs/",
+  "pos": "n.",
+  "gloss": "护士；保姆；保育员",
+  "src": "中考词表"
+ },
+ {
+  "word": "o'clock",
+  "phonetic": "/əʃklɔk/",
+  "pos": "n.",
+  "gloss": "点钟",
+  "src": "中考词表"
+ },
+ {
+  "word": "object",
+  "phonetic": "/ˈɔbdʒɪkt/",
+  "pos": "n.",
+  "gloss": "物，物体；宾语",
+  "src": "中考词表"
+ },
+ {
+  "word": "ocean",
+  "phonetic": "/ˈəʊʃ(ə)n/",
+  "pos": "n.",
+  "gloss": "海洋",
+  "src": "中考词表"
+ },
+ {
+  "word": "of",
+  "phonetic": "/ɔv, əv; (US) ˈɔf/",
+  "pos": "prep.",
+  "gloss": "….的",
+  "src": "中考词表"
+ },
+ {
+  "word": "off",
+  "phonetic": "/ɔːf/",
+  "pos": "prep.",
+  "gloss": "离开,脱离,（走）开",
+  "src": "中考词表"
+ },
+ {
+  "word": "offer",
+  "phonetic": "/ˈɔfə(r)/",
+  "pos": "n. & vt.",
+  "gloss": "提供；建议",
+  "src": "中考词表"
+ },
+ {
+  "word": "office",
+  "phonetic": "/ˈɔfɪs/",
+  "pos": "n.",
+  "gloss": "办公室",
+  "src": "中考词表"
+ },
+ {
+  "word": "officer",
+  "phonetic": "/ˈɒfɪsə(r)/",
+  "pos": "n. & v.",
+  "gloss": "军官；配备军官",
+  "src": "有道词典"
+ },
+ {
+  "word": "often",
+  "phonetic": "/ˈɔf(ə)n; (US) ˈɔːfn/",
+  "pos": "adv.",
+  "gloss": "经常，常常",
+  "src": "中考词表"
+ },
+ {
+  "word": "oil",
+  "phonetic": "/ɔɪl/",
+  "pos": "n.",
+  "gloss": "油",
+  "src": "中考词表"
+ },
+ {
+  "word": "OK",
+  "phonetic": "/əʊˈkeɪ/",
+  "pos": "adv.",
+  "gloss": "（口语）好,对,不错",
+  "src": "中考词表"
+ },
+ {
+  "word": "old",
+  "phonetic": "/əʊld/",
+  "pos": "adj.",
+  "gloss": "老的，旧的",
+  "src": "中考词表"
+ },
+ {
+  "word": "Olympic",
+  "phonetic": "/əʊˈlɪmpɪk/",
+  "pos": "adj. & n.",
+  "gloss": "奥林匹克",
+  "src": "中考词表"
+ },
+ {
+  "word": "on",
+  "phonetic": "/ɔn/",
+  "pos": "prep. & adv.",
+  "gloss": "在…上（时），关于；接通；进行下去；（电灯）开",
+  "src": "中考词表"
+ },
+ {
+  "word": "once",
+  "phonetic": "/wʌns/",
+  "pos": "n. & adv. & conj.",
+  "gloss": "一次,一度,从前；一旦",
+  "src": "中考词表"
+ },
+ {
+  "word": "onion",
+  "phonetic": "/ˈʌnjən/",
+  "pos": "n.",
+  "gloss": "洋葱；洋葱头",
+  "src": "中考词表"
+ },
+ {
+  "word": "online",
+  "phonetic": "/ˌɒnˈlaɪn/",
+  "pos": "adj. & adv.",
+  "gloss": "（产品、服务或信息）在线的，网上的；在网上，利用网际网路（购买、获得等）",
+  "src": "有道词典"
+ },
+ {
+  "word": "only",
+  "phonetic": "/ˈəʊnlɪ/",
+  "pos": "adj. & adv.",
+  "gloss": "惟一的，仅有的；仅仅，只，才",
+  "src": "中考词表"
+ },
+ {
+  "word": "open",
+  "phonetic": "/ˈəʊpən/",
+  "pos": "adj. & vt.",
+  "gloss": "开着的,开的；开,打开",
+  "src": "中考词表"
+ },
+ {
+  "word": "opera",
+  "phonetic": "/ˈɔpərə/",
+  "pos": "n.",
+  "gloss": "歌剧",
+  "src": "中考词表"
+ },
+ {
+  "word": "operate",
+  "phonetic": "/ˈɔpəreɪt/",
+  "pos": "v.",
+  "gloss": "做手术，运转；实施，负责, 经营，管理",
+  "src": "中考词表"
+ },
+ {
+  "word": "opinion",
+  "phonetic": "/əˈpɪnjən/",
+  "pos": "n.",
+  "gloss": "看法，见解",
+  "src": "中考词表"
+ },
+ {
+  "word": "opposite",
+  "phonetic": "/ˈɒpəzɪt/",
+  "pos": "adj. & n.",
+  "gloss": "完全相反的，截然不同的；对立的人（或物），对立面",
+  "src": "有道词典"
+ },
+ {
+  "word": "or",
+  "phonetic": "/ə(r), ɔː(r)/",
+  "pos": "conj.",
+  "gloss": "或；就是；否则",
+  "src": "中考词表"
+ },
+ {
+  "word": "orange",
+  "phonetic": "/ˈɔrɪndʒ; (US) ˈɔːr-/",
+  "pos": "n. & adj.",
+  "gloss": "橘子，橙子，橘汁；橘色的，橙色的",
+  "src": "中考词表"
+ },
+ {
+  "word": "order",
+  "phonetic": "/ˈɔːdə(r)/",
+  "pos": "vt. & n.",
+  "gloss": "定购，定货；点菜；顺序",
+  "src": "中考词表"
+ },
+ {
+  "word": "organise",
+  "phonetic": "/ˈɔːɡənaɪz/",
+  "pos": "vt. & vi.",
+  "gloss": "（英式拼写，美式常作 organize）组织，安排，使系统化；组织起来",
+  "src": "有道词典"
+ },
+ {
+  "word": "other",
+  "phonetic": "/ˈʌðə(r)/",
+  "pos": "pron. & adj.",
+  "gloss": "别人，别的东西；别的,另外的",
+  "src": "中考词表"
+ },
+ {
+  "word": "our",
+  "phonetic": "/ˈaʊə(r)/",
+  "pos": "pron.",
+  "gloss": "我们的",
+  "src": "中考词表"
+ },
+ {
+  "word": "ours",
+  "phonetic": "/ˈaʊəz/",
+  "pos": "pron.",
+  "gloss": "我们的",
+  "src": "中考词表"
+ },
+ {
+  "word": "ourselves",
+  "phonetic": "/aʊəˈselvz/",
+  "pos": "pron.",
+  "gloss": "我们自己",
+  "src": "中考词表"
+ },
+ {
+  "word": "out",
+  "phonetic": "/aʊt/",
+  "pos": "adv.",
+  "gloss": "出外;在外,向外;熄",
+  "src": "中考词表"
+ },
+ {
+  "word": "outside",
+  "phonetic": "/aʊtˈsaɪd/",
+  "pos": "n. & adv. & prep.",
+  "gloss": "外面；在外面；向外面；在…外面",
+  "src": "中考词表"
+ },
+ {
+  "word": "oven",
+  "phonetic": "/ˈʌv(ə)n/",
+  "pos": "n.",
+  "gloss": "烤炉，烤箱",
+  "src": "有道词典"
+ },
+ {
+  "word": "over",
+  "phonetic": "/ˈəʊvə(r)/",
+  "pos": "prep. & adv.",
+  "gloss": "在…上方,越过,遍及；翻倒,遍布,越过,结束",
+  "src": "中考词表"
+ },
+ {
+  "word": "own",
+  "phonetic": "/əʊn/",
+  "pos": "adj. & v.",
+  "gloss": "自己的；拥有,所有",
+  "src": "中考词表"
+ },
+ {
+  "word": "pack",
+  "phonetic": "/pæk/",
+  "pos": "n. & v.",
+  "gloss": "包,捆;（猎犬、野兽的）一群；(为运输或储存而)打包",
+  "src": "中考词表"
+ },
+ {
+  "word": "packet",
+  "phonetic": "/ˈpækɪt/",
+  "pos": "n.",
+  "gloss": "小包裹，袋",
+  "src": "中考词表"
+ },
+ {
+  "word": "page",
+  "phonetic": "/peɪdʒ/",
+  "pos": "n.",
+  "gloss": "页，页码",
+  "src": "中考词表"
+ },
+ {
+  "word": "pain",
+  "phonetic": "/peɪn/",
+  "pos": "n.",
+  "gloss": "疼痛，疼",
+  "src": "中考词表"
+ },
+ {
+  "word": "paint",
+  "phonetic": "/peɪnt/",
+  "pos": "n. & vt.",
+  "gloss": "油漆；油漆,粉刷,绘画",
+  "src": "中考词表"
+ },
+ {
+  "word": "pair",
+  "phonetic": "/peə(r)/",
+  "pos": "n.",
+  "gloss": "一双，一对",
+  "src": "中考词表"
+ },
+ {
+  "word": "palace",
+  "phonetic": "/ˈpælɪs/",
+  "pos": "n.",
+  "gloss": "宫，宫殿",
+  "src": "中考词表"
+ },
+ {
+  "word": "pale",
+  "phonetic": "/peɪl/",
+  "pos": "adj.",
+  "gloss": "苍白的，灰白的",
+  "src": "中考词表"
+ },
+ {
+  "word": "pancake",
+  "phonetic": "/ˈpænkeɪk/",
+  "pos": "n. & v.",
+  "gloss": "薄煎（烤，烙）饼；（飞机）平坠降落",
+  "src": "有道词典"
+ },
+ {
+  "word": "panda",
+  "phonetic": "/ˈpændə/",
+  "pos": "n.",
+  "gloss": "熊猫",
+  "src": "中考词表"
+ },
+ {
+  "word": "paper",
+  "phonetic": "/ˈpeɪpə(r)/",
+  "pos": "n.",
+  "gloss": "纸；报纸",
+  "src": "中考词表"
+ },
+ {
+  "word": "paragraph",
+  "phonetic": "/ˈpærəɡrɑːf/",
+  "pos": "n. & v.",
+  "gloss": "（文章的）段，段落；把（文章）分段",
+  "src": "有道词典"
+ },
+ {
+  "word": "pardon",
+  "phonetic": "/ˈpɑːd(ə)n/",
+  "pos": "n.",
+  "gloss": "原谅,宽恕,对不起",
+  "src": "中考词表"
+ },
+ {
+  "word": "parent",
+  "phonetic": "/ˈpeərənt/",
+  "pos": "n.",
+  "gloss": "父(母)，双亲",
+  "src": "中考词表"
+ },
+ {
+  "word": "park",
+  "phonetic": "/pɑːk/",
+  "pos": "n. & vt.",
+  "gloss": "公园；停放（汽车）",
+  "src": "中考词表"
+ },
+ {
+  "word": "part",
+  "phonetic": "/pɑːt/",
+  "pos": "n. & adj.",
+  "gloss": "部分；角色；部件；零件",
+  "src": "中考词表"
+ },
+ {
+  "word": "partner",
+  "phonetic": "/ˈpɑːtnə(r)/",
+  "pos": "n. & v.",
+  "gloss": "（跳舞、玩游戏等的）搭档，同伴；成为搭档，合伙",
+  "src": "有道词典"
+ },
+ {
+  "word": "party",
+  "phonetic": "/ˈpɑːtɪ/",
+  "pos": "n.",
+  "gloss": "聚会，晚会；党派",
+  "src": "中考词表"
+ },
+ {
+  "word": "pass",
+  "phonetic": "/pɑːs; (US) pæs/",
+  "pos": "vt.",
+  "gloss": "传，递；经过；通过",
+  "src": "中考词表"
+ },
+ {
+  "word": "passage",
+  "phonetic": "/ˈpæsɪdʒ/",
+  "pos": "n.",
+  "gloss": "（文章等的）一节，一段；通道；走廊",
+  "src": "中考词表"
+ },
+ {
+  "word": "passenger",
+  "phonetic": "/ˈpæsɪndʒə(r)/",
+  "pos": "n.",
+  "gloss": "乘客，旅客",
+  "src": "中考词表"
+ },
+ {
+  "word": "passport",
+  "phonetic": "/ˈpɑːspɔːt; (US) ˈpæspɔːt/",
+  "pos": "n.",
+  "gloss": "护照",
+  "src": "中考词表"
+ },
+ {
+  "word": "past",
+  "phonetic": "/pɑːst; (US) pæst/",
+  "pos": "adv. & n. & prep.",
+  "gloss": "过；过去，昔日，往事；过…，走过某处",
+  "src": "中考词表"
+ },
+ {
+  "word": "patient",
+  "phonetic": "/ˈpeɪʃ(ə)nt/",
+  "pos": "n.",
+  "gloss": "病人",
+  "src": "中考词表"
+ },
+ {
+  "word": "pay",
+  "phonetic": "/peɪ/",
+  "pos": "v. & n.",
+  "gloss": "(paid, paid)；付钱，给…报酬；工资",
+  "src": "中考词表"
+ },
+ {
+  "word": "PE",
+  "phonetic": "/ˌpiː ˈiː/",
+  "pos": "abbr.",
+  "gloss": "体育课（physical education）",
+  "src": "人工校对"
+ },
+ {
+  "word": "peace",
+  "phonetic": "/piːs/",
+  "pos": "n.",
+  "gloss": "和平",
+  "src": "中考词表"
+ },
+ {
+  "word": "pear",
+  "phonetic": "/peə(r)/",
+  "pos": "n.",
+  "gloss": "梨子，梨树",
+  "src": "中考词表"
+ },
+ {
+  "word": "pen",
+  "phonetic": "/pen/",
+  "pos": "n.",
+  "gloss": "钢笔，笔",
+  "src": "中考词表"
+ },
+ {
+  "word": "pencil",
+  "phonetic": "/ˈpens(ə)l/",
+  "pos": "n.",
+  "gloss": "铅笔",
+  "src": "中考词表"
+ },
+ {
+  "word": "penguin",
+  "phonetic": "/ˈpeŋɡwɪn/",
+  "pos": "n.",
+  "gloss": "企鹅",
+  "src": "有道词典"
+ },
+ {
+  "word": "people",
+  "phonetic": "/ˈpiːp(ə)l/",
+  "pos": "n.",
+  "gloss": "人，人们；人民",
+  "src": "中考词表"
+ },
+ {
+  "word": "pepper",
+  "phonetic": "/ˈpepə(r)/",
+  "pos": "n.",
+  "gloss": "胡椒粉",
+  "src": "中考词表"
+ },
+ {
+  "word": "perfect",
+  "phonetic": "/ˈpɜːfɪkt/",
+  "pos": "adj. & v.",
+  "gloss": "无瑕的，完好的；完善，使完美",
+  "src": "有道词典"
+ },
+ {
+  "word": "perform",
+  "phonetic": "/pəˈfɔːm/",
+  "pos": "v.",
+  "gloss": "演出，表演",
+  "src": "有道词典"
+ },
+ {
+  "word": "perhaps",
+  "phonetic": "/pəˈhæps/",
+  "pos": "adv.",
+  "gloss": "可能，或",
+  "src": "中考词表"
+ },
+ {
+  "word": "period",
+  "phonetic": "/ˈpɪəriəd/",
+  "pos": "n. & adj.",
+  "gloss": "一段时间，时期；具有某个时代特征的",
+  "src": "有道词典"
+ },
+ {
+  "word": "person",
+  "phonetic": "/ˈpɜːs(ə)n/",
+  "pos": "n.",
+  "gloss": "人",
+  "src": "中考词表"
+ },
+ {
+  "word": "personal",
+  "phonetic": "/ˈpɜːsən(ə)l/",
+  "pos": "adj.",
+  "gloss": "个人的，私人的",
+  "src": "中考词表"
+ },
+ {
+  "word": "pet",
+  "phonetic": "/pet/",
+  "pos": "n.",
+  "gloss": "宠物，爱畜",
+  "src": "中考词表"
+ },
+ {
+  "word": "phone",
+  "phonetic": "/fəʊn/",
+  "pos": "v. & n.",
+  "gloss": "打电话；电话，电话机",
+  "src": "中考词表"
+ },
+ {
+  "word": "photo",
+  "phonetic": "/ˈfəʊtəʊ/",
+  "pos": "n.",
+  "gloss": "照片",
+  "src": "中考词表"
+ },
+ {
+  "word": "physics",
+  "phonetic": "/ˈfɪzɪks/",
+  "pos": "n.",
+  "gloss": "物理（学）",
+  "src": "中考词表"
+ },
+ {
+  "word": "piano",
+  "phonetic": "/pɪˈænəʊ/",
+  "pos": "n.",
+  "gloss": "钢琴",
+  "src": "中考词表"
+ },
+ {
+  "word": "pick",
+  "phonetic": "/pɪk/",
+  "pos": "v.",
+  "gloss": "拾起，采集；挑选",
+  "src": "中考词表"
+ },
+ {
+  "word": "picnic",
+  "phonetic": "/ˈpɪknɪk/",
+  "pos": "n. & v.",
+  "gloss": "野餐",
+  "src": "中考词表"
+ },
+ {
+  "word": "picture",
+  "phonetic": "/ˈpɪktʃə(r)/",
+  "pos": "n.",
+  "gloss": "图片，画片，照片",
+  "src": "中考词表"
+ },
+ {
+  "word": "pie",
+  "phonetic": "/paɪ/",
+  "pos": "n.",
+  "gloss": "甜馅饼",
+  "src": "中考词表"
+ },
+ {
+  "word": "piece",
+  "phonetic": "/pɪs/",
+  "pos": "n.",
+  "gloss": "一块（片，张，件…）",
+  "src": "中考词表"
+ },
+ {
+  "word": "pig",
+  "phonetic": "/pɪg/",
+  "pos": "n.",
+  "gloss": "猪",
+  "src": "中考词表"
+ },
+ {
+  "word": "pill",
+  "phonetic": "/pɪl/",
+  "pos": "n.",
+  "gloss": "药丸，药片",
+  "src": "中考词表"
+ },
+ {
+  "word": "pilot",
+  "phonetic": "/ˈpaɪlət/",
+  "pos": "n.",
+  "gloss": "飞行员",
+  "src": "中考词表"
+ },
+ {
+  "word": "ping-pong",
+  "phonetic": "/pɪŋ-pɔɡ/",
+  "pos": "n.",
+  "gloss": "乒乓球",
+  "src": "中考词表"
+ },
+ {
+  "word": "pink",
+  "phonetic": "/pɪŋk/",
+  "pos": "adj.",
+  "gloss": "粉红色的",
+  "src": "中考词表"
+ },
+ {
+  "word": "pioneer",
+  "phonetic": "/paɪəˈnɪə(r)/",
+  "pos": "n.",
+  "gloss": "先锋，开拓者",
+  "src": "中考词表"
+ },
+ {
+  "word": "pity",
+  "phonetic": "/ˈpɪtɪ/",
+  "pos": "n.",
+  "gloss": "怜悯，同情",
+  "src": "中考词表"
+ },
+ {
+  "word": "pizza",
+  "phonetic": "/ˈpiːtsə/",
+  "pos": "n.",
+  "gloss": "比萨饼",
+  "src": "人工校对"
+ },
+ {
+  "word": "place",
+  "phonetic": "/pleɪs/",
+  "pos": "n. & v.",
+  "gloss": "地方，处所；放置，安置，安排",
+  "src": "中考词表"
+ },
+ {
+  "word": "plan",
+  "phonetic": "/plæn/",
+  "pos": "n. & v.",
+  "gloss": "计划，打算",
+  "src": "中考词表"
+ },
+ {
+  "word": "plane",
+  "phonetic": "/pleɪn/",
+  "pos": "n.",
+  "gloss": "飞机",
+  "src": "中考词表"
+ },
+ {
+  "word": "planet",
+  "phonetic": "/ˈplænɪt/",
+  "pos": "n.",
+  "gloss": "行星",
+  "src": "中考词表"
+ },
+ {
+  "word": "plant",
+  "phonetic": "/plɑːnt; (US) ˈplænt/",
+  "pos": "vt. & n.",
+  "gloss": "种植，播种；植物",
+  "src": "中考词表"
+ },
+ {
+  "word": "plastic",
+  "phonetic": "/ˈplæstɪk/",
+  "pos": "adj.",
+  "gloss": "塑料的",
+  "src": "中考词表"
+ },
+ {
+  "word": "plate",
+  "phonetic": "/pleɪt/",
+  "pos": "n.",
+  "gloss": "板；片；牌；盘子",
+  "src": "中考词表"
+ },
+ {
+  "word": "play",
+  "phonetic": "/pleɪ/",
+  "pos": "v. & n.",
+  "gloss": "玩；打（球）；游戏；播放",
+  "src": "中考词表"
+ },
+ {
+  "word": "playground",
+  "phonetic": "/ˈpleɪgraʊnd/",
+  "pos": "n.",
+  "gloss": "操场，运动场",
+  "src": "中考词表"
+ },
+ {
+  "word": "please",
+  "phonetic": "/pliːz/",
+  "pos": "v.",
+  "gloss": "请,使人高兴,使人满意",
+  "src": "中考词表"
+ },
+ {
+  "word": "pleasure",
+  "phonetic": "/ˈpleʒə/",
+  "pos": "n.",
+  "gloss": "高兴，愉快",
+  "src": "中考词表"
+ },
+ {
+  "word": "plenty",
+  "phonetic": "/plenti/",
+  "pos": "n.",
+  "gloss": "充足，大量",
+  "src": "中考词表"
+ },
+ {
+  "word": "pocket",
+  "phonetic": "/ˈpɔkɪt/",
+  "pos": "n.",
+  "gloss": "（衣服的）口袋",
+  "src": "中考词表"
+ },
+ {
+  "word": "poem",
+  "phonetic": "/ˈpəʊɪm/",
+  "pos": "n.",
+  "gloss": "诗，韵文",
+  "src": "有道词典"
+ },
+ {
+  "word": "poet",
+  "phonetic": "/ˈpəʊɪt/",
+  "pos": "n.",
+  "gloss": "诗人",
+  "src": "有道词典"
+ },
+ {
+  "word": "point",
+  "phonetic": "/pɔɪnt/",
+  "pos": "v. & n.",
+  "gloss": "指，指向；点；分数",
+  "src": "中考词表"
+ },
+ {
+  "word": "police",
+  "phonetic": "/pəˈliːs/",
+  "pos": "n.",
+  "gloss": "警察，警务人员",
+  "src": "中考词表"
+ },
+ {
+  "word": "policeman",
+  "phonetic": "/pəˈliːsmən/",
+  "pos": "n.",
+  "gloss": "警察,巡警 policewoman ( -women)；女警察",
+  "src": "中考词表"
+ },
+ {
+  "word": "policewoman",
+  "phonetic": "/pəˈliːswʊmən/",
+  "pos": "n.",
+  "gloss": "女警察，女警官",
+  "src": "有道词典"
+ },
+ {
+  "word": "polite",
+  "phonetic": "/pəˈlaɪt/",
+  "pos": "adj.",
+  "gloss": "有礼貌的,有教养的",
+  "src": "中考词表"
+ },
+ {
+  "word": "pollute",
+  "phonetic": "/pəˈluːt/",
+  "pos": "vt.",
+  "gloss": "污染",
+  "src": "中考词表"
+ },
+ {
+  "word": "pool",
+  "phonetic": "/puːl/",
+  "pos": "n.",
+  "gloss": "水塘，水池",
+  "src": "中考词表"
+ },
+ {
+  "word": "poor",
+  "phonetic": "/pʊə(r)/",
+  "pos": "adj.",
+  "gloss": "贫穷；可怜；不好的,差的",
+  "src": "中考词表"
+ },
+ {
+  "word": "popular",
+  "phonetic": "/ˈpɔpjʊlə(r)/",
+  "pos": "adj.",
+  "gloss": "流行,大众,受欢迎的",
+  "src": "中考词表"
+ },
+ {
+  "word": "population",
+  "phonetic": "/pɔpjʊˈleɪʃ(ə)n/",
+  "pos": "n.",
+  "gloss": "人口，人数",
+  "src": "中考词表"
+ },
+ {
+  "word": "pork",
+  "phonetic": "/pɔːk/",
+  "pos": "n.",
+  "gloss": "猪肉",
+  "src": "中考词表"
+ },
+ {
+  "word": "porridge",
+  "phonetic": "/ˈpɔrɪdʒ; (US) ˈpɔːrɪdʒ/",
+  "pos": "n.",
+  "gloss": "稀饭，粥",
+  "src": "中考词表"
+ },
+ {
+  "word": "position",
+  "phonetic": "/pəˈzɪʃ(ə)n/",
+  "pos": "n. & v.",
+  "gloss": "位置，方位；安置，使处于",
+  "src": "有道词典"
+ },
+ {
+  "word": "positive",
+  "phonetic": "/ˈpɒzətɪv/",
+  "pos": "adj. & n.",
+  "gloss": "乐观的，有信心的；优势，优点",
+  "src": "有道词典"
+ },
+ {
+  "word": "possible",
+  "phonetic": "/ˈpɔsɪb(ə)l/",
+  "pos": "adj.",
+  "gloss": "可能的",
+  "src": "中考词表"
+ },
+ {
+  "word": "post",
+  "phonetic": "/pəʊst/",
+  "pos": "n. & v.",
+  "gloss": "邮政，邮寄，邮件；投寄；邮寄",
+  "src": "中考词表"
+ },
+ {
+  "word": "postcard",
+  "phonetic": "/ˈpəʊstkɑːd/",
+  "pos": "n.",
+  "gloss": "明信片",
+  "src": "中考词表"
+ },
+ {
+  "word": "postman",
+  "phonetic": "/ˈpəʊstmən/",
+  "pos": "n.",
+  "gloss": "邮递员",
+  "src": "中考词表"
+ },
+ {
+  "word": "pot",
+  "phonetic": "/pɒt/",
+  "pos": "n. & v.",
+  "gloss": "锅；把（植物）栽入盆中",
+  "src": "有道词典"
+ },
+ {
+  "word": "potato",
+  "phonetic": "/pəʊteɪtəʊ/",
+  "pos": "n.",
+  "gloss": "土豆，马铃薯",
+  "src": "中考词表"
+ },
+ {
+  "word": "pound",
+  "phonetic": "/paund/",
+  "pos": "n.",
+  "gloss": "磅；英镑",
+  "src": "中考词表"
+ },
+ {
+  "word": "pour",
+  "phonetic": "/paʊ(r)/",
+  "pos": "vi.",
+  "gloss": "倾泻，不断流出",
+  "src": "中考词表"
+ },
+ {
+  "word": "power",
+  "phonetic": "/ˈpaʊə(r)/",
+  "pos": "n. & v.",
+  "gloss": "控制力，操控力；驱动，推动（机器或车辆）",
+  "src": "有道词典"
+ },
+ {
+  "word": "practice",
+  "phonetic": "/ˈpræktɪs/",
+  "pos": "n. & v.",
+  "gloss": "实践，实际操作；练习",
+  "src": "有道词典"
+ },
+ {
+  "word": "praise",
+  "phonetic": "/preɪz/",
+  "pos": "n. & vt.",
+  "gloss": "赞扬，表扬",
+  "src": "中考词表"
+ },
+ {
+  "word": "prefer",
+  "phonetic": "/prɪˈfəː (r)/",
+  "pos": "vt.",
+  "gloss": "宁愿（选择）,更喜欢",
+  "src": "中考词表"
+ },
+ {
+  "word": "prepare",
+  "phonetic": "/prɪˈpeə(r)/",
+  "pos": "vt.",
+  "gloss": "准备,预备,调制,配制",
+  "src": "中考词表"
+ },
+ {
+  "word": "present",
+  "phonetic": "/ˈprez(ə)nt/",
+  "pos": "adj. & n. & vt.",
+  "gloss": "出现的，出席的；礼物，赠品；呈奉，奉送",
+  "src": "中考词表"
+ },
+ {
+  "word": "president",
+  "phonetic": "/ˈprezɪdənt/",
+  "pos": "n.",
+  "gloss": "总统，国家主席",
+  "src": "有道词典"
+ },
+ {
+  "word": "press",
+  "phonetic": "/pres/",
+  "pos": "vt. & n.",
+  "gloss": "压,按；新闻界,出版社",
+  "src": "中考词表"
+ },
+ {
+  "word": "pressure",
+  "phonetic": "/ˈpreʃə(r)/",
+  "pos": "n. & v.",
+  "gloss": "压力，挤压；对……施加压力，强迫",
+  "src": "有道词典"
+ },
+ {
+  "word": "pretty",
+  "phonetic": "/ˈprɪtɪ/",
+  "pos": "adj.",
+  "gloss": "漂亮的，俊俏的",
+  "src": "中考词表"
+ },
+ {
+  "word": "price",
+  "phonetic": "/praɪs/",
+  "pos": "n.",
+  "gloss": "价格，价钱",
+  "src": "中考词表"
+ },
+ {
+  "word": "pride",
+  "phonetic": "/praɪd/",
+  "pos": "n.",
+  "gloss": "自豪，骄傲",
+  "src": "中考词表"
+ },
+ {
+  "word": "primary",
+  "phonetic": "/ˈpraɪməri/",
+  "pos": "adj. & n.",
+  "gloss": "主要的，首要的；（选举过程中的党内）初选（=primary election）",
+  "src": "有道词典"
+ },
+ {
+  "word": "prince",
+  "phonetic": "/prɪns/",
+  "pos": "n.",
+  "gloss": "王子，王孙",
+  "src": "有道词典"
+ },
+ {
+  "word": "princess",
+  "phonetic": "/ˌprɪnˈses/",
+  "pos": "n.",
+  "gloss": "（除女王或王后外的）王室女成员，（尤指）公主",
+  "src": "有道词典"
+ },
+ {
+  "word": "print",
+  "phonetic": "/prɪnt/",
+  "pos": "vt.",
+  "gloss": "印刷",
+  "src": "中考词表"
+ },
+ {
+  "word": "private",
+  "phonetic": "/ˈpraɪvət/",
+  "pos": "adj. & n.",
+  "gloss": "私有的，自用的；（美、英陆军或美国海军陆战队）二等兵",
+  "src": "有道词典"
+ },
+ {
+  "word": "prize",
+  "phonetic": "/praɪz/",
+  "pos": "n.",
+  "gloss": "奖赏，奖品",
+  "src": "中考词表"
+ },
+ {
+  "word": "probably",
+  "phonetic": "/ˈprɔbəb(ə)lɪ/",
+  "pos": "adv.",
+  "gloss": "很可能，大概",
+  "src": "中考词表"
+ },
+ {
+  "word": "problem",
+  "phonetic": "/ˈprɔbləm/",
+  "pos": "n.",
+  "gloss": "问题，难题",
+  "src": "中考词表"
+ },
+ {
+  "word": "produce",
+  "phonetic": "/prəˈdjuːs; (US) -ˈduːs/",
+  "pos": "vt.",
+  "gloss": "生产；制造",
+  "src": "中考词表"
+ },
+ {
+  "word": "product",
+  "phonetic": "/ˈprɒdʌkt/",
+  "pos": "n.",
+  "gloss": "产品，制品",
+  "src": "有道词典"
+ },
+ {
+  "word": "programme",
+  "phonetic": "/ˈprəʊɡræm/",
+  "pos": "n.",
+  "gloss": "节目；项目",
+  "src": "中考词表"
+ },
+ {
+  "word": "progress",
+  "phonetic": "/ˈprəʊɡres; (US) ˈprɔɡres/",
+  "pos": "n. & vi.",
+  "gloss": "进步,上进；进展,进行",
+  "src": "中考词表"
+ },
+ {
+  "word": "project",
+  "phonetic": "/ˈprɒdʒekt; prəˈdʒekt/",
+  "pos": "n. & v.",
+  "gloss": "项目，计划；预计，推算",
+  "src": "有道词典"
+ },
+ {
+  "word": "promise",
+  "phonetic": "/ˈprɔmɪs/",
+  "pos": "n. & vi.",
+  "gloss": "答应，允诺",
+  "src": "中考词表"
+ },
+ {
+  "word": "pronounce",
+  "phonetic": "/prəˈnaʊns/",
+  "pos": "vt.",
+  "gloss": "发音",
+  "src": "中考词表"
+ },
+ {
+  "word": "proper",
+  "phonetic": "/ˈprɔpə(r)/",
+  "pos": "adj.",
+  "gloss": "恰当的，合适的",
+  "src": "中考词表"
+ },
+ {
+  "word": "protect",
+  "phonetic": "/prəˈtekt/",
+  "pos": "vt.",
+  "gloss": "保护",
+  "src": "中考词表"
+ },
+ {
+  "word": "proud",
+  "phonetic": "/praʊd/",
+  "pos": "adj.",
+  "gloss": "自豪的；骄傲的",
+  "src": "中考词表"
+ },
+ {
+  "word": "prove",
+  "phonetic": "/pruːv/",
+  "pos": "v.",
+  "gloss": "证实，证明",
+  "src": "有道词典"
+ },
+ {
+  "word": "provide",
+  "phonetic": "/prəˈvaɪd/",
+  "pos": "vt.",
+  "gloss": "提供",
+  "src": "中考词表"
+ },
+ {
+  "word": "public",
+  "phonetic": "/ˈpʌblɪk/",
+  "pos": "adj. & n.",
+  "gloss": "公共,公众的；公众",
+  "src": "中考词表"
+ },
+ {
+  "word": "publish",
+  "phonetic": "/ˈpʌblɪʃ/",
+  "pos": "v.",
+  "gloss": "出版，发行（书、杂志等）",
+  "src": "有道词典"
+ },
+ {
+  "word": "pull",
+  "phonetic": "/pʊl/",
+  "pos": "n.",
+  "gloss": "拉，拖；拉力，引力",
+  "src": "中考词表"
+ },
+ {
+  "word": "punish",
+  "phonetic": "/ˈpʌnɪʃ/",
+  "pos": "v.",
+  "gloss": "处罚，惩罚（做错事或犯法的人）",
+  "src": "有道词典"
+ },
+ {
+  "word": "purple",
+  "phonetic": "/ˈpɜːp(ə)l/",
+  "pos": "adj.",
+  "gloss": "紫色",
+  "src": "中考词表"
+ },
+ {
+  "word": "purpose",
+  "phonetic": "/ˈpɜːpəs/",
+  "pos": "n. & v.",
+  "gloss": "目的，意图；有意，打算",
+  "src": "有道词典"
+ },
+ {
+  "word": "push",
+  "phonetic": "/pʊʃ/",
+  "pos": "n. & v.",
+  "gloss": "推",
+  "src": "中考词表"
+ },
+ {
+  "word": "put",
+  "phonetic": "/pʊt/",
+  "pos": "vt.",
+  "gloss": "放，摆",
+  "src": "中考词表"
+ },
+ {
+  "word": "quality",
+  "phonetic": "/ˈkwɒləti/",
+  "pos": "n. & adj.",
+  "gloss": "质量，品质；优质的，高质量的",
+  "src": "有道词典"
+ },
+ {
+  "word": "quarter",
+  "phonetic": "/ˈkwɔːtə(r)/",
+  "pos": "n.",
+  "gloss": "四分之一，一刻钟",
+  "src": "中考词表"
+ },
+ {
+  "word": "queen",
+  "phonetic": "/kwiːn/",
+  "pos": "n.",
+  "gloss": "皇后，女王",
+  "src": "中考词表"
+ },
+ {
+  "word": "question",
+  "phonetic": "/ˈkwestʃ(ə)n/",
+  "pos": "vt. & n.",
+  "gloss": "询问；问题",
+  "src": "中考词表"
+ },
+ {
+  "word": "quick",
+  "phonetic": "/kwɪk/",
+  "pos": "adj.",
+  "gloss": "快；敏捷的；急剧的",
+  "src": "中考词表"
+ },
+ {
+  "word": "quiet",
+  "phonetic": "/ˈkwaɪət/",
+  "pos": "adj.",
+  "gloss": "安静的；寂静的",
+  "src": "中考词表"
+ },
+ {
+  "word": "quite",
+  "phonetic": "/kwaɪt/",
+  "pos": "adv.",
+  "gloss": "完全，十分",
+  "src": "中考词表"
+ },
+ {
+  "word": "rabbit",
+  "phonetic": "/ˈræbɪt/",
+  "pos": "n.",
+  "gloss": "兔，家兔",
+  "src": "中考词表"
+ },
+ {
+  "word": "race",
+  "phonetic": "/reɪs/",
+  "pos": "n. & v.",
+  "gloss": "种族，民族；（速度）竞赛，比赛；赛跑，竞赛",
+  "src": "中考词表"
+ },
+ {
+  "word": "radio",
+  "phonetic": "/reɪdɪəʊ/",
+  "pos": "n.",
+  "gloss": "无线电，收音机",
+  "src": "中考词表"
+ },
+ {
+  "word": "railway",
+  "phonetic": "/ˈreɪlweɪ/",
+  "pos": "n.",
+  "gloss": "铁路；铁道",
+  "src": "中考词表"
+ },
+ {
+  "word": "rain",
+  "phonetic": "/reɪn/",
+  "pos": "n. & vi.",
+  "gloss": "雨，雨水；下雨",
+  "src": "中考词表"
+ },
+ {
+  "word": "rainbow",
+  "phonetic": "/ˈreɪnbəʊ/",
+  "pos": "n. & adj.",
+  "gloss": "彩虹；不同种族（或文化等）人群的",
+  "src": "有道词典"
+ },
+ {
+  "word": "raise",
+  "phonetic": "/reɪz/",
+  "pos": "vt.",
+  "gloss": "使升高；饲养",
+  "src": "中考词表"
+ },
+ {
+  "word": "rapid",
+  "phonetic": "/ˈræpɪd/",
+  "pos": "adj. & n.",
+  "gloss": "快的，迅速的；急流，湍滩",
+  "src": "有道词典"
+ },
+ {
+  "word": "rather",
+  "phonetic": "/ˈrɑːðə; (US) ˈræðər/",
+  "pos": "adv.",
+  "gloss": "相当，宁可",
+  "src": "中考词表"
+ },
+ {
+  "word": "reach",
+  "phonetic": "/riːtʃ/",
+  "pos": "v.",
+  "gloss": "到达,伸手(脚)够到",
+  "src": "中考词表"
+ },
+ {
+  "word": "read",
+  "phonetic": "/riːd/",
+  "pos": "v.",
+  "gloss": "读；朗读",
+  "src": "中考词表"
+ },
+ {
+  "word": "ready",
+  "phonetic": "/ˈredɪ/",
+  "pos": "adj.",
+  "gloss": "准备好的",
+  "src": "中考词表"
+ },
+ {
+  "word": "real",
+  "phonetic": "/riːl/",
+  "pos": "adj.",
+  "gloss": "真实的，确实的",
+  "src": "中考词表"
+ },
+ {
+  "word": "realise",
+  "phonetic": "/ˈrɪəlaɪz/",
+  "pos": "vt.",
+  "gloss": "认识到,实现",
+  "src": "中考词表"
+ },
+ {
+  "word": "really",
+  "phonetic": "/ˈrɪəlɪ/",
+  "pos": "adv.",
+  "gloss": "真正地；到底；确实",
+  "src": "中考词表"
+ },
+ {
+  "word": "reason",
+  "phonetic": "/ˈriːz(ə)n/",
+  "pos": "n.",
+  "gloss": "理由,原因",
+  "src": "中考词表"
+ },
+ {
+  "word": "receive",
+  "phonetic": "/rɪˈsiːv/",
+  "pos": "v.",
+  "gloss": "收到，得到",
+  "src": "中考词表"
+ },
+ {
+  "word": "recent",
+  "phonetic": "/ˈriːsənt/",
+  "pos": "adj.",
+  "gloss": "近来的，最近的",
+  "src": "中考词表"
+ },
+ {
+  "word": "recognise",
+  "phonetic": "/ˈrekəɡnaɪz/",
+  "pos": "vt.",
+  "gloss": "（英国英语拼写",
+  "src": "有道词典"
+ },
+ {
+  "word": "recommend",
+  "phonetic": "/ˌrekəˈmend/",
+  "pos": "v.",
+  "gloss": "建议，劝告",
+  "src": "有道词典"
+ },
+ {
+  "word": "record",
+  "phonetic": "/ˈrekɔːd; (US) ˈrekərd/",
+  "pos": "n.",
+  "gloss": "记录；唱片",
+  "src": "中考词表"
+ },
+ {
+  "word": "recycle",
+  "phonetic": "/riːˈsaɪk(ə)l/",
+  "pos": "vt.",
+  "gloss": "回收；再循环",
+  "src": "中考词表"
+ },
+ {
+  "word": "red",
+  "phonetic": "/red/",
+  "pos": "n. & adj.",
+  "gloss": "红色；红色的",
+  "src": "中考词表"
+ },
+ {
+  "word": "reduce",
+  "phonetic": "/rɪˈdjuːs/",
+  "pos": "v.",
+  "gloss": "减少，降低",
+  "src": "有道词典"
+ },
+ {
+  "word": "refuse",
+  "phonetic": "/rɪˈfjuːz/",
+  "pos": "vi.",
+  "gloss": "拒绝，不愿",
+  "src": "中考词表"
+ },
+ {
+  "word": "regret",
+  "phonetic": "/rɪˈɡret/",
+  "pos": "vt.",
+  "gloss": "可惜,遗憾;痛惜;哀悼",
+  "src": "中考词表"
+ },
+ {
+  "word": "relationship",
+  "phonetic": "/rɪˈleɪʃ(ə)nʃɪp/",
+  "pos": "n.",
+  "gloss": "（人、团体、国家等相互间的）关系",
+  "src": "有道词典"
+ },
+ {
+  "word": "relative",
+  "phonetic": "/ˈrelətɪv/",
+  "pos": "n. & adj.",
+  "gloss": "亲戚，亲属；相比较而言的，比较的",
+  "src": "有道词典"
+ },
+ {
+  "word": "relax",
+  "phonetic": "/rɪˈlæks/",
+  "pos": "v.",
+  "gloss": "（使）放松，轻松",
+  "src": "中考词表"
+ },
+ {
+  "word": "remain",
+  "phonetic": "/rɪˈmeɪn/",
+  "pos": "vt. & vi.",
+  "gloss": "余下,留下；保持,仍是",
+  "src": "中考词表"
+ },
+ {
+  "word": "remember",
+  "phonetic": "/rɪˈmembə(r)/",
+  "pos": "v.",
+  "gloss": "记得，想起",
+  "src": "中考词表"
+ },
+ {
+  "word": "remind",
+  "phonetic": "/rɪˈmaɪnd/",
+  "pos": "v.",
+  "gloss": "提醒，使想起",
+  "src": "有道词典"
+ },
+ {
+  "word": "repair",
+  "phonetic": "/rɪˈpeə(r)/",
+  "pos": "n. & vt.",
+  "gloss": "修理；修补",
+  "src": "中考词表"
+ },
+ {
+  "word": "repeat",
+  "phonetic": "/rɪˈpiːt/",
+  "pos": "vt.",
+  "gloss": "重说，重做",
+  "src": "中考词表"
+ },
+ {
+  "word": "reply",
+  "phonetic": "/rɪˈplaɪ/",
+  "pos": "n.",
+  "gloss": "回答，答复",
+  "src": "中考词表"
+ },
+ {
+  "word": "report",
+  "phonetic": "/rɪˈpɔːt/",
+  "pos": "n. & v.",
+  "gloss": "报道，报告",
+  "src": "中考词表"
+ },
+ {
+  "word": "require",
+  "phonetic": "/rɪˈkwaɪə(r)/",
+  "pos": "v.",
+  "gloss": "需要",
+  "src": "有道词典"
+ },
+ {
+  "word": "research",
+  "phonetic": "/rɪˈsɜːtʃ/",
+  "pos": "n.",
+  "gloss": "研究，调查",
+  "src": "中考词表"
+ },
+ {
+  "word": "respect",
+  "phonetic": "/rɪˈspekt/",
+  "pos": "n. & v.",
+  "gloss": "尊敬，敬重；尊敬，敬佩",
+  "src": "有道词典"
+ },
+ {
+  "word": "responsible",
+  "phonetic": "/rɪˈspɒnsəb(ə)l/",
+  "pos": "adj.",
+  "gloss": "（对某人、某事）负责的",
+  "src": "有道词典"
+ },
+ {
+  "word": "rest",
+  "phonetic": "/rest/",
+  "pos": "n. & vi.",
+  "gloss": "休息；剩余的部分，其余的人（物）；休息，歇息",
+  "src": "中考词表"
+ },
+ {
+  "word": "restaurant",
+  "phonetic": "/ˈrestərɔnt; (US) ˈrestərənt/",
+  "pos": "n.",
+  "gloss": "饭馆, 饭店",
+  "src": "中考词表"
+ },
+ {
+  "word": "result",
+  "phonetic": "/rɪˈzʌlt/",
+  "pos": "n.",
+  "gloss": "结果，效果",
+  "src": "中考词表"
+ },
+ {
+  "word": "return",
+  "phonetic": "/rɪˈtɜːn/",
+  "pos": "v.",
+  "gloss": "归还",
+  "src": "中考词表"
+ },
+ {
+  "word": "review",
+  "phonetic": "/rɪˈvjuː/",
+  "pos": "vt. & n.",
+  "gloss": "重新调查；回顾；复习；复查",
+  "src": "中考词表"
+ },
+ {
+  "word": "rice",
+  "phonetic": "/raɪs/",
+  "pos": "n.",
+  "gloss": "稻米；米饭",
+  "src": "中考词表"
+ },
+ {
+  "word": "rich",
+  "phonetic": "/rɪtʃ/",
+  "pos": "adj.",
+  "gloss": "富裕的，有钱的",
+  "src": "中考词表"
+ },
+ {
+  "word": "ride",
+  "phonetic": "/raɪd/",
+  "pos": "v. & n.",
+  "gloss": "骑（马、自行车）；乘车；乘车旅行",
+  "src": "中考词表"
+ },
+ {
+  "word": "right",
+  "phonetic": "/raɪt/",
+  "pos": "n. & adj. & adv.",
+  "gloss": "权利；对,正确的；正确地,恰恰,完全地；右,右边的",
+  "src": "中考词表"
+ },
+ {
+  "word": "ring",
+  "phonetic": "/rɪŋ/",
+  "pos": "v. & n.",
+  "gloss": "（钟、铃等）响；打电话；铃声；环形物（如环、圈、戒指等）",
+  "src": "中考词表"
+ },
+ {
+  "word": "rise",
+  "phonetic": "/raɪz/",
+  "pos": "vi.",
+  "gloss": "上升，上涨",
+  "src": "中考词表"
+ },
+ {
+  "word": "risk",
+  "phonetic": "/rɪsk/",
+  "pos": "n. & v.",
+  "gloss": "危险，风险；使遭受（失去、毁坏或伤害的）危险",
+  "src": "有道词典"
+ },
+ {
+  "word": "river",
+  "phonetic": "/ˈrɪvə(r)/",
+  "pos": "n.",
+  "gloss": "江；河；水道；巨流",
+  "src": "中考词表"
+ },
+ {
+  "word": "road",
+  "phonetic": "/rəud/",
+  "pos": "n.",
+  "gloss": "路，道路",
+  "src": "中考词表"
+ },
+ {
+  "word": "robot",
+  "phonetic": "/ˈrəubɔt/",
+  "pos": "n.",
+  "gloss": "机器人",
+  "src": "中考词表"
+ },
+ {
+  "word": "rock",
+  "phonetic": "/rɔk/",
+  "pos": "n. & vt.",
+  "gloss": "岩石,大石头；摇,摇晃",
+  "src": "中考词表"
+ },
+ {
+  "word": "rocket",
+  "phonetic": "/ˈrɒkɪt/",
+  "pos": "n. & v.",
+  "gloss": "火箭；快速增长，猛增",
+  "src": "有道词典"
+ },
+ {
+  "word": "role",
+  "phonetic": "/rəʊl/",
+  "pos": "n.",
+  "gloss": "（演员的）角色",
+  "src": "有道词典"
+ },
+ {
+  "word": "room",
+  "phonetic": "/rum/",
+  "pos": "n.",
+  "gloss": "房间,室;空间;地方",
+  "src": "中考词表"
+ },
+ {
+  "word": "rope",
+  "phonetic": "/rəʊp/",
+  "pos": "n. & v.",
+  "gloss": "粗绳，绳索；用绳子捆（或绑、系）",
+  "src": "有道词典"
+ },
+ {
+  "word": "rose",
+  "phonetic": "/rəuz/",
+  "pos": "n.",
+  "gloss": "玫瑰花",
+  "src": "中考词表"
+ },
+ {
+  "word": "round",
+  "phonetic": "/raund/",
+  "pos": "adv. & prep. & adj.",
+  "gloss": "转过来；环绕一周，围着；圆的；球形的",
+  "src": "中考词表"
+ },
+ {
+  "word": "row",
+  "phonetic": "/rəu/",
+  "pos": "n. & v.",
+  "gloss": "（一）排,（一）行；划船",
+  "src": "中考词表"
+ },
+ {
+  "word": "rubbish",
+  "phonetic": "/ˈrʌbiːʃ/",
+  "pos": "n.",
+  "gloss": "垃圾；废物",
+  "src": "中考词表"
+ },
+ {
+  "word": "rule",
+  "phonetic": "/ruːl/",
+  "pos": "n. & vt.",
+  "gloss": "规则,规定；统治,支配",
+  "src": "中考词表"
+ },
+ {
+  "word": "ruler",
+  "phonetic": "/ˈruːlə(r)/",
+  "pos": "n.",
+  "gloss": "统治者；直尺",
+  "src": "中考词表"
+ },
+ {
+  "word": "run",
+  "phonetic": "/rʌn/",
+  "pos": "vi.",
+  "gloss": "跑，奔跑；（颜色）褪色",
+  "src": "中考词表"
+ },
+ {
+  "word": "rush",
+  "phonetic": "/rʌʃ/",
+  "pos": "vi.",
+  "gloss": "冲，奔跑",
+  "src": "中考词表"
+ },
+ {
+  "word": "sad",
+  "phonetic": "/sæd/",
+  "pos": "adj.",
+  "gloss": "（使人）悲伤的",
+  "src": "中考词表"
+ },
+ {
+  "word": "safe",
+  "phonetic": "/seɪf/",
+  "pos": "adj. & n.",
+  "gloss": "安全的；保险柜",
+  "src": "中考词表"
+ },
+ {
+  "word": "safety",
+  "phonetic": "/ˈseɪftɪ/",
+  "pos": "n.",
+  "gloss": "安全，保险",
+  "src": "中考词表"
+ },
+ {
+  "word": "salad",
+  "phonetic": "/ˈsæləd/",
+  "pos": "n.",
+  "gloss": "色拉",
+  "src": "中考词表"
+ },
+ {
+  "word": "sale",
+  "phonetic": "/seɪl/",
+  "pos": "n.",
+  "gloss": "卖，出售",
+  "src": "中考词表"
+ },
+ {
+  "word": "salt",
+  "phonetic": "/sɔːlt, sɔlt/",
+  "pos": "n.",
+  "gloss": "盐",
+  "src": "中考词表"
+ },
+ {
+  "word": "same",
+  "phonetic": "/seɪm/",
+  "pos": "n. & adj.",
+  "gloss": "同样的事；同样的,同一",
+  "src": "中考词表"
+ },
+ {
+  "word": "sand",
+  "phonetic": "/sænd/",
+  "pos": "n.",
+  "gloss": "沙，沙子",
+  "src": "中考词表"
+ },
+ {
+  "word": "sandwich",
+  "phonetic": "/ˈsænwɪdʒ/",
+  "pos": "n.",
+  "gloss": "三明治（夹心面包片）",
+  "src": "中考词表"
+ },
+ {
+  "word": "satisfy",
+  "phonetic": "/ˈsætɪsfaɪ/",
+  "pos": "vt.",
+  "gloss": "满足，使满意",
+  "src": "中考词表"
+ },
+ {
+  "word": "save",
+  "phonetic": "/seɪv/",
+  "pos": "vt.",
+  "gloss": "救，挽救，节省",
+  "src": "中考词表"
+ },
+ {
+  "word": "say",
+  "phonetic": "/seɪ/",
+  "pos": "vt.",
+  "gloss": "说，讲",
+  "src": "中考词表"
+ },
+ {
+  "word": "scare",
+  "phonetic": "/skeə(r)/",
+  "pos": "v. & n.",
+  "gloss": "使惊恐，吓唬；惊恐，惊吓",
+  "src": "有道词典"
+ },
+ {
+  "word": "scarf",
+  "phonetic": "/skɑːf/",
+  "pos": "n. & v.",
+  "gloss": "围巾，披巾，头巾；<美，非正式>狼吞虎咽地吃",
+  "src": "有道词典"
+ },
+ {
+  "word": "school",
+  "phonetic": "/skuːl/",
+  "pos": "n.",
+  "gloss": "学校",
+  "src": "中考词表"
+ },
+ {
+  "word": "schoolbag",
+  "phonetic": "/'sku:lbæg/",
+  "pos": "n.",
+  "gloss": "书包",
+  "src": "中考词表"
+ },
+ {
+  "word": "science",
+  "phonetic": "/ˈsaɪəns/",
+  "pos": "n.",
+  "gloss": "科学，自然科学",
+  "src": "中考词表"
+ },
+ {
+  "word": "scientist",
+  "phonetic": "/ˈsaɪəntɪst/",
+  "pos": "n.",
+  "gloss": "科学家",
+  "src": "中考词表"
+ },
+ {
+  "word": "scissors",
+  "phonetic": "/ˈsɪzəz/",
+  "pos": "n.",
+  "gloss": "剪刀，剪子",
+  "src": "中考词表"
+ },
+ {
+  "word": "score",
+  "phonetic": "/skɔː(r)/",
+  "pos": "n. & v.",
+  "gloss": "得分，分数,二十",
+  "src": "中考词表"
+ },
+ {
+  "word": "screen",
+  "phonetic": "/skriːn/",
+  "pos": "n.",
+  "gloss": "幕，荧光屏",
+  "src": "中考词表"
+ },
+ {
+  "word": "sea",
+  "phonetic": "/siː/",
+  "pos": "n.",
+  "gloss": "海，海洋",
+  "src": "中考词表"
+ },
+ {
+  "word": "search",
+  "phonetic": "/sɜːtʃ/",
+  "pos": "n. & v.",
+  "gloss": "搜寻，搜查",
+  "src": "中考词表"
+ },
+ {
+  "word": "season",
+  "phonetic": "/ˈsiːz(ə)n/",
+  "pos": "n.",
+  "gloss": "季；季节",
+  "src": "中考词表"
+ },
+ {
+  "word": "seat",
+  "phonetic": "/siːt/",
+  "pos": "n.",
+  "gloss": "座位，座",
+  "src": "中考词表"
+ },
+ {
+  "word": "secret",
+  "phonetic": "/ˈsiːkrɪt/",
+  "pos": "n.",
+  "gloss": "秘密，内情",
+  "src": "中考词表"
+ },
+ {
+  "word": "see",
+  "phonetic": "/siː/",
+  "pos": "vt.",
+  "gloss": "看见，看到；领会；拜会",
+  "src": "中考词表"
+ },
+ {
+  "word": "seem",
+  "phonetic": "/siːm/",
+  "pos": "v.",
+  "gloss": "似乎，好像",
+  "src": "中考词表"
+ },
+ {
+  "word": "seldom",
+  "phonetic": "/ˈseldəm/",
+  "pos": "adv.",
+  "gloss": "很少，不常",
+  "src": "中考词表"
+ },
+ {
+  "word": "sell",
+  "phonetic": "/sel/",
+  "pos": "v.",
+  "gloss": "卖，售",
+  "src": "中考词表"
+ },
+ {
+  "word": "send",
+  "phonetic": "/send/",
+  "pos": "v.",
+  "gloss": "打发，派遣；送，邮寄",
+  "src": "中考词表"
+ },
+ {
+  "word": "sense",
+  "phonetic": "/sens/",
+  "pos": "n. & v.",
+  "gloss": "感觉官能（即视、听、嗅、味、触五觉）；感觉到，觉察到",
+  "src": "有道词典"
+ },
+ {
+  "word": "sentence",
+  "phonetic": "/ˈsent(ə)ns/",
+  "pos": "n.",
+  "gloss": "句子",
+  "src": "中考词表"
+ },
+ {
+  "word": "separate",
+  "phonetic": "/ˈsepərət/",
+  "pos": "v. & adj.",
+  "gloss": "使分开，使分离；单独的，分开的",
+  "src": "中考词表"
+ },
+ {
+  "word": "serious",
+  "phonetic": "/ˈsɪərɪəs/",
+  "pos": "adj.",
+  "gloss": "严肃的,严重的,认真的",
+  "src": "中考词表"
+ },
+ {
+  "word": "serve",
+  "phonetic": "/sɜːv/",
+  "pos": "vt.",
+  "gloss": "招待（顾客等）,服务",
+  "src": "中考词表"
+ },
+ {
+  "word": "service",
+  "phonetic": "/ˈsɜːvɪs/",
+  "pos": "n. & v.",
+  "gloss": "公共服务系统，公共事业；维修，检修",
+  "src": "有道词典"
+ },
+ {
+  "word": "set",
+  "phonetic": "/set/",
+  "pos": "vt. & n.",
+  "gloss": "释放，安置；装备，设备",
+  "src": "中考词表"
+ },
+ {
+  "word": "several",
+  "phonetic": "/ˈsevr(ə)l/",
+  "pos": "pron. & adj.",
+  "gloss": "几个,数个；若干",
+  "src": "中考词表"
+ },
+ {
+  "word": "shake",
+  "phonetic": "/ʃeɪk/",
+  "pos": "v. & n.",
+  "gloss": "摇动，抖动；摇动，摇晃",
+  "src": "有道词典"
+ },
+ {
+  "word": "shall",
+  "phonetic": "/ʃæl, ʃ(ə)l/",
+  "pos": "v. aux.",
+  "gloss": "（表示将来）将要，会；…好吗",
+  "src": "中考词表"
+ },
+ {
+  "word": "shame",
+  "phonetic": "/ʃeɪm/",
+  "pos": "n. & v.",
+  "gloss": "羞耻，羞愧；使感到羞耻（或羞愧）",
+  "src": "有道词典"
+ },
+ {
+  "word": "shape",
+  "phonetic": "/ʃeɪp/",
+  "pos": "n. & v.",
+  "gloss": "形状，外形；使成型，制造，塑造",
+  "src": "中考词表"
+ },
+ {
+  "word": "share",
+  "phonetic": "/ʃeə(r)/",
+  "pos": "vt.",
+  "gloss": "分享，共同使用",
+  "src": "中考词表"
+ },
+ {
+  "word": "shark",
+  "phonetic": "/ʃɑːk/",
+  "pos": "n. & v.",
+  "gloss": "鲨鱼；<英，非正式>（多指男子在社交场合中）努力追逐性伴侣",
+  "src": "有道词典"
+ },
+ {
+  "word": "she",
+  "phonetic": "/ʃiː/",
+  "pos": "pron.",
+  "gloss": "她",
+  "src": "中考词表"
+ },
+ {
+  "word": "sheep",
+  "phonetic": "/ʃiːp/",
+  "pos": "n.",
+  "gloss": "（绵）羊；羊皮；驯服者",
+  "src": "中考词表"
+ },
+ {
+  "word": "shelf",
+  "phonetic": "/ʃelf/",
+  "pos": "n.",
+  "gloss": "架子；搁板；格层；礁",
+  "src": "中考词表"
+ },
+ {
+  "word": "shine",
+  "phonetic": "/ʃaɪn/",
+  "pos": "n.",
+  "gloss": "光泽；光彩；阳光；晴天",
+  "src": "中考词表"
+ },
+ {
+  "word": "ship",
+  "phonetic": "/ʃɪp/",
+  "pos": "n. & vi.",
+  "gloss": "船，轮船；用船装运",
+  "src": "中考词表"
+ },
+ {
+  "word": "shirt",
+  "phonetic": "/ʃɜːt/",
+  "pos": "n.",
+  "gloss": "男衬衫",
+  "src": "中考词表"
+ },
+ {
+  "word": "shock",
+  "phonetic": "/ʃɒk/",
+  "pos": "n. & v.",
+  "gloss": "令人震惊的事；使震惊，使难以置信",
+  "src": "有道词典"
+ },
+ {
+  "word": "shoe",
+  "phonetic": "/ʃuː/",
+  "pos": "n.",
+  "gloss": "鞋",
+  "src": "中考词表"
+ },
+ {
+  "word": "shoot",
+  "phonetic": "/ʃuːt/",
+  "pos": "vt.",
+  "gloss": "(shot, shot)；射击，射中，发射",
+  "src": "中考词表"
+ },
+ {
+  "word": "shop",
+  "phonetic": "/ʃɔp/",
+  "pos": "vi. & n.",
+  "gloss": "买东西；商店,车间",
+  "src": "中考词表"
+ },
+ {
+  "word": "short",
+  "phonetic": "/ʃɔːt/",
+  "pos": "adj.",
+  "gloss": "短的；矮的",
+  "src": "中考词表"
+ },
+ {
+  "word": "shorts",
+  "phonetic": "/ʃɔːts/",
+  "pos": "n.",
+  "gloss": "短裤（复数）；运动短裤",
+  "src": "人工校对"
+ },
+ {
+  "word": "should",
+  "phonetic": "/ʃud/",
+  "pos": "v. & v. aux.",
+  "gloss": "mod. 应当，应该，会；会,应该（shall的过去时态）",
+  "src": "中考词表"
+ },
+ {
+  "word": "shoulder",
+  "phonetic": "/ˈʃəʊldə(r)/",
+  "pos": "n. & v.",
+  "gloss": "肩，肩膀；承担，担负",
+  "src": "有道词典"
+ },
+ {
+  "word": "shout",
+  "phonetic": "/ˈʃaut/",
+  "pos": "n. & v.",
+  "gloss": "喊，高声呼喊",
+  "src": "中考词表"
+ },
+ {
+  "word": "show",
+  "phonetic": "/ʃəʊ/",
+  "pos": "n.",
+  "gloss": "展示,展览（会）;演出",
+  "src": "中考词表"
+ },
+ {
+  "word": "shower",
+  "phonetic": "/ˈʃaʊə(r)/",
+  "pos": "n.",
+  "gloss": "阵雨；淋浴",
+  "src": "中考词表"
+ },
+ {
+  "word": "shut",
+  "phonetic": "/ʃʌt/",
+  "pos": "n.",
+  "gloss": "关上，封闭；禁闭",
+  "src": "中考词表"
+ },
+ {
+  "word": "shy",
+  "phonetic": "/ʃaɪ/",
+  "pos": "adj.",
+  "gloss": "害羞的",
+  "src": "中考词表"
+ },
+ {
+  "word": "sick",
+  "phonetic": "/sɪk/",
+  "pos": "adj.",
+  "gloss": "有病,患病的,（想）呕吐",
+  "src": "中考词表"
+ },
+ {
+  "word": "side",
+  "phonetic": "/said/",
+  "pos": "n.",
+  "gloss": "边，旁边，面，侧面",
+  "src": "中考词表"
+ },
+ {
+  "word": "sign",
+  "phonetic": "/sain/",
+  "pos": "n.",
+  "gloss": "符号，标记",
+  "src": "中考词表"
+ },
+ {
+  "word": "silent",
+  "phonetic": "/ˈsaɪlənt/",
+  "pos": "adj.",
+  "gloss": "（人）安静的，沉默的",
+  "src": "有道词典"
+ },
+ {
+  "word": "silk",
+  "phonetic": "/silk/",
+  "pos": "n.",
+  "gloss": "（蚕）丝，丝织品",
+  "src": "中考词表"
+ },
+ {
+  "word": "silly",
+  "phonetic": "/ˈsili/",
+  "pos": "adj.",
+  "gloss": "傻的，愚蠢的",
+  "src": "中考词表"
+ },
+ {
+  "word": "silver",
+  "phonetic": "/ˈsɪlvə(r)/",
+  "pos": "n. & adj.",
+  "gloss": "银；银（白）色的",
+  "src": "有道词典"
+ },
+ {
+  "word": "similar",
+  "phonetic": "/ˈsɪmələ(r)/",
+  "pos": "adj. & n.",
+  "gloss": "相像的，类似的；<古>相似之人（或物）",
+  "src": "有道词典"
+ },
+ {
+  "word": "simple",
+  "phonetic": "/ˈsimp(ə)l/",
+  "pos": "adj.",
+  "gloss": "简单的，简易的",
+  "src": "中考词表"
+ },
+ {
+  "word": "since",
+  "phonetic": "/sins/",
+  "pos": "adv. & conj. & prep.",
+  "gloss": "从那时以来；从…以来，…以后，由于；从…以来",
+  "src": "中考词表"
+ },
+ {
+  "word": "sing",
+  "phonetic": "/siŋ/",
+  "pos": "v.",
+  "gloss": "唱，唱歌",
+  "src": "中考词表"
+ },
+ {
+  "word": "single",
+  "phonetic": "/ˈsiŋɡ(ə)l/",
+  "pos": "adj.",
+  "gloss": "单一的，单个的",
+  "src": "中考词表"
+ },
+ {
+  "word": "sir",
+  "phonetic": "/səː (r)/",
+  "pos": "n.",
+  "gloss": "先生；阁下",
+  "src": "中考词表"
+ },
+ {
+  "word": "sister",
+  "phonetic": "/ˈsistə(r)/",
+  "pos": "n.",
+  "gloss": "姐；妹",
+  "src": "中考词表"
+ },
+ {
+  "word": "sit",
+  "phonetic": "/sɪt/",
+  "pos": "vi.",
+  "gloss": "坐",
+  "src": "中考词表"
+ },
+ {
+  "word": "situation",
+  "phonetic": "/sɪtjʊˈeɪʃ(ə)n/",
+  "pos": "n.",
+  "gloss": "形势，情况",
+  "src": "中考词表"
+ },
+ {
+  "word": "size",
+  "phonetic": "/saiz/",
+  "pos": "n.",
+  "gloss": "尺寸，大小",
+  "src": "中考词表"
+ },
+ {
+  "word": "skate",
+  "phonetic": "/skeɪt/",
+  "pos": "vi.",
+  "gloss": "溜冰，滑冰",
+  "src": "中考词表"
+ },
+ {
+  "word": "ski",
+  "phonetic": "/skiː/",
+  "pos": "n. & vi.",
+  "gloss": "滑雪板；滑雪",
+  "src": "中考词表"
+ },
+ {
+  "word": "skill",
+  "phonetic": "/skɪl/",
+  "pos": "n. & v.",
+  "gloss": "技巧， 技艺；培训（工人）",
+  "src": "有道词典"
+ },
+ {
+  "word": "skirt",
+  "phonetic": "/skɜːt/",
+  "pos": "n.",
+  "gloss": "女裙",
+  "src": "中考词表"
+ },
+ {
+  "word": "sky",
+  "phonetic": "/skaɪ/",
+  "pos": "n.",
+  "gloss": "天；天空",
+  "src": "中考词表"
+ },
+ {
+  "word": "sleep",
+  "phonetic": "/sliːp/",
+  "pos": "vi.",
+  "gloss": "睡觉",
+  "src": "中考词表"
+ },
+ {
+  "word": "slim",
+  "phonetic": "/slɪm/",
+  "pos": "adj. & v.",
+  "gloss": "苗条的，纤细的；（靠节食等）变苗条，减肥",
+  "src": "有道词典"
+ },
+ {
+  "word": "slow",
+  "phonetic": "/sləʊ/",
+  "pos": "adv.",
+  "gloss": "慢慢地，缓慢地",
+  "src": "中考词表"
+ },
+ {
+  "word": "small",
+  "phonetic": "/smɔːl/",
+  "pos": "adj.",
+  "gloss": "小的，少的",
+  "src": "中考词表"
+ },
+ {
+  "word": "smart",
+  "phonetic": "/smɑːt/",
+  "pos": "adj. & v.",
+  "gloss": "聪明的，明智的；（身体部位）感到刺痛",
+  "src": "有道词典"
+ },
+ {
+  "word": "smell",
+  "phonetic": "/smel/",
+  "pos": "v. & n.",
+  "gloss": "嗅，闻到；发气味；气味",
+  "src": "中考词表"
+ },
+ {
+  "word": "smile",
+  "phonetic": "/smaɪl/",
+  "pos": "n. & v.",
+  "gloss": "微笑",
+  "src": "中考词表"
+ },
+ {
+  "word": "smoke",
+  "phonetic": "/sməʊk/",
+  "pos": "n. & v.",
+  "gloss": "烟；冒烟；吸烟",
+  "src": "中考词表"
+ },
+ {
+  "word": "smooth",
+  "phonetic": "/smuːð/",
+  "pos": "adj. & v.",
+  "gloss": "（表面）光滑的，平坦的，平整的；抚平，弄平滑",
+  "src": "有道词典"
+ },
+ {
+  "word": "snack",
+  "phonetic": "/snæk/",
+  "pos": "n. & v.",
+  "gloss": "零食，点心，小吃；吃点心，吃零食",
+  "src": "有道词典"
+ },
+ {
+  "word": "snake",
+  "phonetic": "/sneɪk/",
+  "pos": "n. & v.",
+  "gloss": "蛇；蛇般爬行;蜿蜒行进",
+  "src": "中考词表"
+ },
+ {
+  "word": "snow",
+  "phonetic": "/snəʊ/",
+  "pos": "n. & vi.",
+  "gloss": "雪；下雪",
+  "src": "中考词表"
+ },
+ {
+  "word": "so",
+  "phonetic": "/səʊ/",
+  "pos": "adv. & conj.",
+  "gloss": "如此，这么；非常；同样；因此，所以",
+  "src": "中考词表"
+ },
+ {
+  "word": "social",
+  "phonetic": "/ˈsəʊʃ(ə)l/",
+  "pos": "adj. & n.",
+  "gloss": "社会的；社交聚会，联欢会",
+  "src": "有道词典"
+ },
+ {
+  "word": "socialism",
+  "phonetic": "/ˈsəʊʃəlɪz(ə)m/",
+  "pos": "n.",
+  "gloss": "社会主义，社会主义制度",
+  "src": "有道词典"
+ },
+ {
+  "word": "society",
+  "phonetic": "/səˈsaɪətɪ/",
+  "pos": "n.",
+  "gloss": "社会",
+  "src": "中考词表"
+ },
+ {
+  "word": "sock",
+  "phonetic": "/sɔk/",
+  "pos": "n.",
+  "gloss": "短袜",
+  "src": "中考词表"
+ },
+ {
+  "word": "sofa",
+  "phonetic": "/səʊfə/",
+  "pos": "n.",
+  "gloss": "（长）沙发",
+  "src": "中考词表"
+ },
+ {
+  "word": "soft",
+  "phonetic": "/sɔft; (US) sɔːft/",
+  "pos": "adj.",
+  "gloss": "软的，柔和的",
+  "src": "中考词表"
+ },
+ {
+  "word": "soil",
+  "phonetic": "/sɔɪl/",
+  "pos": "n.",
+  "gloss": "土壤，土地",
+  "src": "中考词表"
+ },
+ {
+  "word": "soldier",
+  "phonetic": "/ˈsəʊldʒə(r)/",
+  "pos": "n.",
+  "gloss": "士兵，战士",
+  "src": "中考词表"
+ },
+ {
+  "word": "solve",
+  "phonetic": "/sɒlv/",
+  "pos": "v.",
+  "gloss": "解决，处理",
+  "src": "有道词典"
+ },
+ {
+  "word": "some",
+  "phonetic": "/sʌm/",
+  "pos": "adj. & pron.",
+  "gloss": "一些，若干；有些；某一；若干，一些",
+  "src": "中考词表"
+ },
+ {
+  "word": "somebody",
+  "phonetic": "/ˈsʌmbɔdɪ/",
+  "pos": "pron.",
+  "gloss": "某人；有人；有名气的人",
+  "src": "中考词表"
+ },
+ {
+  "word": "someone",
+  "phonetic": "/ˈsʌmwʌn/",
+  "pos": "pron.",
+  "gloss": "某一个人",
+  "src": "中考词表"
+ },
+ {
+  "word": "something",
+  "phonetic": "/ˈsʌmθɪŋ/",
+  "pos": "pron.",
+  "gloss": "某事；某物",
+  "src": "中考词表"
+ },
+ {
+  "word": "sometimes",
+  "phonetic": "/ˈsʌmtaɪmz/",
+  "pos": "adv.",
+  "gloss": "有时",
+  "src": "中考词表"
+ },
+ {
+  "word": "somewhere",
+  "phonetic": "/ˈsʌmweə/",
+  "pos": "adv.",
+  "gloss": "在某处",
+  "src": "中考词表"
+ },
+ {
+  "word": "son",
+  "phonetic": "/sʌn/",
+  "pos": "n.",
+  "gloss": "儿子",
+  "src": "中考词表"
+ },
+ {
+  "word": "song",
+  "phonetic": "/sɔŋ/",
+  "pos": "n.",
+  "gloss": "歌唱；歌曲",
+  "src": "中考词表"
+ },
+ {
+  "word": "soon",
+  "phonetic": "/suːn/",
+  "pos": "adv.",
+  "gloss": "不久,很快,一会儿",
+  "src": "中考词表"
+ },
+ {
+  "word": "sore",
+  "phonetic": "/sɔː(r)/",
+  "pos": "adj. & n.",
+  "gloss": "（发炎）疼痛的，酸痛的；伤处，痛处，疮",
+  "src": "有道词典"
+ },
+ {
+  "word": "sorry",
+  "phonetic": "/ˈsɔrɪ/",
+  "pos": "adj.",
+  "gloss": "对不起,抱歉;难过的",
+  "src": "中考词表"
+ },
+ {
+  "word": "sound",
+  "phonetic": "/saʊnd/",
+  "pos": "vi. & n.",
+  "gloss": "听起来,发出声音；声音",
+  "src": "中考词表"
+ },
+ {
+  "word": "soup",
+  "phonetic": "/suːp/",
+  "pos": "n.",
+  "gloss": "汤",
+  "src": "中考词表"
+ },
+ {
+  "word": "south",
+  "phonetic": "/ˈsauθ/",
+  "pos": "adj. & adv. & n.",
+  "gloss": "南(方)的；在南方；向南方；南",
+  "src": "中考词表"
+ },
+ {
+  "word": "space",
+  "phonetic": "/speɪs/",
+  "pos": "n.",
+  "gloss": "空间",
+  "src": "中考词表"
+ },
+ {
+  "word": "spare",
+  "phonetic": "/speə(r)/",
+  "pos": "adj. & v.",
+  "gloss": "备用的，外加的；抽出，拿出（时间、金钱等）",
+  "src": "有道词典"
+ },
+ {
+  "word": "speak",
+  "phonetic": "/ˈspiːk/",
+  "pos": "v.",
+  "gloss": "说，讲；谈话；发言",
+  "src": "中考词表"
+ },
+ {
+  "word": "special",
+  "phonetic": "/ˈspeʃ(ə)l/",
+  "pos": "adj.",
+  "gloss": "特别的，专门的",
+  "src": "中考词表"
+ },
+ {
+  "word": "speech",
+  "phonetic": "/spiːtʃ/",
+  "pos": "n.",
+  "gloss": "演讲",
+  "src": "中考词表"
+ },
+ {
+  "word": "speed",
+  "phonetic": "/spiːd/",
+  "pos": "n. & v.",
+  "gloss": "速度；（使）加速",
+  "src": "中考词表"
+ },
+ {
+  "word": "spell",
+  "phonetic": "/spel/",
+  "pos": "vt.",
+  "gloss": "拼写",
+  "src": "中考词表"
+ },
+ {
+  "word": "spend",
+  "phonetic": "/spend/",
+  "pos": "v. & n.",
+  "gloss": "度过，花（时间）；花费，开销",
+  "src": "有道词典"
+ },
+ {
+  "word": "spirit",
+  "phonetic": "/ˈspɪrɪt/",
+  "pos": "n.",
+  "gloss": "精神",
+  "src": "中考词表"
+ },
+ {
+  "word": "spoon",
+  "phonetic": "/spuːn/",
+  "pos": "n.",
+  "gloss": "匙, 调羹",
+  "src": "中考词表"
+ },
+ {
+  "word": "sport",
+  "phonetic": "/spɔːt/",
+  "pos": "n.",
+  "gloss": "体育运动，锻炼；(复，英)运动会",
+  "src": "中考词表"
+ },
+ {
+  "word": "spread",
+  "phonetic": "/spred/",
+  "pos": "v. & n.",
+  "gloss": "展开，打开；扩散，蔓延",
+  "src": "有道词典"
+ },
+ {
+  "word": "spring",
+  "phonetic": "/sprɪŋ/",
+  "pos": "n.",
+  "gloss": "春天,春季；泉水,泉",
+  "src": "中考词表"
+ },
+ {
+  "word": "square",
+  "phonetic": "/skweə(r)/",
+  "pos": "n. & adj.",
+  "gloss": "广场；平方的；方形的，宽而结实的（体格，肩膀）",
+  "src": "中考词表"
+ },
+ {
+  "word": "stage",
+  "phonetic": "/steɪdʒ/",
+  "pos": "n. & vt.",
+  "gloss": "阶段，时期；上演，演出",
+  "src": "有道词典"
+ },
+ {
+  "word": "stamp",
+  "phonetic": "/stæmp/",
+  "pos": "n.",
+  "gloss": "邮票",
+  "src": "中考词表"
+ },
+ {
+  "word": "stand",
+  "phonetic": "/stænd/",
+  "pos": "n.",
+  "gloss": "站；立；停止；立场",
+  "src": "中考词表"
+ },
+ {
+  "word": "standard",
+  "phonetic": "/ˈstændəd/",
+  "pos": "n. & adj.",
+  "gloss": "（品质的）标准，水平，规范；普通的，标准的",
+  "src": "有道词典"
+ },
+ {
+  "word": "star",
+  "phonetic": "/stɑː(r)/",
+  "pos": "n.",
+  "gloss": "星，恒星",
+  "src": "中考词表"
+ },
+ {
+  "word": "start",
+  "phonetic": "/stɑːt/",
+  "pos": "v.",
+  "gloss": "开始，着手；出发",
+  "src": "中考词表"
+ },
+ {
+  "word": "state",
+  "phonetic": "/steɪt/",
+  "pos": "n.",
+  "gloss": "状态；情形；国家，（美国的）州",
+  "src": "中考词表"
+ },
+ {
+  "word": "station",
+  "phonetic": "/ˈsteɪʃ(ə)n/",
+  "pos": "n.",
+  "gloss": "站，所，车站；电台",
+  "src": "中考词表"
+ },
+ {
+  "word": "stay",
+  "phonetic": "/steɪ/",
+  "pos": "n. & vi.",
+  "gloss": "停留，逗留，呆",
+  "src": "中考词表"
+ },
+ {
+  "word": "steal",
+  "phonetic": "/stiːl/",
+  "pos": "vt.",
+  "gloss": "偷, 窃取",
+  "src": "中考词表"
+ },
+ {
+  "word": "step",
+  "phonetic": "/step/",
+  "pos": "n. & vi.",
+  "gloss": "脚步,台阶,梯级；走,跨步",
+  "src": "中考词表"
+ },
+ {
+  "word": "stick",
+  "phonetic": "/stɪk/",
+  "pos": "vi. & n.",
+  "gloss": "粘住，钉住；坚持；木棒（棍）,枝条",
+  "src": "中考词表"
+ },
+ {
+  "word": "still",
+  "phonetic": "/stɪl/",
+  "pos": "adj. & adv.",
+  "gloss": "不动的,平静的；仍然,还",
+  "src": "中考词表"
+ },
+ {
+  "word": "stomach",
+  "phonetic": "/ˈstʌmək/",
+  "pos": "n.",
+  "gloss": "胃，胃部",
+  "src": "中考词表"
+ },
+ {
+  "word": "stone",
+  "phonetic": "/stəʊn/",
+  "pos": "n.",
+  "gloss": "石头，石料",
+  "src": "中考词表"
+ },
+ {
+  "word": "stop",
+  "phonetic": "/stɔp/",
+  "pos": "n. & v.",
+  "gloss": "停；（停车）站；停，停止，阻止",
+  "src": "中考词表"
+ },
+ {
+  "word": "store",
+  "phonetic": "/stɔː(r)/",
+  "pos": "n. & vt.",
+  "gloss": "商店；储藏，存储",
+  "src": "中考词表"
+ },
+ {
+  "word": "storm",
+  "phonetic": "/stɔːm/",
+  "pos": "n.",
+  "gloss": "风暴，暴（风）雨",
+  "src": "中考词表"
+ },
+ {
+  "word": "story",
+  "phonetic": "/ˈstɔːrɪ/",
+  "pos": "n.",
+  "gloss": "故事，小说",
+  "src": "中考词表"
+ },
+ {
+  "word": "straight",
+  "phonetic": "/streɪt/",
+  "pos": "adj. & adv.",
+  "gloss": "一直的，直的；一直地，直地",
+  "src": "中考词表"
+ },
+ {
+  "word": "strange",
+  "phonetic": "/streɪndʒ/",
+  "pos": "adj.",
+  "gloss": "奇怪,奇特的,陌生的",
+  "src": "中考词表"
+ },
+ {
+  "word": "strawberry",
+  "phonetic": "/ˈstrɔːbəri/",
+  "pos": "n.",
+  "gloss": "草莓",
+  "src": "有道词典"
+ },
+ {
+  "word": "street",
+  "phonetic": "/striːt/",
+  "pos": "n.",
+  "gloss": "街，街道",
+  "src": "中考词表"
+ },
+ {
+  "word": "stress",
+  "phonetic": "/stres/",
+  "pos": "n. & v.",
+  "gloss": "精神压力，紧张；强调，着重",
+  "src": "有道词典"
+ },
+ {
+  "word": "strict",
+  "phonetic": "/strɪkt/",
+  "pos": "adj.",
+  "gloss": "严格的，严密的",
+  "src": "中考词表"
+ },
+ {
+  "word": "strong",
+  "phonetic": "/strɔŋ/",
+  "pos": "adj.",
+  "gloss": "强(壮)的；坚固的；强烈的；坚强的",
+  "src": "中考词表"
+ },
+ {
+  "word": "student",
+  "phonetic": "/ˈstjuːdənt/",
+  "pos": "n.",
+  "gloss": "学生",
+  "src": "中考词表"
+ },
+ {
+  "word": "study",
+  "phonetic": "/ˈstʌdɪ/",
+  "pos": "v. & n.",
+  "gloss": "学习；研究；书房",
+  "src": "中考词表"
+ },
+ {
+  "word": "style",
+  "phonetic": "/staɪl/",
+  "pos": "n. & v.",
+  "gloss": "方式，作风；设计，给……造型",
+  "src": "有道词典"
+ },
+ {
+  "word": "subject",
+  "phonetic": "/ˈsʌbdʒɪkt/",
+  "pos": "n.",
+  "gloss": "题目；主题；学科；主语",
+  "src": "中考词表"
+ },
+ {
+  "word": "succeed",
+  "phonetic": "/səkˈsiːd/",
+  "pos": "vi.",
+  "gloss": "成功",
+  "src": "中考词表"
+ },
+ {
+  "word": "success",
+  "phonetic": "/səkˈses/",
+  "pos": "n.",
+  "gloss": "成功",
+  "src": "中考词表"
+ },
+ {
+  "word": "such",
+  "phonetic": "/sʌtʃ/",
+  "pos": "pron. & adj.",
+  "gloss": "] ad. 那么；（泛指）人，事物；这样的，那样的",
+  "src": "中考词表"
+ },
+ {
+  "word": "sudden",
+  "phonetic": "/ˈsʌd(ə)n/",
+  "pos": "adj.",
+  "gloss": "突然的",
+  "src": "中考词表"
+ },
+ {
+  "word": "suffer",
+  "phonetic": "/ˈsʌfə(r)/",
+  "pos": "v.",
+  "gloss": "（因疾病、痛苦、悲伤等）受苦，受折磨",
+  "src": "有道词典"
+ },
+ {
+  "word": "sugar",
+  "phonetic": "/ˈʃʊɡə(r)/",
+  "pos": "n.",
+  "gloss": "糖",
+  "src": "中考词表"
+ },
+ {
+  "word": "suggest",
+  "phonetic": "/səˈdʒest; (US) sə ˈdʒest/",
+  "pos": "vt.",
+  "gloss": "建议，提议",
+  "src": "中考词表"
+ },
+ {
+  "word": "suit",
+  "phonetic": "/suːt, sjuːt/",
+  "pos": "vt. & n.",
+  "gloss": "适合；一套（衣服）",
+  "src": "中考词表"
+ },
+ {
+  "word": "summer",
+  "phonetic": "/ˈsʌmə(r)/",
+  "pos": "n.",
+  "gloss": "夏天，夏季",
+  "src": "中考词表"
+ },
+ {
+  "word": "sun",
+  "phonetic": "/sʌn/",
+  "pos": "n.",
+  "gloss": "太阳，阳光",
+  "src": "中考词表"
+ },
+ {
+  "word": "sunny",
+  "phonetic": "/ˈsʌnɪ/",
+  "pos": "adj.",
+  "gloss": "晴朗的;阳光充足的",
+  "src": "中考词表"
+ },
+ {
+  "word": "supermarket",
+  "phonetic": "/ˈsuːpəmɑːkɪt/",
+  "pos": "n.",
+  "gloss": "超级市场",
+  "src": "中考词表"
+ },
+ {
+  "word": "support",
+  "phonetic": "/səˈpɔːt/",
+  "pos": "v. & n.",
+  "gloss": "支持，拥护，鼓励；支持，拥护",
+  "src": "有道词典"
+ },
+ {
+  "word": "suppose",
+  "phonetic": "/səˈpəʊz/",
+  "pos": "vt.",
+  "gloss": "猜想,假定,料想",
+  "src": "中考词表"
+ },
+ {
+  "word": "sure",
+  "phonetic": "/ʃʊə(r), ʃɔː(r)/",
+  "pos": "adj. & adv.",
+  "gloss": "确信，肯定；(口语)的确，一定，当然",
+  "src": "中考词表"
+ },
+ {
+  "word": "surface",
+  "phonetic": "/ˈsɜːfɪs/",
+  "pos": "n. & v.",
+  "gloss": "表面；浮出水面",
+  "src": "有道词典"
+ },
+ {
+  "word": "surprise",
+  "phonetic": "/səˈpraɪz/",
+  "pos": "vt. & n.",
+  "gloss": "使惊奇,使诧异；惊奇,诧异",
+  "src": "中考词表"
+ },
+ {
+  "word": "survey",
+  "phonetic": "/ˈsɜːveɪ/",
+  "pos": "n. & v.",
+  "gloss": "民意调查，民意测验；做民意测验，做民意调查",
+  "src": "有道词典"
+ },
+ {
+  "word": "survive",
+  "phonetic": "/səˈvaɪv/",
+  "pos": "v.",
+  "gloss": "（经历事故、战争或疾病后）活下来，幸存",
+  "src": "有道词典"
+ },
+ {
+  "word": "sweater",
+  "phonetic": "/ˈswetə(r)/",
+  "pos": "n.",
+  "gloss": "厚运动衫，毛衣",
+  "src": "中考词表"
+ },
+ {
+  "word": "sweep",
+  "phonetic": "/swiːp/",
+  "pos": "v.",
+  "gloss": "扫除，扫",
+  "src": "中考词表"
+ },
+ {
+  "word": "sweet",
+  "phonetic": "/swiːt/",
+  "pos": "n. & adj.",
+  "gloss": "甜食;蜜饯;甜点;糖果;芳香；甜的;可爱的;亲切的",
+  "src": "中考词表"
+ },
+ {
+  "word": "swim",
+  "phonetic": "/swɪm/",
+  "pos": "vi. & n.",
+  "gloss": "游泳,游；游泳，游",
+  "src": "中考词表"
+ },
+ {
+  "word": "symbol",
+  "phonetic": "/ˈsɪmb(ə)l/",
+  "pos": "n.",
+  "gloss": "象征，标志",
+  "src": "有道词典"
+ },
+ {
+  "word": "T-shirt",
+  "phonetic": "/tiː-ʃɜːt/",
+  "pos": "n.",
+  "gloss": "T恤衫",
+  "src": "中考词表"
+ },
+ {
+  "word": "table",
+  "phonetic": "/ˈteɪb(ə)l/",
+  "pos": "n.",
+  "gloss": "桌子，表格",
+  "src": "中考词表"
+ },
+ {
+  "word": "tail",
+  "phonetic": "/teɪl/",
+  "pos": "n.",
+  "gloss": "(动物的)尾巴",
+  "src": "中考词表"
+ },
+ {
+  "word": "take",
+  "phonetic": "/teɪk/",
+  "pos": "vt.",
+  "gloss": "拿；拿走；做；服用",
+  "src": "中考词表"
+ },
+ {
+  "word": "talent",
+  "phonetic": "/ˈtælənt/",
+  "pos": "n.",
+  "gloss": "天赋，才能",
+  "src": "有道词典"
+ },
+ {
+  "word": "talk",
+  "phonetic": "/tɔːk/",
+  "pos": "n. & v.",
+  "gloss": "谈话,讲话,演讲,交谈",
+  "src": "中考词表"
+ },
+ {
+  "word": "tall",
+  "phonetic": "/tɔːl/",
+  "pos": "adj.",
+  "gloss": "高的",
+  "src": "中考词表"
+ },
+ {
+  "word": "tap",
+  "phonetic": "/tæp/",
+  "pos": "v. & n.",
+  "gloss": "轻拍，轻扣，轻敲；水龙头，阀门，旋塞",
+  "src": "有道词典"
+ },
+ {
+  "word": "tape",
+  "phonetic": "/teɪp/",
+  "pos": "n.",
+  "gloss": "磁带；录音带",
+  "src": "中考词表"
+ },
+ {
+  "word": "task",
+  "phonetic": "/tɑːsk; (US) tæsk/",
+  "pos": "n.",
+  "gloss": "任务, 工作",
+  "src": "中考词表"
+ },
+ {
+  "word": "taste",
+  "phonetic": "/teɪst/",
+  "pos": "n. & vt.",
+  "gloss": "品尝, 尝味；味道",
+  "src": "中考词表"
+ },
+ {
+  "word": "taxi",
+  "phonetic": "/ˈtæksɪ/",
+  "pos": "n.",
+  "gloss": "出租汽车",
+  "src": "中考词表"
+ },
+ {
+  "word": "tea",
+  "phonetic": "/tiː/",
+  "pos": "n.",
+  "gloss": "茶；茶叶",
+  "src": "中考词表"
+ },
+ {
+  "word": "teach",
+  "phonetic": "/tiː tʃ/",
+  "pos": "v.",
+  "gloss": "教书,教",
+  "src": "中考词表"
+ },
+ {
+  "word": "teacher",
+  "phonetic": "/ˈtiːtʃə(r)/",
+  "pos": "n.",
+  "gloss": "教师，教员",
+  "src": "中考词表"
+ },
+ {
+  "word": "team",
+  "phonetic": "/tiːm/",
+  "pos": "n.",
+  "gloss": "队，组",
+  "src": "中考词表"
+ },
+ {
+  "word": "teamwork",
+  "phonetic": "/ˈtiːmwəːk/",
+  "pos": "n.",
+  "gloss": "合作，协同工作",
+  "src": "中考词表"
+ },
+ {
+  "word": "technology",
+  "phonetic": "/tekˈnɔlədʒɪ/",
+  "pos": "n.",
+  "gloss": "技术",
+  "src": "中考词表"
+ },
+ {
+  "word": "teenage",
+  "phonetic": "/ˈtiːneɪdʒ/",
+  "pos": "adj.",
+  "gloss": "（用于名词前）十几岁的，青少年的（指13至19岁）",
+  "src": "有道词典"
+ },
+ {
+  "word": "tell",
+  "phonetic": "/tel/",
+  "pos": "vt.",
+  "gloss": "告诉,讲述,吩咐",
+  "src": "中考词表"
+ },
+ {
+  "word": "temperature",
+  "phonetic": "/ˈtemprɪtʃə(r)/",
+  "pos": "n.",
+  "gloss": "温度",
+  "src": "中考词表"
+ },
+ {
+  "word": "tennis",
+  "phonetic": "/ˈtenɪs/",
+  "pos": "n.",
+  "gloss": "网球",
+  "src": "人工校对"
+ },
+ {
+  "word": "tent",
+  "phonetic": "/tent/",
+  "pos": "n.",
+  "gloss": "帐篷",
+  "src": "中考词表"
+ },
+ {
+  "word": "term",
+  "phonetic": "/tɜːm/",
+  "pos": "n.",
+  "gloss": "学期;术语;条款;项",
+  "src": "中考词表"
+ },
+ {
+  "word": "terrible",
+  "phonetic": "/ˈterɪb(ə)l/",
+  "pos": "adj.",
+  "gloss": "可怕的；糟糕的",
+  "src": "中考词表"
+ },
+ {
+  "word": "test",
+  "phonetic": "/test/",
+  "pos": "vt. & n.",
+  "gloss": "测试, 考查，试验",
+  "src": "中考词表"
+ },
+ {
+  "word": "text",
+  "phonetic": "/tekst/",
+  "pos": "n.",
+  "gloss": "文本，课文",
+  "src": "中考词表"
+ },
+ {
+  "word": "than",
+  "phonetic": "/ðen, ðæn/",
+  "pos": "conj.",
+  "gloss": "比",
+  "src": "中考词表"
+ },
+ {
+  "word": "thank",
+  "phonetic": "/θæŋk/",
+  "pos": "vt. & n.",
+  "gloss": "感谢，致谢，道谢；（复）感谢，谢意",
+  "src": "中考词表"
+ },
+ {
+  "word": "that",
+  "phonetic": "/ðæt/",
+  "pos": "adj. & pron. & conj. & adv.",
+  "gloss": "那，那个；那么，那样",
+  "src": "中考词表"
+ },
+ {
+  "word": "the",
+  "phonetic": "/ðə, ðɪ, ðiː/",
+  "pos": "art.",
+  "gloss": "这（那）个,这（那）些",
+  "src": "中考词表"
+ },
+ {
+  "word": "theatre",
+  "phonetic": "/'θiətə/",
+  "pos": "n.",
+  "gloss": "剧场，戏院",
+  "src": "中考词表"
+ },
+ {
+  "word": "their",
+  "phonetic": "/ðeə(r)/",
+  "pos": "pron.",
+  "gloss": "他(她,它)们的",
+  "src": "中考词表"
+ },
+ {
+  "word": "theirs",
+  "phonetic": "/ðeəz/",
+  "pos": "pron.",
+  "gloss": "他（她,它）们的",
+  "src": "中考词表"
+ },
+ {
+  "word": "them",
+  "phonetic": "/ð(ə)m, ðem/",
+  "pos": "pron.",
+  "gloss": "他/她/它们（宾格）",
+  "src": "中考词表"
+ },
+ {
+  "word": "themselves",
+  "phonetic": "/ðəmˈselvz/",
+  "pos": "pron.",
+  "gloss": "他/她/它们自己",
+  "src": "中考词表"
+ },
+ {
+  "word": "then",
+  "phonetic": "/ðen/",
+  "pos": "adv.",
+  "gloss": "当时,那时,然后,那么",
+  "src": "中考词表"
+ },
+ {
+  "word": "there",
+  "phonetic": "/ðeə(r)/",
+  "pos": "int. & adv.",
+  "gloss": "那!你瞧! n. 那里,那儿；在那里,往那里",
+  "src": "中考词表"
+ },
+ {
+  "word": "therefore",
+  "phonetic": "/ˈðeəfɔː(r)/",
+  "pos": "adv.",
+  "gloss": "因此，所以",
+  "src": "有道词典"
+ },
+ {
+  "word": "these",
+  "phonetic": "/ðiːz/",
+  "pos": "adj. & pron.",
+  "gloss": "这些",
+  "src": "中考词表"
+ },
+ {
+  "word": "they",
+  "phonetic": "/ðeɪ/",
+  "pos": "pron.",
+  "gloss": "他（她）们；它们",
+  "src": "中考词表"
+ },
+ {
+  "word": "thick",
+  "phonetic": "/θɪk/",
+  "pos": "adj.",
+  "gloss": "厚的",
+  "src": "中考词表"
+ },
+ {
+  "word": "thin",
+  "phonetic": "/θɪn/",
+  "pos": "adj.",
+  "gloss": "薄的；瘦的；稀的",
+  "src": "中考词表"
+ },
+ {
+  "word": "thing",
+  "phonetic": "/θɪŋ/",
+  "pos": "n.",
+  "gloss": "东西；(复)物品，用品；事情，事件",
+  "src": "中考词表"
+ },
+ {
+  "word": "think",
+  "phonetic": "/θɪŋk/",
+  "pos": "v.",
+  "gloss": "想；认为；考虑",
+  "src": "中考词表"
+ },
+ {
+  "word": "thirsty",
+  "phonetic": "/ˈθəːstɪ/",
+  "pos": "adj.",
+  "gloss": "渴",
+  "src": "中考词表"
+ },
+ {
+  "word": "this",
+  "phonetic": "/ðɪs/",
+  "pos": "adj. & pron.",
+  "gloss": "这，这个",
+  "src": "中考词表"
+ },
+ {
+  "word": "those",
+  "phonetic": "/ðəʊz/",
+  "pos": "adj. & pron.",
+  "gloss": "那些",
+  "src": "中考词表"
+ },
+ {
+  "word": "though",
+  "phonetic": "/ðəʊ/",
+  "pos": "conj.",
+  "gloss": "虽然，可是",
+  "src": "中考词表"
+ },
+ {
+  "word": "thought",
+  "phonetic": "/θɔːt/",
+  "pos": "n.",
+  "gloss": "思考,思想;念头",
+  "src": "中考词表"
+ },
+ {
+  "word": "throat",
+  "phonetic": "/θrəʊt/",
+  "pos": "n. & v.",
+  "gloss": "喉咙，咽喉；用喉音说",
+  "src": "有道词典"
+ },
+ {
+  "word": "through",
+  "phonetic": "/θruː/",
+  "pos": "prep. & adv.",
+  "gloss": "穿（通）过;从始至终；穿(通)过;自始至终,全部",
+  "src": "中考词表"
+ },
+ {
+  "word": "throw",
+  "phonetic": "/θrəʊ/",
+  "pos": "v.",
+  "gloss": "投,掷,扔",
+  "src": "中考词表"
+ },
+ {
+  "word": "thunder",
+  "phonetic": "/ˈθʌndə(r)/",
+  "pos": "n. & v.",
+  "gloss": "雷，雷声；打雷",
+  "src": "有道词典"
+ },
+ {
+  "word": "ticket",
+  "phonetic": "/ˈtɪkɪt/",
+  "pos": "n.",
+  "gloss": "票；卷",
+  "src": "中考词表"
+ },
+ {
+  "word": "tidy",
+  "phonetic": "/ˈtaidi/",
+  "pos": "adj. & vt.",
+  "gloss": "整洁的，干净的；弄整洁，弄干净",
+  "src": "中考词表"
+ },
+ {
+  "word": "tie",
+  "phonetic": "/taɪ/",
+  "pos": "vt. & n.",
+  "gloss": "（用绳，线）系，拴，扎；领带，绳子，结；关系",
+  "src": "中考词表"
+ },
+ {
+  "word": "tiger",
+  "phonetic": "/ˈtaɪɡə(r)/",
+  "pos": "n.",
+  "gloss": "老虎",
+  "src": "中考词表"
+ },
+ {
+  "word": "time",
+  "phonetic": "/taɪm/",
+  "pos": "n. & vt.",
+  "gloss": "时间;时期;钟点,次,回；测定…的时间,记录…的时间",
+  "src": "中考词表"
+ },
+ {
+  "word": "tiny",
+  "phonetic": "/ˈtaɪni/",
+  "pos": "adj. & n.",
+  "gloss": "极小的，微小的；<非正式>幼童",
+  "src": "有道词典"
+ },
+ {
+  "word": "tired",
+  "phonetic": "/ˈtaɪəd/",
+  "pos": "adj.",
+  "gloss": "疲劳的，累的",
+  "src": "中考词表"
+ },
+ {
+  "word": "to",
+  "phonetic": "/tʊ, tuː/",
+  "pos": "prep.",
+  "gloss": "给；对，向，到",
+  "src": "中考词表"
+ },
+ {
+  "word": "today",
+  "phonetic": "/tədei/",
+  "pos": "adv. & n.",
+  "gloss": "今天;现在,当前",
+  "src": "中考词表"
+ },
+ {
+  "word": "tofu",
+  "phonetic": "/ˈtəʊfuː/",
+  "pos": "n.",
+  "gloss": "豆腐（由大豆制成的柔软食品）",
+  "src": "有道词典"
+ },
+ {
+  "word": "together",
+  "phonetic": "/təˈgeðə/",
+  "pos": "adv.",
+  "gloss": "一起，共同",
+  "src": "中考词表"
+ },
+ {
+  "word": "toilet",
+  "phonetic": "/ˈtɔɪlɪt/",
+  "pos": "n.",
+  "gloss": "厕所",
+  "src": "中考词表"
+ },
+ {
+  "word": "tomato",
+  "phonetic": "/təˈmɑːtəʊ; (US) təˈmeɪtəʊ/",
+  "pos": "n.",
+  "gloss": "西红柿，番茄",
+  "src": "中考词表"
+ },
+ {
+  "word": "tomorrow",
+  "phonetic": "/təˈmɔrəʊ/",
+  "pos": "adv. & n.",
+  "gloss": "明天",
+  "src": "中考词表"
+ },
+ {
+  "word": "ton",
+  "phonetic": "/tʌn/",
+  "pos": "n.",
+  "gloss": "（重量单位）吨",
+  "src": "中考词表"
+ },
+ {
+  "word": "tonight",
+  "phonetic": "/təˈnaɪt/",
+  "pos": "adv. & n.",
+  "gloss": "今晚，今夜",
+  "src": "中考词表"
+ },
+ {
+  "word": "too",
+  "phonetic": "/tuː/",
+  "pos": "adv.",
+  "gloss": "也,还,又,太,非常",
+  "src": "中考词表"
+ },
+ {
+  "word": "tool",
+  "phonetic": "/tuːl/",
+  "pos": "n.",
+  "gloss": "工具，器具",
+  "src": "中考词表"
+ },
+ {
+  "word": "tooth",
+  "phonetic": "/tuːθ/",
+  "pos": "n.",
+  "gloss": "牙齿",
+  "src": "中考词表"
+ },
+ {
+  "word": "top",
+  "phonetic": "/tɔp/",
+  "pos": "n.",
+  "gloss": "顶部,（物体的）上面",
+  "src": "中考词表"
+ },
+ {
+  "word": "total",
+  "phonetic": "/ˈtəʊt(ə)l/",
+  "pos": "adj. & v.",
+  "gloss": "总数的;完全的；合计,总计",
+  "src": "中考词表"
+ },
+ {
+  "word": "touch",
+  "phonetic": "/tʌtʃ/",
+  "pos": "vt.",
+  "gloss": "触摸，接触",
+  "src": "中考词表"
+ },
+ {
+  "word": "tour",
+  "phonetic": "/tʊə(r)/",
+  "pos": "n.",
+  "gloss": "参观, 观光, 旅行",
+  "src": "中考词表"
+ },
+ {
+  "word": "tourist",
+  "phonetic": "/ˈtʊərɪst/",
+  "pos": "",
+  "gloss": "vn. 旅行者，观光者",
+  "src": "中考词表"
+ },
+ {
+  "word": "towards",
+  "phonetic": "/təˈwɔːdz/",
+  "pos": "prep.",
+  "gloss": "向，朝着",
+  "src": "有道词典"
+ },
+ {
+  "word": "tower",
+  "phonetic": "/ˈtaʊə(r)/",
+  "pos": "n.",
+  "gloss": "塔",
+  "src": "中考词表"
+ },
+ {
+  "word": "town",
+  "phonetic": "/taʊn/",
+  "pos": "n.",
+  "gloss": "城镇，城",
+  "src": "中考词表"
+ },
+ {
+  "word": "toy",
+  "phonetic": "/tɔɪ/",
+  "pos": "n.",
+  "gloss": "玩具, 玩物",
+  "src": "中考词表"
+ },
+ {
+  "word": "trade",
+  "phonetic": "/treɪd/",
+  "pos": "n. & vt.",
+  "gloss": "商业,贸易；交易",
+  "src": "中考词表"
+ },
+ {
+  "word": "tradition",
+  "phonetic": "/trəˈdɪʃ (ə)n/",
+  "pos": "n.",
+  "gloss": "传统，风俗",
+  "src": "中考词表"
+ },
+ {
+  "word": "traffic",
+  "phonetic": "/ˈtræfɪk/",
+  "pos": "n.",
+  "gloss": "交通，来往车辆",
+  "src": "中考词表"
+ },
+ {
+  "word": "train",
+  "phonetic": "/treɪn/",
+  "pos": "n. & v.",
+  "gloss": "火车；培训,训练",
+  "src": "中考词表"
+ },
+ {
+  "word": "training",
+  "phonetic": "/ˈtreɪnɪŋ/",
+  "pos": "n.",
+  "gloss": "培训",
+  "src": "中考词表"
+ },
+ {
+  "word": "translate",
+  "phonetic": "/trænsˈleɪt/",
+  "pos": "vt.",
+  "gloss": "翻译",
+  "src": "中考词表"
+ },
+ {
+  "word": "travel",
+  "phonetic": "/ˈtræv(ə)l/",
+  "pos": "n. & vi.",
+  "gloss": "旅行",
+  "src": "中考词表"
+ },
+ {
+  "word": "treasure",
+  "phonetic": "/ˈtreʒə(r)/",
+  "pos": "n. & v.",
+  "gloss": "金银财宝，珠宝，财富；珍爱，珍藏",
+  "src": "有道词典"
+ },
+ {
+  "word": "treat",
+  "phonetic": "/triːt/",
+  "pos": "vt.",
+  "gloss": "对待，看待",
+  "src": "中考词表"
+ },
+ {
+  "word": "tree",
+  "phonetic": "/triː/",
+  "pos": "n.",
+  "gloss": "树",
+  "src": "中考词表"
+ },
+ {
+  "word": "trip",
+  "phonetic": "/trɪp/",
+  "pos": "n.",
+  "gloss": "旅行，旅程",
+  "src": "中考词表"
+ },
+ {
+  "word": "trouble",
+  "phonetic": "/ˈtrʌb(ə)l/",
+  "pos": "vt. & n.",
+  "gloss": "使苦恼,使忧虑,使麻烦；问题,疾病,烦恼,麻烦",
+  "src": "中考词表"
+ },
+ {
+  "word": "trousers",
+  "phonetic": "/ˈtraʊzəz/",
+  "pos": "n.",
+  "gloss": "裤子，长裤",
+  "src": "中考词表"
+ },
+ {
+  "word": "truck",
+  "phonetic": "/trʌk/",
+  "pos": "n.",
+  "gloss": "卡车, 运货车；车皮",
+  "src": "中考词表"
+ },
+ {
+  "word": "true",
+  "phonetic": "/truː/",
+  "pos": "adj.",
+  "gloss": "真的，真实的；忠诚的",
+  "src": "中考词表"
+ },
+ {
+  "word": "trust",
+  "phonetic": "/trʌst/",
+  "pos": "n. & v.",
+  "gloss": "信任，信赖；信任，相信",
+  "src": "有道词典"
+ },
+ {
+  "word": "truth",
+  "phonetic": "/truːθ/",
+  "pos": "n.",
+  "gloss": "真理,事实,真相,实际",
+  "src": "中考词表"
+ },
+ {
+  "word": "try",
+  "phonetic": "/trai/",
+  "pos": "v.",
+  "gloss": "试，试图，努力",
+  "src": "中考词表"
+ },
+ {
+  "word": "turn",
+  "phonetic": "/tɜːn/",
+  "pos": "v. & n.",
+  "gloss": "旋转，翻转，转变，转弯；轮流，顺序",
+  "src": "中考词表"
+ },
+ {
+  "word": "TV",
+  "phonetic": "/ˌtiː ˈviː/",
+  "pos": "n.",
+  "gloss": "电视；电视机",
+  "src": "人工校对"
+ },
+ {
+  "word": "ugly",
+  "phonetic": "/ˈʌɡli/",
+  "pos": "adj.",
+  "gloss": "丑陋的，难看的",
+  "src": "有道词典"
+ },
+ {
+  "word": "umbrella",
+  "phonetic": "/ʌmˈbrelə/",
+  "pos": "n.",
+  "gloss": "雨伞",
+  "src": "中考词表"
+ },
+ {
+  "word": "uncle",
+  "phonetic": "/ˈʌŋk(ə)l/",
+  "pos": "n.",
+  "gloss": "叔,伯,舅,姑夫,姨父",
+  "src": "中考词表"
+ },
+ {
+  "word": "under",
+  "phonetic": "/ˈʌndə(r)/",
+  "pos": "adv. & prep.",
+  "gloss": "在…下面，向…下面",
+  "src": "中考词表"
+ },
+ {
+  "word": "underground",
+  "phonetic": "/ʌndəˈɡraʊnd/",
+  "pos": "adj. & n.",
+  "gloss": "地下的；地铁",
+  "src": "中考词表"
+ },
+ {
+  "word": "understand",
+  "phonetic": "/ʌndəˈstænd/",
+  "pos": "v.",
+  "gloss": "懂得;明白;理解",
+  "src": "中考词表"
+ },
+ {
+  "word": "uniform",
+  "phonetic": "/ˈjuːnɪfɔːm/",
+  "pos": "n. & adj.",
+  "gloss": "制服，校服；全部相同的，始终如一的",
+  "src": "有道词典"
+ },
+ {
+  "word": "unit",
+  "phonetic": "/ˈjuːnɪt/",
+  "pos": "n.",
+  "gloss": "单元，单位",
+  "src": "中考词表"
+ },
+ {
+  "word": "universe",
+  "phonetic": "/ˈjuːnɪvɜːs/",
+  "pos": "n.",
+  "gloss": "宇宙",
+  "src": "中考词表"
+ },
+ {
+  "word": "university",
+  "phonetic": "/juːnɪˈvɜːsɪtɪ/",
+  "pos": "n.",
+  "gloss": "大学",
+  "src": "中考词表"
+ },
+ {
+  "word": "unless",
+  "phonetic": "/ʌnˈles/",
+  "pos": "conj.",
+  "gloss": "如果不，除非",
+  "src": "中考词表"
+ },
+ {
+  "word": "until",
+  "phonetic": "/ʌnˈtɪl/",
+  "pos": "prep. & conj.",
+  "gloss": "直到…为止",
+  "src": "中考词表"
+ },
+ {
+  "word": "up",
+  "phonetic": "/ʌp/",
+  "pos": "adv. & prep.",
+  "gloss": "向上;在上方；向(高处);向(在)…上(面)游",
+  "src": "中考词表"
+ },
+ {
+  "word": "upon",
+  "phonetic": "/əˈpɔn/",
+  "pos": "prep.",
+  "gloss": "在…上面",
+  "src": "中考词表"
+ },
+ {
+  "word": "us",
+  "phonetic": "/ʌs; əs/",
+  "pos": "pron.",
+  "gloss": "我们",
+  "src": "有道词典"
+ },
+ {
+  "word": "use",
+  "phonetic": "/juːz/",
+  "pos": "vt. & n.",
+  "gloss": "利用,使用,应用；[juːs] 用法,应用,运用",
+  "src": "中考词表"
+ },
+ {
+  "word": "usual",
+  "phonetic": "/ˈjuːʒʊəl/",
+  "pos": "adj.",
+  "gloss": "通常的，平常的",
+  "src": "中考词表"
+ },
+ {
+  "word": "vacation",
+  "phonetic": "/veɪˈkeɪʃ(ə)n/",
+  "pos": "n. & v.",
+  "gloss": "（学校的）假期，（法院的）休庭期；<美>度假",
+  "src": "有道词典"
+ },
+ {
+  "word": "value",
+  "phonetic": "/ˈvæljuː/",
+  "pos": "n. & v.",
+  "gloss": "价值；尊重，重视",
+  "src": "有道词典"
+ },
+ {
+  "word": "vegetable",
+  "phonetic": "/ˈvedʒɪtəb(ə)l/",
+  "pos": "n.",
+  "gloss": "蔬菜",
+  "src": "中考词表"
+ },
+ {
+  "word": "very",
+  "phonetic": "/ˈverɪ/",
+  "pos": "adv.",
+  "gloss": "很，非常",
+  "src": "中考词表"
+ },
+ {
+  "word": "victory",
+  "phonetic": "/ˈvɪktəri/",
+  "pos": "n.",
+  "gloss": "胜利，成功，获胜",
+  "src": "有道词典"
+ },
+ {
+  "word": "video",
+  "phonetic": "/ˈvɪdɪəʊ/",
+  "pos": "n.",
+  "gloss": "录像，视频",
+  "src": "中考词表"
+ },
+ {
+  "word": "view",
+  "phonetic": "/vjuː/",
+  "pos": "n. & v.",
+  "gloss": "观点，看法；看待，考虑",
+  "src": "有道词典"
+ },
+ {
+  "word": "village",
+  "phonetic": "/ˈvɪlɪdʒ/",
+  "pos": "n.",
+  "gloss": "村庄，乡村",
+  "src": "中考词表"
+ },
+ {
+  "word": "violin",
+  "phonetic": "/vaɪəˈlɪn/",
+  "pos": "n.",
+  "gloss": "小提琴",
+  "src": "中考词表"
+ },
+ {
+  "word": "virus",
+  "phonetic": "/ˈvaɪrəs/",
+  "pos": "n.",
+  "gloss": "病毒",
+  "src": "有道词典"
+ },
+ {
+  "word": "visit",
+  "phonetic": "/ˈvizit/",
+  "pos": "n. & vt.",
+  "gloss": "参观，访问，拜访",
+  "src": "中考词表"
+ },
+ {
+  "word": "voice",
+  "phonetic": "/vɔɪs/",
+  "pos": "n.",
+  "gloss": "说话声; 语态",
+  "src": "中考词表"
+ },
+ {
+  "word": "volleyball",
+  "phonetic": "/vɔlibɔːl/",
+  "pos": "n.",
+  "gloss": "排球",
+  "src": "中考词表"
+ },
+ {
+  "word": "voluntary",
+  "phonetic": "/ˈvɒləntri/",
+  "pos": "adj. & n.",
+  "gloss": "自愿的，自发的，主动的；（教堂里管风琴演奏的）仪式终始曲",
+  "src": "有道词典"
+ },
+ {
+  "word": "volunteer",
+  "phonetic": "/valən’tɪə/",
+  "pos": "n. & v.",
+  "gloss": "志愿者；自愿做某事",
+  "src": "中考词表"
+ },
+ {
+  "word": "vote",
+  "phonetic": "/vəʊt/",
+  "pos": "v. & n.",
+  "gloss": "投票选举，投票表决；选票，票",
+  "src": "有道词典"
+ },
+ {
+  "word": "wait",
+  "phonetic": "/weɪt/",
+  "pos": "vi.",
+  "gloss": "等，等候",
+  "src": "中考词表"
+ },
+ {
+  "word": "wake",
+  "phonetic": "/weɪk/",
+  "pos": "v.",
+  "gloss": "醒来,叫醒",
+  "src": "中考词表"
+ },
+ {
+  "word": "walk",
+  "phonetic": "/wɔːk/",
+  "pos": "n. & v.",
+  "gloss": "步行；散步",
+  "src": "中考词表"
+ },
+ {
+  "word": "wall",
+  "phonetic": "/wɔːl/",
+  "pos": "n. & v.",
+  "gloss": "城墙，围墙；用墙围住（一区域）",
+  "src": "有道词典"
+ },
+ {
+  "word": "wallet",
+  "phonetic": "/ˈwɔlɪt/",
+  "pos": "n.",
+  "gloss": "(放钱,证件等的)皮夹",
+  "src": "中考词表"
+ },
+ {
+  "word": "want",
+  "phonetic": "/wɔnt/",
+  "pos": "vt.",
+  "gloss": "想,想要,需要,必要",
+  "src": "中考词表"
+ },
+ {
+  "word": "war",
+  "phonetic": "/wɔː(r)/",
+  "pos": "n.",
+  "gloss": "战争",
+  "src": "中考词表"
+ },
+ {
+  "word": "warm",
+  "phonetic": "/wɔːm/",
+  "pos": "adj.",
+  "gloss": "暖和的,温暖的;热情的",
+  "src": "中考词表"
+ },
+ {
+  "word": "warn",
+  "phonetic": "/wɔːn/",
+  "pos": "v.",
+  "gloss": "提醒，使警惕",
+  "src": "有道词典"
+ },
+ {
+  "word": "wash",
+  "phonetic": "/wɒʃ/",
+  "pos": "v. & n.",
+  "gloss": "清洗，洗涤；洗涤",
+  "src": "有道词典"
+ },
+ {
+  "word": "waste",
+  "phonetic": "/weɪst/",
+  "pos": "n. & vt.",
+  "gloss": "浪费",
+  "src": "中考词表"
+ },
+ {
+  "word": "watch",
+  "phonetic": "/wɔtʃ/",
+  "pos": "vt. & n.",
+  "gloss": "观看，注视；当心，注意；手表，表",
+  "src": "中考词表"
+ },
+ {
+  "word": "water",
+  "phonetic": "/ˈwɔːtə(r)/",
+  "pos": "n. & v.",
+  "gloss": "水；浇水",
+  "src": "中考词表"
+ },
+ {
+  "word": "watermelon",
+  "phonetic": "/ˈwɔːtəmelən/",
+  "pos": "n.",
+  "gloss": "西瓜（果实，亦可指食用的瓜瓤）",
+  "src": "有道词典"
+ },
+ {
+  "word": "wave",
+  "phonetic": "/weɪv/",
+  "pos": "n. & v.",
+  "gloss": "（热、光、声等的）波，波浪；挥手，挥动，波动",
+  "src": "中考词表"
+ },
+ {
+  "word": "way",
+  "phonetic": "/weɪ/",
+  "pos": "n.",
+  "gloss": "路，路线；方式，手段",
+  "src": "中考词表"
+ },
+ {
+  "word": "we",
+  "phonetic": "/wiː, wɪ/",
+  "pos": "pron.",
+  "gloss": "我们",
+  "src": "中考词表"
+ },
+ {
+  "word": "weak",
+  "phonetic": "/wiːk/",
+  "pos": "adj.",
+  "gloss": "差的，弱的，淡的",
+  "src": "中考词表"
+ },
+ {
+  "word": "wealth",
+  "phonetic": "/welθ/",
+  "pos": "n.",
+  "gloss": "财富",
+  "src": "有道词典"
+ },
+ {
+  "word": "wear",
+  "phonetic": "/weə(r)/",
+  "pos": "v.",
+  "gloss": "穿，戴",
+  "src": "中考词表"
+ },
+ {
+  "word": "weather",
+  "phonetic": "/weðə(r)/",
+  "pos": "n.",
+  "gloss": "天气",
+  "src": "中考词表"
+ },
+ {
+  "word": "website",
+  "phonetic": "/ˈwebsaɪt/",
+  "pos": "n.",
+  "gloss": "网站（全球资讯网的主机站）",
+  "src": "有道词典"
+ },
+ {
+  "word": "week",
+  "phonetic": "/wiːk/",
+  "pos": "n.",
+  "gloss": "星期，周",
+  "src": "中考词表"
+ },
+ {
+  "word": "weekday",
+  "phonetic": "/ˈwiːkdeɪ/",
+  "pos": "n.",
+  "gloss": "平日,工作日",
+  "src": "中考词表"
+ },
+ {
+  "word": "weekend",
+  "phonetic": "/wiːkˈend, ˈwiːkend/",
+  "pos": "n.",
+  "gloss": "周末",
+  "src": "中考词表"
+ },
+ {
+  "word": "weigh",
+  "phonetic": "/weɪ/",
+  "pos": "vt.",
+  "gloss": "称…的重量，重（若干）",
+  "src": "中考词表"
+ },
+ {
+  "word": "weight",
+  "phonetic": "/weɪt/",
+  "pos": "n.",
+  "gloss": "重，重量",
+  "src": "中考词表"
+ },
+ {
+  "word": "welcome",
+  "phonetic": "/ˈwelkəm/",
+  "pos": "int.n. & v. & adj.",
+  "gloss": "欢迎；受欢迎的",
+  "src": "中考词表"
+ },
+ {
+  "word": "well",
+  "phonetic": "/wel/",
+  "pos": "adv. & adj. & int. & n.",
+  "gloss": "(better, best)；好；好的,健康的；好吧,那么,哎呀",
+  "src": "中考词表"
+ },
+ {
+  "word": "west",
+  "phonetic": "/west/",
+  "pos": "adj. & adv. & n.",
+  "gloss": "(在)西；向西,从西来的；在西方,向西方；西部",
+  "src": "中考词表"
+ },
+ {
+  "word": "wet",
+  "phonetic": "/wet/",
+  "pos": "adj.",
+  "gloss": "湿的,潮的,多雨的",
+  "src": "中考词表"
+ },
+ {
+  "word": "whale",
+  "phonetic": "/weɪl/",
+  "pos": "n. & v.",
+  "gloss": "鲸；<美，非正式>殴打，猛击",
+  "src": "有道词典"
+ },
+ {
+  "word": "what",
+  "phonetic": "/wɔt; (US) hwɑt/",
+  "pos": "pron. & adj.",
+  "gloss": "什么,怎么样；多么，何等；什么",
+  "src": "中考词表"
+ },
+ {
+  "word": "whatever",
+  "phonetic": "/wɔtˈevə(r)/",
+  "pos": "conj. & pron.",
+  "gloss": "无论什么，不管什么",
+  "src": "中考词表"
+ },
+ {
+  "word": "wheel",
+  "phonetic": "/wiːl; (US) hwiːl/",
+  "pos": "n.",
+  "gloss": "轮，机轮",
+  "src": "中考词表"
+ },
+ {
+  "word": "when",
+  "phonetic": "/wen/",
+  "pos": "conj. & adv.",
+  "gloss": "当…的时候；什么时候，何时",
+  "src": "中考词表"
+ },
+ {
+  "word": "whenever",
+  "phonetic": "/wenˈevə(r)/",
+  "pos": "conj.",
+  "gloss": "每当，无论何时",
+  "src": "中考词表"
+ },
+ {
+  "word": "where",
+  "phonetic": "/weə(r); (US) hweər/",
+  "pos": "adv.",
+  "gloss": "在哪里；往哪里",
+  "src": "中考词表"
+ },
+ {
+  "word": "whether",
+  "phonetic": "/ˈweðə(r); (US) ˈhweðər/",
+  "pos": "conj.",
+  "gloss": "是否",
+  "src": "中考词表"
+ },
+ {
+  "word": "which",
+  "phonetic": "/wɪtʃ; (US) hwɪtʃ/",
+  "pos": "pron.",
+  "gloss": "哪一个；哪些",
+  "src": "中考词表"
+ },
+ {
+  "word": "while",
+  "phonetic": "/waɪl; (US) hwaɪl/",
+  "pos": "conj. & n.",
+  "gloss": "在…的时候,和…同时；一会儿，一段时间",
+  "src": "中考词表"
+ },
+ {
+  "word": "white",
+  "phonetic": "/waɪt; (US) hwaɪt/",
+  "pos": "adj. & n.",
+  "gloss": "白色的；白色",
+  "src": "中考词表"
+ },
+ {
+  "word": "who",
+  "phonetic": "/huː/",
+  "pos": "pron.",
+  "gloss": "谁",
+  "src": "中考词表"
+ },
+ {
+  "word": "whole",
+  "phonetic": "/həʊl/",
+  "pos": "adj.",
+  "gloss": "整个的",
+  "src": "中考词表"
+ },
+ {
+  "word": "whom",
+  "phonetic": "/huːm/",
+  "pos": "pron.",
+  "gloss": "(who的宾格 )",
+  "src": "中考词表"
+ },
+ {
+  "word": "whose",
+  "phonetic": "/huːz/",
+  "pos": "pron.",
+  "gloss": "谁的",
+  "src": "中考词表"
+ },
+ {
+  "word": "why",
+  "phonetic": "/waɪ; (US) hwaɪ/",
+  "pos": "int.",
+  "gloss": "为什么, 你难道不知道（表示反驳、不耐烦等）",
+  "src": "中考词表"
+ },
+ {
+  "word": "wide",
+  "phonetic": "/waid/",
+  "pos": "adj.",
+  "gloss": "宽阔的",
+  "src": "中考词表"
+ },
+ {
+  "word": "wife",
+  "phonetic": "/waɪf/",
+  "pos": "n.",
+  "gloss": "妻子",
+  "src": "中考词表"
+ },
+ {
+  "word": "wild",
+  "phonetic": "/waɪld/",
+  "pos": "adj. & adv.",
+  "gloss": "（动植物）自然生长的，野生的；自然地，不受控制地",
+  "src": "有道词典"
+ },
+ {
+  "word": "will",
+  "phonetic": "/wɪl/",
+  "pos": "n.",
+  "gloss": "意志, 遗嘱",
+  "src": "中考词表"
+ },
+ {
+  "word": "win",
+  "phonetic": "/wɪn/",
+  "pos": "n.",
+  "gloss": "获胜，赢得",
+  "src": "中考词表"
+ },
+ {
+  "word": "wind",
+  "phonetic": "/wɪnd/",
+  "pos": "vt. & n.",
+  "gloss": "缠，连带；蜿蜒，弯曲；风",
+  "src": "中考词表"
+ },
+ {
+  "word": "window",
+  "phonetic": "/ˈwɪndəʊ/",
+  "pos": "n.",
+  "gloss": "窗户；计算机的窗",
+  "src": "中考词表"
+ },
+ {
+  "word": "windy",
+  "phonetic": "/ˈwɪndɪ/",
+  "pos": "adj.",
+  "gloss": "有风的，多风的",
+  "src": "中考词表"
+ },
+ {
+  "word": "wing",
+  "phonetic": "/wɪŋ/",
+  "pos": "n. & v.",
+  "gloss": "（鸟、昆虫或蝙蝠的）翅膀，翼；飞，飞行",
+  "src": "有道词典"
+ },
+ {
+  "word": "winner",
+  "phonetic": "/ˈwɪnə(r)/",
+  "pos": "n.",
+  "gloss": "获胜者",
+  "src": "中考词表"
+ },
+ {
+  "word": "winter",
+  "phonetic": "/ˈwɪntə(r)/",
+  "pos": "n.",
+  "gloss": "冬天，冬季",
+  "src": "中考词表"
+ },
+ {
+  "word": "wise",
+  "phonetic": "/waɪz/",
+  "pos": "adj. & v.",
+  "gloss": "（行为或决定）明智的，高明的；了解，知道",
+  "src": "有道词典"
+ },
+ {
+  "word": "wish",
+  "phonetic": "/wɪʃ/",
+  "pos": "n. & vt.",
+  "gloss": "愿望，祝愿；希望，想要，祝愿",
+  "src": "中考词表"
+ },
+ {
+  "word": "with",
+  "phonetic": "/wɪð/",
+  "pos": "prep.",
+  "gloss": "关于,带有,以,和,用,有",
+  "src": "中考词表"
+ },
+ {
+  "word": "within",
+  "phonetic": "/wɪˈðɪn/",
+  "pos": "prep. & adv.",
+  "gloss": "在（某段时间）之内；在里面，在内部",
+  "src": "有道词典"
+ },
+ {
+  "word": "without",
+  "phonetic": "/wɪðaʊt/",
+  "pos": "prep.",
+  "gloss": "没有",
+  "src": "中考词表"
+ },
+ {
+  "word": "wolf",
+  "phonetic": "/wʊlf/",
+  "pos": "n.",
+  "gloss": "狼",
+  "src": "中考词表"
+ },
+ {
+  "word": "woman",
+  "phonetic": "/ˈwʊmən/",
+  "pos": "n.",
+  "gloss": "妇女，女人",
+  "src": "中考词表"
+ },
+ {
+  "word": "wonder",
+  "phonetic": "/ˈwʌndə(r)/",
+  "pos": "v. & n.",
+  "gloss": "对…疑惑，感到惊奇,想知道；惊讶,惊叹;奇迹",
+  "src": "中考词表"
+ },
+ {
+  "word": "wonderful",
+  "phonetic": "/ˈwʌndəfʊl/",
+  "pos": "adj.",
+  "gloss": "美妙的，精彩的；了不起的；太好了",
+  "src": "中考词表"
+ },
+ {
+  "word": "wood",
+  "phonetic": "/wud/",
+  "pos": "n.",
+  "gloss": "木头,木材,(复)树木,森林",
+  "src": "中考词表"
+ },
+ {
+  "word": "word",
+  "phonetic": "/wəːd/",
+  "pos": "n.",
+  "gloss": "词，单词；话",
+  "src": "中考词表"
+ },
+ {
+  "word": "work",
+  "phonetic": "/wəːk/",
+  "pos": "n. & vi.",
+  "gloss": "工作,劳动,事情；工作;(机器、器官等)运转,活动",
+  "src": "中考词表"
+ },
+ {
+  "word": "worker",
+  "phonetic": "/wəːkə(r)/",
+  "pos": "n.",
+  "gloss": "工人；工作者",
+  "src": "中考词表"
+ },
+ {
+  "word": "world",
+  "phonetic": "/wəːld/",
+  "pos": "n.",
+  "gloss": "世界",
+  "src": "中考词表"
+ },
+ {
+  "word": "worry",
+  "phonetic": "/wʌrɪ/",
+  "pos": "n. & v.",
+  "gloss": "烦恼,担忧,发怒,困扰",
+  "src": "中考词表"
+ },
+ {
+  "word": "worse",
+  "phonetic": "/wə:s/",
+  "pos": "adj.",
+  "gloss": "(bad的比较级)更坏的",
+  "src": "中考词表"
+ },
+ {
+  "word": "worst",
+  "phonetic": "/wə:st/",
+  "pos": "adj.",
+  "gloss": "(bad的最高级)最坏的",
+  "src": "中考词表"
+ },
+ {
+  "word": "worth",
+  "phonetic": "/wə:θ/",
+  "pos": "adj.",
+  "gloss": "有…的价值,值得…的",
+  "src": "中考词表"
+ },
+ {
+  "word": "would",
+  "phonetic": "/wəd, wud/",
+  "pos": "",
+  "gloss": "modal v.（will的过去时）将会,打算,想要,过去常常",
+  "src": "中考词表"
+ },
+ {
+  "word": "wound",
+  "phonetic": "/wu:nd/",
+  "pos": "vt. & n.",
+  "gloss": "伤,伤害；创伤,伤口",
+  "src": "中考词表"
+ },
+ {
+  "word": "write",
+  "phonetic": "/raɪt/",
+  "pos": "v.",
+  "gloss": "(wrote, written)；写，书写；写作，著述",
+  "src": "中考词表"
+ },
+ {
+  "word": "wrong",
+  "phonetic": "/rɔŋ/",
+  "pos": "adj.",
+  "gloss": "错误,不正常,有毛病的",
+  "src": "中考词表"
+ },
+ {
+  "word": "X-ray",
+  "phonetic": "/eks-reɪ/",
+  "pos": "n.",
+  "gloss": "X射线；X光",
+  "src": "中考词表"
+ },
+ {
+  "word": "yard",
+  "phonetic": "/jɑːd/",
+  "pos": "n.",
+  "gloss": "码；院子；场地",
+  "src": "中考词表"
+ },
+ {
+  "word": "year",
+  "phonetic": "/jɪə(r), jəː(r)/",
+  "pos": "n.",
+  "gloss": "年",
+  "src": "中考词表"
+ },
+ {
+  "word": "yellow",
+  "phonetic": "/ˈjeləʊ/",
+  "pos": "adj.",
+  "gloss": "黄色的",
+  "src": "中考词表"
+ },
+ {
+  "word": "yes",
+  "phonetic": "/jes/",
+  "pos": "adv.",
+  "gloss": "是，好，同意",
+  "src": "中考词表"
+ },
+ {
+  "word": "yesterday",
+  "phonetic": "/ˈjestədeɪ/",
+  "pos": "n. & adv.",
+  "gloss": "昨天",
+  "src": "中考词表"
+ },
+ {
+  "word": "yet",
+  "phonetic": "/jet/",
+  "pos": "adv.",
+  "gloss": "尚，还，仍然",
+  "src": "中考词表"
+ },
+ {
+  "word": "yogurt",
+  "phonetic": "/ˈjɒɡət/",
+  "pos": "n.",
+  "gloss": "酸奶，一罐酸奶",
+  "src": "有道词典"
+ },
+ {
+  "word": "you",
+  "phonetic": "/juː, jʊ/",
+  "pos": "pron.",
+  "gloss": "你；你们",
+  "src": "中考词表"
+ },
+ {
+  "word": "young",
+  "phonetic": "/jʌŋ/",
+  "pos": "adj.",
+  "gloss": "年轻的",
+  "src": "中考词表"
+ },
+ {
+  "word": "your",
+  "phonetic": "/jɔː/",
+  "pos": "pron.",
+  "gloss": "你的；你们的",
+  "src": "中考词表"
+ },
+ {
+  "word": "yours",
+  "phonetic": "/jɔːz, jʊəz/",
+  "pos": "pron.",
+  "gloss": "你的；你们的",
+  "src": "中考词表"
+ },
+ {
+  "word": "yourself",
+  "phonetic": "/jɔːˈself; (US) jʊərˈself/",
+  "pos": "pron.",
+  "gloss": "你自己",
+  "src": "中考词表"
+ },
+ {
+  "word": "youth",
+  "phonetic": "/juːθ/",
+  "pos": "n.",
+  "gloss": "青春；青年",
+  "src": "中考词表"
+ },
+ {
+  "word": "zero",
+  "phonetic": "/ˈzɪərəʊ/",
+  "pos": "n. & num.",
+  "gloss": "零,零度,零点",
+  "src": "中考词表"
+ },
+ {
+  "word": "zoo",
+  "phonetic": "/zuː/",
+  "pos": "n.",
+  "gloss": "动物园",
+  "src": "中考词表"
+ }
+]

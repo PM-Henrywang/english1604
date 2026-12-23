@@ -1,0 +1,9626 @@
+[
+ {
+  "word": "a",
+  "phonetic": "/ə, eɪ(ən)/",
+  "gloss": "art. 一（个、件……）",
+  "src": "zk"
+ },
+ {
+  "word": "a.m.",
+  "phonetic": "",
+  "gloss": "上午, 午前",
+  "src": "ec"
+ },
+ {
+  "word": "ability",
+  "phonetic": "/əˈbɪlɪtɪ/",
+  "gloss": "n. 能力;才能",
+  "src": "zk"
+ },
+ {
+  "word": "able",
+  "phonetic": "/ˈeɪb(ə)l/",
+  "gloss": "a. 能够;有能力的",
+  "src": "zk"
+ },
+ {
+  "word": "about",
+  "phonetic": "/əˈbaʊt/",
+  "gloss": "ad. 大约;到处;四处 prep. 关于;在各处;四处",
+  "src": "zk"
+ },
+ {
+  "word": "above",
+  "phonetic": "/əˈbʌv/",
+  "gloss": "prep. 在…上面 a. 上面的 ad. 在…之上",
+  "src": "zk"
+ },
+ {
+  "word": "abroad",
+  "phonetic": "/əˈbrɔːd/",
+  "gloss": "ad. 到（在）国外",
+  "src": "zk"
+ },
+ {
+  "word": "absent",
+  "phonetic": "/ˈæbsәnt/",
+  "gloss": "a. 缺席的, 不在的, 缺乏的, 漫不经心的；vt. 使缺席",
+  "src": "ec"
+ },
+ {
+  "word": "accept",
+  "phonetic": "/əkˈsept/",
+  "gloss": "vt. 接受",
+  "src": "zk"
+ },
+ {
+  "word": "accident",
+  "phonetic": "/ˈæksɪdənt/",
+  "gloss": "n. 事故,意外",
+  "src": "zk"
+ },
+ {
+  "word": "according",
+  "phonetic": "/әˈkɒ:diŋ/",
+  "gloss": "a. 相符的, 根据...而定的；adv. 相应地",
+  "src": "ec"
+ },
+ {
+  "word": "account",
+  "phonetic": "/әˈkaunt/",
+  "gloss": "n. 报告, 解释, 估价, 理由, 利润, 算账, 帐目；vi. 报帐, 解释, 导致, 报偿, 占, 杀死；vt. 认为",
+  "src": "ec"
+ },
+ {
+  "word": "ache",
+  "phonetic": "/eik/",
+  "gloss": "n. 疼痛；vi. 痛, 哀怜, 渴望",
+  "src": "ec"
+ },
+ {
+  "word": "achieve",
+  "phonetic": "/әˈtʃi:v/",
+  "gloss": "vt. 完成, 达到；vi. 如愿以偿",
+  "src": "ec"
+ },
+ {
+  "word": "across",
+  "phonetic": "/əˈkrɔs/",
+  "gloss": "prep./ad. 横过;穿过;另一边,在对面",
+  "src": "zk"
+ },
+ {
+  "word": "act",
+  "phonetic": "/ækt/",
+  "gloss": "n. 法令，条例 v. 行动,（戏）表演,扮演（角色）",
+  "src": "zk"
+ },
+ {
+  "word": "action",
+  "phonetic": "/ˈækʃ(ə)n/",
+  "gloss": "n. 行动,行为,举动",
+  "src": "zk"
+ },
+ {
+  "word": "active",
+  "phonetic": "/ˈæktɪv/",
+  "gloss": "a. 积极的，主动的",
+  "src": "zk"
+ },
+ {
+  "word": "activity",
+  "phonetic": "/ækˈtɪvɪtɪ/",
+  "gloss": "n. 活动",
+  "src": "zk"
+ },
+ {
+  "word": "actor",
+  "phonetic": "/ˈæktә/",
+  "gloss": "n. 男演员, 行动者；[医] 作用物, 反应物",
+  "src": "ec"
+ },
+ {
+  "word": "actress",
+  "phonetic": "/ˈæktris/",
+  "gloss": "n. 女演员",
+  "src": "ec"
+ },
+ {
+  "word": "actually",
+  "phonetic": "/ˈæktʃuәli/",
+  "gloss": "adv. 事实上, 竟然, 如今, 现在",
+  "src": "ec"
+ },
+ {
+  "word": "ad",
+  "phonetic": "/æd/",
+  "gloss": "n. 广告；[计] 地址, 模拟-数字",
+  "src": "ec"
+ },
+ {
+  "word": "add",
+  "phonetic": "/æd/",
+  "gloss": "vt. 增加, 添加, 附带说明, 计算...总和；vi. 做加法, 积累而成, 增添；[计] 加法",
+  "src": "ec"
+ },
+ {
+  "word": "address",
+  "phonetic": "/әˈdres/",
+  "gloss": "n. 住址, 演说, 举止, 灵巧, 求爱；vt. 发表(演说或讲话), 对付, 写地址；[计] 地址, 寻址",
+  "src": "ec"
+ },
+ {
+  "word": "admire",
+  "phonetic": "/әdˈmaiә/",
+  "gloss": "vt. 赞美, 钦佩, 爱慕；vi. 称赞, 惊奇",
+  "src": "ec"
+ },
+ {
+  "word": "adult",
+  "phonetic": "/ˈædʌlt/",
+  "gloss": "n. 成人, 成虫；a. 成年的, 成熟的",
+  "src": "ec"
+ },
+ {
+  "word": "advantage",
+  "phonetic": "/ədˈvɑːntɪdʒ/",
+  "gloss": "n. 优点；好处,有利条件",
+  "src": "zk"
+ },
+ {
+  "word": "advice",
+  "phonetic": "/ədˈvaɪs/",
+  "gloss": "n. 忠告，劝告，建议",
+  "src": "zk"
+ },
+ {
+  "word": "advise",
+  "phonetic": "/әdˈvaiz/",
+  "gloss": "vt. 劝告, 给...出主意, 通知, 建议；vi. 提意见, 商量",
+  "src": "ec"
+ },
+ {
+  "word": "afford",
+  "phonetic": "/əˈfɔːd/",
+  "gloss": "vt. 负担得起（…的费用）；抽得出（时间）；提供",
+  "src": "zk"
+ },
+ {
+  "word": "afraid",
+  "phonetic": "/əˈfreɪd/",
+  "gloss": "a. 害怕的；担心",
+  "src": "zk"
+ },
+ {
+  "word": "after",
+  "phonetic": "/ˈɑːftə(r)/",
+  "gloss": "ad. 在后；后来 prep. 在…之后 conj. 在…以后",
+  "src": "zk"
+ },
+ {
+  "word": "afternoon",
+  "phonetic": "/ɑːftəˈnuːn/",
+  "gloss": "n. 下午，午后",
+  "src": "zk"
+ },
+ {
+  "word": "again",
+  "phonetic": "/əˈɡeɪn/",
+  "gloss": "ad. 再一次；再，又",
+  "src": "zk"
+ },
+ {
+  "word": "against",
+  "phonetic": "/əˈɡeɪnst/",
+  "gloss": "prep. 对着,反对,倚靠",
+  "src": "zk"
+ },
+ {
+  "word": "age",
+  "phonetic": "/eɪdʒ/",
+  "gloss": "n. 年龄；时代",
+  "src": "zk"
+ },
+ {
+  "word": "ago",
+  "phonetic": "/əˈɡəʊ/",
+  "gloss": "ad. 以前",
+  "src": "zk"
+ },
+ {
+  "word": "agree",
+  "phonetic": "/əˈɡriː/",
+  "gloss": "v. 同意",
+  "src": "zk"
+ },
+ {
+  "word": "ahead",
+  "phonetic": "/әˈhed/",
+  "gloss": "a. 领先的, 预先的, 向前的；adv. 领先, 预先, 向前, 胜于, 在前面, 在将来",
+  "src": "ec"
+ },
+ {
+  "word": "AI",
+  "phonetic": "/ai/",
+  "gloss": "[计] 附加信息, 人工智能；[化] 人工智能",
+  "src": "ec"
+ },
+ {
+  "word": "aid",
+  "phonetic": "/eid/",
+  "gloss": "n. 帮助, 外援, 助手；vt. 援助, 帮助, 有助于；vi. 帮助",
+  "src": "ec"
+ },
+ {
+  "word": "aim",
+  "phonetic": "/eim/",
+  "gloss": "n. 目标, 瞄准, 击中目标的能力；vi. 对准目标, 致力, 打算；vt. 瞄准",
+  "src": "ec"
+ },
+ {
+  "word": "air",
+  "phonetic": "/eə(r)/",
+  "gloss": "n. 空气；大气",
+  "src": "zk"
+ },
+ {
+  "word": "airport",
+  "phonetic": "/ˈeəpɔːt/",
+  "gloss": "n. 航空站,飞机场",
+  "src": "zk"
+ },
+ {
+  "word": "alarm",
+  "phonetic": "/әˈlɑ:m/",
+  "gloss": "n. 惊恐, 警报, 警钟；vt. 使惊恐, 警告；[计] 报警信号",
+  "src": "ec"
+ },
+ {
+  "word": "alive",
+  "phonetic": "/əˈlaɪv/",
+  "gloss": "a. 活着的，存在的",
+  "src": "zk"
+ },
+ {
+  "word": "all",
+  "phonetic": "/ɔːl/",
+  "gloss": "ad. 全部地 a. 全（部）;所有的;总;整 pron. 全部;全体",
+  "src": "zk"
+ },
+ {
+  "word": "allow",
+  "phonetic": "/əˈlaʊ/",
+  "gloss": "vt. 允许，准许",
+  "src": "zk"
+ },
+ {
+  "word": "almost",
+  "phonetic": "/ˈɔːlməʊst/",
+  "gloss": "ad. 几乎，差不多",
+  "src": "zk"
+ },
+ {
+  "word": "alone",
+  "phonetic": "/əˈləʊn/",
+  "gloss": "a. 单独的，孤独的",
+  "src": "zk"
+ },
+ {
+  "word": "along",
+  "phonetic": "/əˈlɔŋ; (US) əˈlɔŋ/",
+  "gloss": "ad. 向前；和…一起；一同 prep. 沿着；顺着",
+  "src": "zk"
+ },
+ {
+  "word": "aloud",
+  "phonetic": "/әˈlaud/",
+  "gloss": "adv. 出声地, 大声地",
+  "src": "ec"
+ },
+ {
+  "word": "already",
+  "phonetic": "/ɔːlˈredɪ/",
+  "gloss": "ad. 已经",
+  "src": "zk"
+ },
+ {
+  "word": "also",
+  "phonetic": "/ˈɔːlsəʊ/",
+  "gloss": "ad. 也",
+  "src": "zk"
+ },
+ {
+  "word": "although",
+  "phonetic": "/ɔːlˈðəʊ/",
+  "gloss": "conj. 虽然，尽管",
+  "src": "zk"
+ },
+ {
+  "word": "always",
+  "phonetic": "/ˈɔːlweɪz/",
+  "gloss": "ad. 总是；一直；永远",
+  "src": "zk"
+ },
+ {
+  "word": "amazing",
+  "phonetic": "/əˈmeɪzɪŋ/",
+  "gloss": "a. 惊叹的;震惊的;令人惊讶的",
+  "src": "zk"
+ },
+ {
+  "word": "among",
+  "phonetic": "/əˈmʌŋ/",
+  "gloss": "prep. 在…中间；在（三个以上）之间",
+  "src": "zk"
+ },
+ {
+  "word": "an",
+  "phonetic": "/æn/",
+  "gloss": "art. 一",
+  "src": "ec"
+ },
+ {
+  "word": "ancient",
+  "phonetic": "/ˈeinʃәnt/",
+  "gloss": "a. 古代的, 古老的, 年老的, 旧的",
+  "src": "ec"
+ },
+ {
+  "word": "and",
+  "phonetic": "/ənd, ænd/",
+  "gloss": "conj. 和；又",
+  "src": "zk"
+ },
+ {
+  "word": "angry",
+  "phonetic": "/ˈænɡrɪ/",
+  "gloss": "a. 生气的，愤怒的",
+  "src": "zk"
+ },
+ {
+  "word": "animal",
+  "phonetic": "/ˈænɪm(ə)l/",
+  "gloss": "n. 动物",
+  "src": "zk"
+ },
+ {
+  "word": "another",
+  "phonetic": "/əˈnʌðə(r)/",
+  "gloss": "a. 再一；另一；别的 pron. 另一个",
+  "src": "zk"
+ },
+ {
+  "word": "answer",
+  "phonetic": "/ˈɑːnsə(r); (US) ˈænsər/",
+  "gloss": "n. 回答,答复;答案 v. 回答,答复;（作出）答案",
+  "src": "zk"
+ },
+ {
+  "word": "ant",
+  "phonetic": "/ænt/",
+  "gloss": "n. 蚂蚁",
+  "src": "ec"
+ },
+ {
+  "word": "any",
+  "phonetic": "/ˈenɪ/",
+  "gloss": "pron. 任何的;（用于疑问句、否定句）一些；什么",
+  "src": "zk"
+ },
+ {
+  "word": "anybody",
+  "phonetic": "/ˈenibɒdi/",
+  "gloss": "pron. 任何人；n. 重要人物",
+  "src": "ec"
+ },
+ {
+  "word": "anyone",
+  "phonetic": "/ˈenɪwʌn/",
+  "gloss": "pron. 任何人，无论谁",
+  "src": "zk"
+ },
+ {
+  "word": "anything",
+  "phonetic": "/ˈenɪθɪŋ/",
+  "gloss": "pron. 什么事（物）；任何事（物）",
+  "src": "zk"
+ },
+ {
+  "word": "anyway",
+  "phonetic": "/ˈeniwei/",
+  "gloss": "adv. 无论如何, 至少",
+  "src": "ec"
+ },
+ {
+  "word": "anywhere",
+  "phonetic": "/ˈenɪweə(r)/",
+  "gloss": "ad. 任何地方",
+  "src": "zk"
+ },
+ {
+  "word": "apartment",
+  "phonetic": "/әˈpɑ:tmәnt/",
+  "gloss": "n. 房间, 公寓",
+  "src": "ec"
+ },
+ {
+  "word": "app",
+  "phonetic": "",
+  "gloss": "[计] 应用, 应用程序；相联并行处理器",
+  "src": "ec"
+ },
+ {
+  "word": "appear",
+  "phonetic": "/әˈpiә/",
+  "gloss": "vi. 出现, 显得, 来到；[法] 出庭, 到案, 出现",
+  "src": "ec"
+ },
+ {
+  "word": "apple",
+  "phonetic": "/ˈæp(ə)l/",
+  "gloss": "n. 苹果",
+  "src": "zk"
+ },
+ {
+  "word": "area",
+  "phonetic": "/ˈeərɪə/",
+  "gloss": "n. 面积；地域，区域；范围，领域",
+  "src": "zk"
+ },
+ {
+  "word": "argue",
+  "phonetic": "/ˈɑ:gju/",
+  "gloss": "vi. 提出理由, 争论, 辩论；vt. 主张, 辩论, 证明, 说服",
+  "src": "ec"
+ },
+ {
+  "word": "arm",
+  "phonetic": "/ɑːm/",
+  "gloss": "n. 臂,支架,（美）武器,武力",
+  "src": "zk"
+ },
+ {
+  "word": "army",
+  "phonetic": "/ˈɑːmɪ/",
+  "gloss": "n. 军队",
+  "src": "zk"
+ },
+ {
+  "word": "around",
+  "phonetic": "/əˈraʊnd/",
+  "gloss": "ad. 在周围；在附近 prep. 在…周围；大约",
+  "src": "zk"
+ },
+ {
+  "word": "arrive",
+  "phonetic": "/əˈraɪv/",
+  "gloss": "vi. 到达；达到",
+  "src": "zk"
+ },
+ {
+  "word": "art",
+  "phonetic": "/ɑːt/",
+  "gloss": "n. 艺术，美术；技艺",
+  "src": "zk"
+ },
+ {
+  "word": "article",
+  "phonetic": "/ˈɑːtɪk(ə)l/",
+  "gloss": "n. 文章;物品;冠词",
+  "src": "zk"
+ },
+ {
+  "word": "artist",
+  "phonetic": "/ˈɑːtɪst/",
+  "gloss": "n. 艺术家,美术家",
+  "src": "zk"
+ },
+ {
+  "word": "as",
+  "phonetic": "/əz, æz/",
+  "gloss": "ad.& conj. 像…一样;当…时；如同；因为 prep. 作为，当做",
+  "src": "zk"
+ },
+ {
+  "word": "ask",
+  "phonetic": "/ɑːsk/",
+  "gloss": "v. 问；请求，要求；邀请",
+  "src": "zk"
+ },
+ {
+  "word": "asleep",
+  "phonetic": "/əˈsliːp/",
+  "gloss": "a. 睡着的，熟睡",
+  "src": "zk"
+ },
+ {
+  "word": "astronaut",
+  "phonetic": "/ˈæstrәnɒ:t/",
+  "gloss": "n. 太空旅行者, 宇航员；[法] 美国太空人",
+  "src": "ec"
+ },
+ {
+  "word": "at",
+  "phonetic": "/æt/",
+  "gloss": "prep. 在（几点钟）;在（某处）",
+  "src": "zk"
+ },
+ {
+  "word": "athlete",
+  "phonetic": "/ˈæθli:t/",
+  "gloss": "n. 运动员, 运动选手；[医] 运动员",
+  "src": "ec"
+ },
+ {
+  "word": "attack",
+  "phonetic": "/əˈtæk/",
+  "gloss": "vt. / n. 攻击，袭击",
+  "src": "zk"
+ },
+ {
+  "word": "attend",
+  "phonetic": "/əˈtend/",
+  "gloss": "v. 看护，照料，服侍；出席，参加",
+  "src": "zk"
+ },
+ {
+  "word": "attention",
+  "phonetic": "/əˈtenʃ(ə)n/",
+  "gloss": "n. 注意，关心",
+  "src": "zk"
+ },
+ {
+  "word": "aunt",
+  "phonetic": "/ɑːnt; (US) ænt/",
+  "gloss": "n. 伯母；舅母；婶；姑；姨",
+  "src": "zk"
+ },
+ {
+  "word": "autumn",
+  "phonetic": "/ˈɔːtəm/",
+  "gloss": "n. 秋天，秋季",
+  "src": "zk"
+ },
+ {
+  "word": "average",
+  "phonetic": "/ˈævәridʒ/",
+  "gloss": "n. 平均, 平均数, 一般水平, 海损；a. 平均的, 中等的, 平常的；vt. 算出...平均数, 平均做, 均分, 使平衡",
+  "src": "ec"
+ },
+ {
+  "word": "avoid",
+  "phonetic": "/әˈvɒid/",
+  "gloss": "vt. 避免, 防止, 撤消；[法] 避免, 回避, 躲开",
+  "src": "ec"
+ },
+ {
+  "word": "awake",
+  "phonetic": "/əˈweɪk/",
+  "gloss": "v. 唤醒 a. 醒着的",
+  "src": "zk"
+ },
+ {
+  "word": "award",
+  "phonetic": "/әˈwɒ:d/",
+  "gloss": "n. 奖品, 裁定, 判决；vt. 授予, 给予",
+  "src": "ec"
+ },
+ {
+  "word": "aware",
+  "phonetic": "/әˈwєә/",
+  "gloss": "a. 知道的, 有觉悟的",
+  "src": "ec"
+ },
+ {
+  "word": "away",
+  "phonetic": "/əˈweɪ/",
+  "gloss": "ad. 离开；远离",
+  "src": "zk"
+ },
+ {
+  "word": "awful",
+  "phonetic": "/ɔːfu:l/",
+  "gloss": "adj.极坏的、极讨厌的、糟糕的、可怕的",
+  "src": "zk"
+ },
+ {
+  "word": "baby",
+  "phonetic": "/ˈbeɪbɪ/",
+  "gloss": "n. 婴儿",
+  "src": "zk"
+ },
+ {
+  "word": "back",
+  "phonetic": "/bæk/",
+  "gloss": "ad. 回（原处）；向后 a. 后面的 n. 背后，后部；背",
+  "src": "zk"
+ },
+ {
+  "word": "background",
+  "phonetic": "/ˈbækgraund/",
+  "gloss": "n. 背景, 背景资料；[计] 背景, 后台",
+  "src": "ec"
+ },
+ {
+  "word": "bad",
+  "phonetic": "/bæd/",
+  "gloss": "a. 坏的；有害的，不利的；严重的",
+  "src": "zk"
+ },
+ {
+  "word": "badminton",
+  "phonetic": "/ˈbædmintәn/",
+  "gloss": "n. 羽毛球运动",
+  "src": "ec"
+ },
+ {
+  "word": "bag",
+  "phonetic": "/bæg/",
+  "gloss": "n. 袋子, 袋状物；vt. 使膨大, 装袋, 猎获",
+  "src": "ec"
+ },
+ {
+  "word": "balance",
+  "phonetic": "/ˈbælәns/",
+  "gloss": "n. 平衡, 差额；vi. 平衡, 相等；vt. 称, 权衡, 比较, 使平衡, 结算, 抵消",
+  "src": "ec"
+ },
+ {
+  "word": "ball",
+  "phonetic": "/bɔːl/",
+  "gloss": "n. 球 n. 舞会",
+  "src": "zk"
+ },
+ {
+  "word": "balloon",
+  "phonetic": "/bəˈluːn/",
+  "gloss": "n. 气球",
+  "src": "zk"
+ },
+ {
+  "word": "bamboo",
+  "phonetic": "/bæmˈbuː/",
+  "gloss": "n. 竹子",
+  "src": "zk"
+ },
+ {
+  "word": "banana",
+  "phonetic": "/bəˈnɑːnə; (US) bəˈnænə/",
+  "gloss": "n. 香蕉",
+  "src": "zk"
+ },
+ {
+  "word": "band",
+  "phonetic": "/bænd/",
+  "gloss": "n. 乐队,波段,一伙,一帮,带(状物)",
+  "src": "zk"
+ },
+ {
+  "word": "bank",
+  "phonetic": "/bæŋk/",
+  "gloss": "n.（河海湖的）岸，堤, 银行",
+  "src": "zk"
+ },
+ {
+  "word": "baseball",
+  "phonetic": "/ˈbeɪsbɔːl/",
+  "gloss": "n. 棒球",
+  "src": "zk"
+ },
+ {
+  "word": "basic",
+  "phonetic": "/ˈbeisik/",
+  "gloss": "n. 基本原理, 要素, 基本规律；a. 基本的, 碱性的；(计算机)BASIC语言",
+  "src": "ec"
+ },
+ {
+  "word": "basket",
+  "phonetic": "/ˈbɑːskɪt; (US) ˈbæskɪt/",
+  "gloss": "n. 篮子",
+  "src": "zk"
+ },
+ {
+  "word": "basketball",
+  "phonetic": "/ˈbɑːskɪtbɔːl/",
+  "gloss": "n. 篮球",
+  "src": "zk"
+ },
+ {
+  "word": "bat",
+  "phonetic": "/bæt/",
+  "gloss": "n. 蝙蝠, 球棒；v. 用球棒打, 眨眼；[计] 成批",
+  "src": "ec"
+ },
+ {
+  "word": "bath",
+  "phonetic": "/bɑːθ; (US) bæθ/",
+  "gloss": "n. 洗澡；浴室；澡盆",
+  "src": "zk"
+ },
+ {
+  "word": "bathroom",
+  "phonetic": "/ˈbɑ:θru:m/",
+  "gloss": "n. 浴室, 厕所",
+  "src": "ec"
+ },
+ {
+  "word": "be",
+  "phonetic": "/biː/",
+  "gloss": "v. 是 (am, is, are, was, were, being, been)；成为",
+  "src": "zk"
+ },
+ {
+  "word": "beach",
+  "phonetic": "/biːtʃ/",
+  "gloss": "n. 海滨，海滩",
+  "src": "zk"
+ },
+ {
+  "word": "bean",
+  "phonetic": "/bi:n/",
+  "gloss": "n. 豆子；[化] 油嘴；豆",
+  "src": "ec"
+ },
+ {
+  "word": "bear",
+  "phonetic": "/beə(r)/",
+  "gloss": "v. 承受，负担，承担；忍受；容忍 n. 熊",
+  "src": "zk"
+ },
+ {
+  "word": "beat",
+  "phonetic": "/biːt/",
+  "gloss": "v. 敲打；跳动；打赢 n.（音乐）节拍",
+  "src": "zk"
+ },
+ {
+  "word": "beautiful",
+  "phonetic": "/ˈbjuːtɪf(ə)l/",
+  "gloss": "a. 美，美丽，美观的",
+  "src": "zk"
+ },
+ {
+  "word": "because",
+  "phonetic": "/bɪˈkɔz; (US) bɪˈkɔːz/",
+  "gloss": "conj. 因为",
+  "src": "zk"
+ },
+ {
+  "word": "become",
+  "phonetic": "/bɪˈkʌm/",
+  "gloss": "v. 变得；成为",
+  "src": "zk"
+ },
+ {
+  "word": "bed",
+  "phonetic": "/bed/",
+  "gloss": "n. 床",
+  "src": "zk"
+ },
+ {
+  "word": "bedroom",
+  "phonetic": "/ˈbedruːm/",
+  "gloss": "n. 寝室，卧室",
+  "src": "zk"
+ },
+ {
+  "word": "bee",
+  "phonetic": "/biː/",
+  "gloss": "n. 蜜蜂",
+  "src": "zk"
+ },
+ {
+  "word": "beef",
+  "phonetic": "/biːf/",
+  "gloss": "n. 牛肉",
+  "src": "zk"
+ },
+ {
+  "word": "before",
+  "phonetic": "/bɪˈfɔː(r)/",
+  "gloss": "prep. 在…以前；在…前面 ad. 以前 conj. 在…之前",
+  "src": "zk"
+ },
+ {
+  "word": "begin",
+  "phonetic": "/bɪˈɡɪn/",
+  "gloss": " v. 开始,着手",
+  "src": "zk"
+ },
+ {
+  "word": "behave",
+  "phonetic": "/biˈheiv/",
+  "gloss": "vi. 举止端正, 行为规矩；vt. 检点(自己的)行为, 使表现好",
+  "src": "ec"
+ },
+ {
+  "word": "behind",
+  "phonetic": "/bɪˈhaɪnd/",
+  "gloss": "prep. (表示位置)在…后面 ad. 在后面；向后",
+  "src": "zk"
+ },
+ {
+  "word": "believe",
+  "phonetic": "/bɪˈliːv/",
+  "gloss": "v. 相信，认为",
+  "src": "zk"
+ },
+ {
+  "word": "bell",
+  "phonetic": "/bel/",
+  "gloss": "n. 钟,铃;钟(铃)声;钟形物",
+  "src": "zk"
+ },
+ {
+  "word": "belong",
+  "phonetic": "/biˈlɒŋ/",
+  "gloss": "vi. 属于, 合适",
+  "src": "ec"
+ },
+ {
+  "word": "below",
+  "phonetic": "/bɪˈləʊ/",
+  "gloss": "prep. 在…下面",
+  "src": "zk"
+ },
+ {
+  "word": "belt",
+  "phonetic": "/belt/",
+  "gloss": "n. 带子, 地带；[医] 带, 腰带, 束带, 地带, 区",
+  "src": "ec"
+ },
+ {
+  "word": "benefit",
+  "phonetic": "/ˈbenifit/",
+  "gloss": "n. 利益；vt. 有益于；vi. 受益",
+  "src": "ec"
+ },
+ {
+  "word": "beside",
+  "phonetic": "/bɪˈsaɪd/",
+  "gloss": "prep. 在…旁边；靠近",
+  "src": "zk"
+ },
+ {
+  "word": "best",
+  "phonetic": "/best/",
+  "gloss": "a. & ad. 最好的,最好地,最 n. 最好的（人或物）",
+  "src": "zk"
+ },
+ {
+  "word": "better",
+  "phonetic": "/ˈbetə(r)/",
+  "gloss": "a.& ad. 更好的,更好地；更,更多 n. 较好的事物",
+  "src": "zk"
+ },
+ {
+  "word": "between",
+  "phonetic": "/bɪˈtwiːn/",
+  "gloss": "prep. 在（两者）之间；在…中间",
+  "src": "zk"
+ },
+ {
+  "word": "big",
+  "phonetic": "/bɪɡ/",
+  "gloss": "a. 大的",
+  "src": "zk"
+ },
+ {
+  "word": "bike",
+  "phonetic": "/baik/",
+  "gloss": "n. 自行车, 脚踏车",
+  "src": "ec"
+ },
+ {
+  "word": "bill",
+  "phonetic": "/bɪl/",
+  "gloss": "n.账单；法案，议案；（美）钞票，纸币",
+  "src": "zk"
+ },
+ {
+  "word": "bin",
+  "phonetic": "/bin/",
+  "gloss": "n. (贮存谷物等的)容器, 箱子；[计] 二进制, 商业信息网",
+  "src": "ec"
+ },
+ {
+  "word": "biology",
+  "phonetic": "/baiɔlədʒɪ/",
+  "gloss": "n. 生物（学）",
+  "src": "zk"
+ },
+ {
+  "word": "bird",
+  "phonetic": "/bəːd/",
+  "gloss": "n. 鸟",
+  "src": "zk"
+ },
+ {
+  "word": "birth",
+  "phonetic": "/bəːθ/",
+  "gloss": "n. 出生；诞生",
+  "src": "zk"
+ },
+ {
+  "word": "birthday",
+  "phonetic": "/ˈbəːθdeɪ/",
+  "gloss": "n. 生日",
+  "src": "zk"
+ },
+ {
+  "word": "biscuit",
+  "phonetic": "/ˈbiskit/",
+  "gloss": "n. 饼干；[化] 素坯；饼干",
+  "src": "ec"
+ },
+ {
+  "word": "bit",
+  "phonetic": "/bɪt/",
+  "gloss": "n. 一点，一些，少量的",
+  "src": "zk"
+ },
+ {
+  "word": "black",
+  "phonetic": "/blæk/",
+  "gloss": "n. 黑色 a. 黑色的",
+  "src": "zk"
+ },
+ {
+  "word": "blackboard",
+  "phonetic": "/ˈblækbɔːd/",
+  "gloss": "n. 黑板",
+  "src": "zk"
+ },
+ {
+  "word": "bleed",
+  "phonetic": "/bli:d/",
+  "gloss": "vi. 流血, 悲痛, 渗出；vt. 使出血, 榨取",
+  "src": "ec"
+ },
+ {
+  "word": "blind",
+  "phonetic": "/blaɪnd/",
+  "gloss": "a. 瞎的",
+  "src": "zk"
+ },
+ {
+  "word": "block",
+  "phonetic": "/blɒk/",
+  "gloss": "n. 街区, 木块, 石块, 块；vt. 阻塞, 封锁, 使成块状；[计] 块, 数据块",
+  "src": "ec"
+ },
+ {
+  "word": "blood",
+  "phonetic": "/blʌd/",
+  "gloss": "n. 血, 血统, 流血, 气质, 生命；vt. 使出血, 用血涂",
+  "src": "ec"
+ },
+ {
+  "word": "blouse",
+  "phonetic": "/blaʊz; U.S. blaʊs/",
+  "gloss": "n. 宽罩衫；（妇女、儿童穿的）短上衣",
+  "src": "zk"
+ },
+ {
+  "word": "blow",
+  "phonetic": "/bləʊ/",
+  "gloss": "v. 吹；刮风；吹气 n. 击；打击",
+  "src": "zk"
+ },
+ {
+  "word": "blue",
+  "phonetic": "/bluː/",
+  "gloss": "n. 蓝色 a. 蓝色的 a. 悲伤的；沮丧的",
+  "src": "zk"
+ },
+ {
+  "word": "board",
+  "phonetic": "/bɔːd/",
+  "gloss": "n. 木板；布告牌;（政府的）部 v. 上（船、火车、飞机）",
+  "src": "zk"
+ },
+ {
+  "word": "boat",
+  "phonetic": "/bəʊt/",
+  "gloss": "n. 小船，小舟",
+  "src": "zk"
+ },
+ {
+  "word": "body",
+  "phonetic": "/bɔːdi/",
+  "gloss": "n. 身体",
+  "src": "zk"
+ },
+ {
+  "word": "boil",
+  "phonetic": "/bɒil/",
+  "gloss": "n. 煮沸, 沸腾, 疖；v. 煮沸, 激动",
+  "src": "ec"
+ },
+ {
+  "word": "book",
+  "phonetic": "/bʊk/",
+  "gloss": "n. 书；本子 v. 预定，定（房间、车票等）",
+  "src": "zk"
+ },
+ {
+  "word": "boring",
+  "phonetic": "/`bɔrɪŋ/",
+  "gloss": "a. 乏味的，无聊的",
+  "src": "zk"
+ },
+ {
+  "word": "born",
+  "phonetic": "/bɔːn/",
+  "gloss": "a. 出生的",
+  "src": "zk"
+ },
+ {
+  "word": "borrow",
+  "phonetic": "/ˈbɔrəʊ/",
+  "gloss": "v.（向别人）借用；借",
+  "src": "zk"
+ },
+ {
+  "word": "boss",
+  "phonetic": "/bɒs/",
+  "gloss": "n. 老板, 上司, 岩瘤, 浮雕, 母牛；vt. 指挥, 控制, 浮雕",
+  "src": "ec"
+ },
+ {
+  "word": "both",
+  "phonetic": "/bəʊθ/",
+  "gloss": "a. 两；双 pron. 两者；双方",
+  "src": "zk"
+ },
+ {
+  "word": "bottle",
+  "phonetic": "/ˈbɔt(ə)l/",
+  "gloss": "n. 瓶子",
+  "src": "zk"
+ },
+ {
+  "word": "bottom",
+  "phonetic": "/ˈbɔtəm/",
+  "gloss": "n. 底部；底",
+  "src": "zk"
+ },
+ {
+  "word": "bowl",
+  "phonetic": "/bəʊl/",
+  "gloss": "n. 碗",
+  "src": "zk"
+ },
+ {
+  "word": "box",
+  "phonetic": "/bɔks/",
+  "gloss": "n. 盒子，箱子",
+  "src": "zk"
+ },
+ {
+  "word": "boy",
+  "phonetic": "/bɔɪ/",
+  "gloss": "n. 男孩",
+  "src": "zk"
+ },
+ {
+  "word": "brain",
+  "phonetic": "/breɪn/",
+  "gloss": "n. 脑（子）",
+  "src": "zk"
+ },
+ {
+  "word": "brave",
+  "phonetic": "/breiv/",
+  "gloss": "a. 勇敢的, 美好的, 华丽的；n. 勇敢者；vt. 勇敢地面对",
+  "src": "ec"
+ },
+ {
+  "word": "bread",
+  "phonetic": "/bred/",
+  "gloss": "n. 面包",
+  "src": "zk"
+ },
+ {
+  "word": "break",
+  "phonetic": "/breɪk/",
+  "gloss": "n. 间隙,中断,暂停 v. 打破（断，碎）",
+  "src": "zk"
+ },
+ {
+  "word": "breakfast",
+  "phonetic": "/ˈbrekfəst/",
+  "gloss": "n. 早餐",
+  "src": "zk"
+ },
+ {
+  "word": "breath",
+  "phonetic": "/breθ/",
+  "gloss": "n. 呼吸, 气息, 瞬间；[医] 呼气, 呵气, 口气, 呼吸",
+  "src": "ec"
+ },
+ {
+  "word": "bridge",
+  "phonetic": "/brɪdʒ/",
+  "gloss": "n. 桥",
+  "src": "zk"
+ },
+ {
+  "word": "bright",
+  "phonetic": "/braɪt/",
+  "gloss": "a. 明亮的；聪明的",
+  "src": "zk"
+ },
+ {
+  "word": "bring",
+  "phonetic": "/brɪŋ/",
+  "gloss": "vt. 拿来，带来，取来",
+  "src": "zk"
+ },
+ {
+  "word": "brother",
+  "phonetic": "/ˈbrʌðə(r)/",
+  "gloss": "n. 兄；弟",
+  "src": "zk"
+ },
+ {
+  "word": "brown",
+  "phonetic": "/braʊn/",
+  "gloss": "n. 褐色，棕色 a. 褐色的，棕色的",
+  "src": "zk"
+ },
+ {
+  "word": "brush",
+  "phonetic": "/brʌʃ/",
+  "gloss": "v. 刷；擦 n. 刷子",
+  "src": "zk"
+ },
+ {
+  "word": "budget",
+  "phonetic": "/ˈbʌdʒit/",
+  "gloss": "n. 预算；vi. 编预算；vt. 编入预算, 安排",
+  "src": "ec"
+ },
+ {
+  "word": "build",
+  "phonetic": "/bɪld/",
+  "gloss": "v. 建筑；造",
+  "src": "zk"
+ },
+ {
+  "word": "building",
+  "phonetic": "/ˈbɪldɪŋ/",
+  "gloss": "n. 建筑物；房屋；大楼",
+  "src": "zk"
+ },
+ {
+  "word": "bully",
+  "phonetic": "/ˈbuli/",
+  "gloss": "n. 欺凌弱小者, 土霸；vt. 威胁, 恐吓, 欺负；vi. 欺负",
+  "src": "ec"
+ },
+ {
+  "word": "burn",
+  "phonetic": "/bә:n/",
+  "gloss": "vt. 烧, 烧毁, 烧伤；vi. 燃烧, 发热, 烧毁；n. 烧伤, 烙印",
+  "src": "ec"
+ },
+ {
+  "word": "bus",
+  "phonetic": "/bʌs/",
+  "gloss": "n. 公共汽车",
+  "src": "zk"
+ },
+ {
+  "word": "business",
+  "phonetic": "/ˈbɪznɪs/",
+  "gloss": "n.（本分）工作，职业；职责；生意，交易；事业",
+  "src": "zk"
+ },
+ {
+  "word": "busy",
+  "phonetic": "/ˈbɪzɪ/",
+  "gloss": "a. 忙（碌）的",
+  "src": "zk"
+ },
+ {
+  "word": "but",
+  "phonetic": "/bət, bʌt/",
+  "gloss": "conj. 但是，可是 prep. 除了, 除……外",
+  "src": "zk"
+ },
+ {
+  "word": "butter",
+  "phonetic": "/ˈbʌtə(r)/",
+  "gloss": "n. 黄油，奶油",
+  "src": "zk"
+ },
+ {
+  "word": "butterfly",
+  "phonetic": "/ˈbʌtəflaɪ/",
+  "gloss": "n. 蝴蝶",
+  "src": "zk"
+ },
+ {
+  "word": "buy",
+  "phonetic": "/baɪ/",
+  "gloss": "vt. 买",
+  "src": "zk"
+ },
+ {
+  "word": "by",
+  "phonetic": "/baɪ/",
+  "gloss": "prep. 在…旁；不迟于；被；用；乘（车）",
+  "src": "zk"
+ },
+ {
+  "word": "cabbage",
+  "phonetic": "/ˈkæbɪdʒ/",
+  "gloss": "n. 卷心菜，洋白菜",
+  "src": "zk"
+ },
+ {
+  "word": "cake",
+  "phonetic": "/keɪk/",
+  "gloss": "n. 蛋糕，糕点；饼",
+  "src": "zk"
+ },
+ {
+  "word": "calendar",
+  "phonetic": "/ˈkælindә/",
+  "gloss": "n. 日历, 日程表；vt. 列入表中；[计] 日历",
+  "src": "ec"
+ },
+ {
+  "word": "call",
+  "phonetic": "/kɔːl/",
+  "gloss": "n. 喊，叫；电话，通话 v. 称呼；呼唤；喊，叫",
+  "src": "zk"
+ },
+ {
+  "word": "calm",
+  "phonetic": "/kɑ:m/",
+  "gloss": "n. 平稳, 风平浪静；a. 平静的, 冷静的；vi. 平静下来, 镇静",
+  "src": "ec"
+ },
+ {
+  "word": "camera",
+  "phonetic": "/ˈkæmərə/",
+  "gloss": "n. 照相机；摄像机",
+  "src": "zk"
+ },
+ {
+  "word": "camp",
+  "phonetic": "/kæmp/",
+  "gloss": "n.（夏令）营 vi. 野营,宿营",
+  "src": "zk"
+ },
+ {
+  "word": "can",
+  "phonetic": "/ken, kæn/",
+  "gloss": "v. 可能；能够；可以 n.（美）罐头；罐子",
+  "src": "zk"
+ },
+ {
+  "word": "cancel",
+  "phonetic": "/ˈkænsәl/",
+  "gloss": "n. 取消, 撤消, 盖销(邮票)；vt. 取消, 删去, 抵销, 盖销；vi. 相互抵销",
+  "src": "ec"
+ },
+ {
+  "word": "cancer",
+  "phonetic": "/ˈkænsə/",
+  "gloss": "n. 癌,癌症,弊端,社会恶习",
+  "src": "zk"
+ },
+ {
+  "word": "candle",
+  "phonetic": "/ˈkænd(ə)l/",
+  "gloss": "n. 蜡烛",
+  "src": "zk"
+ },
+ {
+  "word": "candy",
+  "phonetic": "/ˈkændɪ/",
+  "gloss": "n. 糖果",
+  "src": "zk"
+ },
+ {
+  "word": "cap",
+  "phonetic": "/kæp/",
+  "gloss": "n. 帽子；（瓶子的）盖",
+  "src": "zk"
+ },
+ {
+  "word": "capital",
+  "phonetic": "/ˈkæpɪt(ə)l/",
+  "gloss": "n.首都,省会,大写；资本",
+  "src": "zk"
+ },
+ {
+  "word": "car",
+  "phonetic": "/kɑː(r)/",
+  "gloss": "n. 汽车，小卧车",
+  "src": "zk"
+ },
+ {
+  "word": "card",
+  "phonetic": "/kɑːd/",
+  "gloss": "n.卡片；名片；纸牌",
+  "src": "zk"
+ },
+ {
+  "word": "care",
+  "phonetic": "/keə(r)/",
+  "gloss": "n. 照料，保护；小心 v. 介意…，在乎；关心",
+  "src": "zk"
+ },
+ {
+  "word": "careful",
+  "phonetic": "/ˈkeəfʊl/",
+  "gloss": "a. 小心，仔细，谨慎的",
+  "src": "zk"
+ },
+ {
+  "word": "careless",
+  "phonetic": "/ˈkeəlɪs/",
+  "gloss": "a. 粗心的，漫不经心的",
+  "src": "zk"
+ },
+ {
+  "word": "carrot",
+  "phonetic": "/ˈkærət/",
+  "gloss": "n. 胡萝卜",
+  "src": "zk"
+ },
+ {
+  "word": "carry",
+  "phonetic": "/ˈkærɪ/",
+  "gloss": "vt. 拿，搬，带，提，抬，背，抱，运等",
+  "src": "zk"
+ },
+ {
+  "word": "cartoon",
+  "phonetic": "/kɑ:ˈtu:n/",
+  "gloss": "n. 卡通画, 漫画；v. 画漫画",
+  "src": "ec"
+ },
+ {
+  "word": "case",
+  "phonetic": "/keis/",
+  "gloss": "n. 情形, 情况, 箱, 容器, 事实, 病例, 案例, 框子；vt. 装箱, 包盖",
+  "src": "ec"
+ },
+ {
+  "word": "cash",
+  "phonetic": "/kæʃ/",
+  "gloss": "n. 现金；vt. 兑现",
+  "src": "ec"
+ },
+ {
+  "word": "cat",
+  "phonetic": "/kæt/",
+  "gloss": "n. 猫",
+  "src": "zk"
+ },
+ {
+  "word": "catch",
+  "phonetic": "/kætʃ/",
+  "gloss": "v. 接住；捉住；赶上；染上（疾病）",
+  "src": "zk"
+ },
+ {
+  "word": "cause",
+  "phonetic": "/kɔːz/",
+  "gloss": "n. 原因，起因 vt. 促使，引起，使发生",
+  "src": "zk"
+ },
+ {
+  "word": "celebrate",
+  "phonetic": "/ˈselɪbreɪt/",
+  "gloss": "v. 庆祝",
+  "src": "zk"
+ },
+ {
+  "word": "cent",
+  "phonetic": "/sent/",
+  "gloss": "n. 美分（100 cents = 1 dollar）",
+  "src": "zk"
+ },
+ {
+  "word": "central",
+  "phonetic": "/ˈsentrәl/",
+  "gloss": "a. 中央的, 重要的；[医] 中央的, 中心的, 中枢的",
+  "src": "ec"
+ },
+ {
+  "word": "centre",
+  "phonetic": "/ˈsentə/",
+  "gloss": "n. 中心，中央",
+  "src": "zk"
+ },
+ {
+  "word": "century",
+  "phonetic": "/ˈsentʃurɪ/",
+  "gloss": "n. 世纪，百年",
+  "src": "zk"
+ },
+ {
+  "word": "certain",
+  "phonetic": "/ˈsɜːt(ə)n/",
+  "gloss": "a. （未指明真实名称的）某…；确定的，无疑的；一定会…",
+  "src": "zk"
+ },
+ {
+  "word": "chair",
+  "phonetic": "/tʃeə(r)/",
+  "gloss": "n. 椅子",
+  "src": "zk"
+ },
+ {
+  "word": "chalk",
+  "phonetic": "/tʃɔːk/",
+  "gloss": "n. 粉笔",
+  "src": "zk"
+ },
+ {
+  "word": "challenge",
+  "phonetic": "/ˈtʃælɪndʒ/",
+  "gloss": "n.挑战(性)",
+  "src": "zk"
+ },
+ {
+  "word": "champion",
+  "phonetic": "/ˈtʃæmpiәn/",
+  "gloss": "n. 冠军, 拥护者, 战士；vt. 保卫, 拥护；a. 优胜的",
+  "src": "ec"
+ },
+ {
+  "word": "chance",
+  "phonetic": "/tʃɑːns; (US) tʃæns/",
+  "gloss": "n. 机会，可能性",
+  "src": "zk"
+ },
+ {
+  "word": "change",
+  "phonetic": "/tʃeɪndʒ/",
+  "gloss": "n. 零钱；找头 v. 改变，变化；更换；兑换",
+  "src": "zk"
+ },
+ {
+  "word": "character",
+  "phonetic": "/ˈkærәktә/",
+  "gloss": "n. 个性, 字符, 人物, 性质, 品格, 资格；[计] 字符",
+  "src": "ec"
+ },
+ {
+  "word": "characteristic",
+  "phonetic": "/.kærәktәˈristik/",
+  "gloss": "n. 特性, 特征, 特色；a. 特性的, 特有的, 有特色的；[计] 阶",
+  "src": "ec"
+ },
+ {
+  "word": "charity",
+  "phonetic": "/ˈtʃæriti/",
+  "gloss": "n. 慈悲, 博爱, 慈善团体, 施舍；[法] 宽大, 宽恕, 慈善机关",
+  "src": "ec"
+ },
+ {
+  "word": "chat",
+  "phonetic": "/tʃæt/",
+  "gloss": "n. 闲谈；vi. 闲谈, 聊天",
+  "src": "ec"
+ },
+ {
+  "word": "cheap",
+  "phonetic": "/tʃiːp/",
+  "gloss": "a. 便宜的，贱",
+  "src": "zk"
+ },
+ {
+  "word": "cheat",
+  "phonetic": "/tʃi:t/",
+  "gloss": "n. 欺骗, 作弊, 骗子；v. 欺骗, 逃脱, 骗取",
+  "src": "ec"
+ },
+ {
+  "word": "check",
+  "phonetic": "/tʃek/",
+  "gloss": "n. 检查；批改 vt. 校对，核对；检查；批改",
+  "src": "zk"
+ },
+ {
+  "word": "cheer",
+  "phonetic": "/tʃiә/",
+  "gloss": "n. 愉快, 振奋, 欢呼；vi. 欢呼, 喝彩, 快活起来；vt. 使振奋, 欢呼",
+  "src": "ec"
+ },
+ {
+  "word": "cheese",
+  "phonetic": "/tʃiːz/",
+  "gloss": "n. 奶酪",
+  "src": "zk"
+ },
+ {
+  "word": "chemistry",
+  "phonetic": "/ˈkemistri/",
+  "gloss": "n. 化学",
+  "src": "zk"
+ },
+ {
+  "word": "chess",
+  "phonetic": "/tʃes/",
+  "gloss": "n. 国际象棋,棋",
+  "src": "zk"
+ },
+ {
+  "word": "chicken",
+  "phonetic": "/ˈtʃɪkən/",
+  "gloss": "n. 鸡；鸡肉",
+  "src": "zk"
+ },
+ {
+  "word": "child",
+  "phonetic": "/tʃaɪld/",
+  "gloss": "n. 孩子，儿童",
+  "src": "zk"
+ },
+ {
+  "word": "China",
+  "phonetic": "/ˈtʃaɪnə/",
+  "gloss": "n. 中国",
+  "src": "zk"
+ },
+ {
+  "word": "Chinese",
+  "phonetic": "/tʃaɪˈniːz/",
+  "gloss": "a. 中国的；中国人的；汉语的 n. 中国人；汉语，",
+  "src": "zk"
+ },
+ {
+  "word": "chip",
+  "phonetic": "/tʃip/",
+  "gloss": "n. 屑片, 薄片, 碎片；vt. 削, 切, 削成碎片, 使摔倒, 凿；vi. 削下屑片",
+  "src": "ec"
+ },
+ {
+  "word": "chocolate",
+  "phonetic": "/ˈtʃɔklit/",
+  "gloss": "n. 巧克力",
+  "src": "zk"
+ },
+ {
+  "word": "choice",
+  "phonetic": "/tʃɒis/",
+  "gloss": "n. 选择, 精选品, 选择权；a. 精选的, 挑三拣四的, 上等的；[计] DOS内部命令:在批处理文件中",
+  "src": "ec"
+ },
+ {
+  "word": "choose",
+  "phonetic": "/tʃuːz/",
+  "gloss": "vt. 选择",
+  "src": "zk"
+ },
+ {
+  "word": "chopsticks",
+  "phonetic": "/ˈtʃɒpstiks/",
+  "gloss": "n. 筷子",
+  "src": "ec"
+ },
+ {
+  "word": "chore",
+  "phonetic": "/tʃɒ:/",
+  "gloss": "n. 零工, 家务；[经] 零工",
+  "src": "ec"
+ },
+ {
+  "word": "Christmas",
+  "phonetic": "/ˈkrɪsməs/",
+  "gloss": "n. 圣诞节",
+  "src": "zk"
+ },
+ {
+  "word": "cinema",
+  "phonetic": "/ˈsɪnimə/",
+  "gloss": "n. 电影院；电影",
+  "src": "zk"
+ },
+ {
+  "word": "circle",
+  "phonetic": "/ˈsɜːk(ə)l/",
+  "gloss": "n. /vt. 圆,环绕",
+  "src": "zk"
+ },
+ {
+  "word": "citizen",
+  "phonetic": "/ˈsitizn/",
+  "gloss": "n. 市民, 公民；[法] 公民, 国民, 市民",
+  "src": "ec"
+ },
+ {
+  "word": "city",
+  "phonetic": "/ˈsɪtɪ/",
+  "gloss": "n. 市，城市，都市",
+  "src": "zk"
+ },
+ {
+  "word": "class",
+  "phonetic": "/klɑːs; (US) klæs/",
+  "gloss": "n.（学校的）班；年级；课",
+  "src": "zk"
+ },
+ {
+  "word": "classic",
+  "phonetic": "/ˈklæsik/",
+  "gloss": "n. 古典作品, 杰作, 大艺术家；a. 第一流的, 最优秀的, 古典的",
+  "src": "ec"
+ },
+ {
+  "word": "classmate",
+  "phonetic": "/ˈklɑːsmeɪt/",
+  "gloss": "n. 同班同学",
+  "src": "zk"
+ },
+ {
+  "word": "classroom",
+  "phonetic": "/ˈklɑːsruːm/",
+  "gloss": "n. 教室",
+  "src": "zk"
+ },
+ {
+  "word": "clean",
+  "phonetic": "/kliːn/",
+  "gloss": "vt. 弄干净，擦干净 a. 清洁的，干净的",
+  "src": "zk"
+ },
+ {
+  "word": "clear",
+  "phonetic": "/klɪə(r)/",
+  "gloss": "a. 清晰；明亮的；清楚的",
+  "src": "zk"
+ },
+ {
+  "word": "clever",
+  "phonetic": "/ˈklevə(r)/",
+  "gloss": "a. 聪明的，伶俐的",
+  "src": "zk"
+ },
+ {
+  "word": "click",
+  "phonetic": "/klik/",
+  "gloss": "n. 咔哒声, 啪嗒声；vi. 作咔哒声；vt. 使发咔哒声",
+  "src": "ec"
+ },
+ {
+  "word": "climate",
+  "phonetic": "/ˈklaimit/",
+  "gloss": "n. 气候, 社会趋势, 气候区；[医] 气候",
+  "src": "ec"
+ },
+ {
+  "word": "climb",
+  "phonetic": "/klaɪm/",
+  "gloss": "v. 爬，攀登",
+  "src": "zk"
+ },
+ {
+  "word": "clock",
+  "phonetic": "/klɔk/",
+  "gloss": "n. 钟",
+  "src": "zk"
+ },
+ {
+  "word": "close",
+  "phonetic": "/kləʊz/",
+  "gloss": "a. 亲密的；近，靠近 ad. 近，靠近 vt. 关，关闭",
+  "src": "zk"
+ },
+ {
+  "word": "clothes",
+  "phonetic": "/klɔðz; (US) kləʊz/",
+  "gloss": "n. 衣服；各种衣物",
+  "src": "zk"
+ },
+ {
+  "word": "cloud",
+  "phonetic": "/ˈklaʊd/",
+  "gloss": "n. 云；云状物；阴影",
+  "src": "zk"
+ },
+ {
+  "word": "cloudy",
+  "phonetic": "/ˈklaʊdɪ/",
+  "gloss": "a. 多云的，阴天的",
+  "src": "zk"
+ },
+ {
+  "word": "club",
+  "phonetic": "/klʌb/",
+  "gloss": "n. 俱乐部；纸牌中的梅花",
+  "src": "zk"
+ },
+ {
+  "word": "coach",
+  "phonetic": "/kәutʃ/",
+  "gloss": "n. 四轮大马车, 教练；vt. 训练, 指导；vi. 坐马车旅行, 作指导",
+  "src": "ec"
+ },
+ {
+  "word": "coast",
+  "phonetic": "/kәust/",
+  "gloss": "n. 海岸, 滑坡；v. 沿海岸而行",
+  "src": "ec"
+ },
+ {
+  "word": "coat",
+  "phonetic": "/kəʊt/",
+  "gloss": "n. 外套；涂层；表皮；皮毛",
+  "src": "zk"
+ },
+ {
+  "word": "coffee",
+  "phonetic": "/ˈkɔfɪ; (US) ˈkɔːfɪ/",
+  "gloss": "n. 咖啡",
+  "src": "zk"
+ },
+ {
+  "word": "coin",
+  "phonetic": "/kɔɪn/",
+  "gloss": "n. 硬币",
+  "src": "zk"
+ },
+ {
+  "word": "cold",
+  "phonetic": "/kəʊld/",
+  "gloss": "a. 冷的，寒的 n. 寒冷；感冒，伤风",
+  "src": "zk"
+ },
+ {
+  "word": "collect",
+  "phonetic": "/kəˈlekt/",
+  "gloss": "vt. 收集，搜集",
+  "src": "zk"
+ },
+ {
+  "word": "college",
+  "phonetic": "/ˈkɔlɪdʒ/",
+  "gloss": "n. 学院；专科学校",
+  "src": "zk"
+ },
+ {
+  "word": "colour",
+  "phonetic": "/'kʌlə/",
+  "gloss": "n. 颜色 vt. 给…着色，涂色",
+  "src": "zk"
+ },
+ {
+  "word": "come",
+  "phonetic": "/kʌm/",
+  "gloss": "vi. 来，来到",
+  "src": "zk"
+ },
+ {
+  "word": "comfortable",
+  "phonetic": "/ˈkʌmfətəb(ə)l; (US) ˈkʌmfərtəbl/",
+  "gloss": "a. 舒服的；安逸的；舒服自在的",
+  "src": "zk"
+ },
+ {
+  "word": "common",
+  "phonetic": "/ˈkɔmən/",
+  "gloss": "a. 普通，一般；共有的",
+  "src": "zk"
+ },
+ {
+  "word": "communicate",
+  "phonetic": "/kәˈmju:nikeit/",
+  "gloss": "vt. 显露, 传达, 感染；vi. 通讯",
+  "src": "ec"
+ },
+ {
+  "word": "community",
+  "phonetic": "/kәˈmju:niti/",
+  "gloss": "n. 社区, 公众, 共有, 共同体；[经] 公众, 共有, 社会",
+  "src": "ec"
+ },
+ {
+  "word": "company",
+  "phonetic": "/ˈkʌmpənɪ/",
+  "gloss": "n. 公司",
+  "src": "zk"
+ },
+ {
+  "word": "compare",
+  "phonetic": "/kәmˈpєә/",
+  "gloss": "vt. 比较, 比喻, 对照；vi. 相比；n. 比较",
+  "src": "ec"
+ },
+ {
+  "word": "compete",
+  "phonetic": "/kәmˈpi:t/",
+  "gloss": "vi. 竞争, 对抗",
+  "src": "ec"
+ },
+ {
+  "word": "complete",
+  "phonetic": "/kәmˈpli:t/",
+  "gloss": "a. 完全的, 十足的, 完成的；vt. 完成, 完工, 使圆满",
+  "src": "ec"
+ },
+ {
+  "word": "computer",
+  "phonetic": "/kəmˈpjuːtə(r)/",
+  "gloss": "n. 电子计算机",
+  "src": "zk"
+ },
+ {
+  "word": "concert",
+  "phonetic": "/ˈkɔnsət/",
+  "gloss": "n. 音乐会；演奏会",
+  "src": "zk"
+ },
+ {
+  "word": "condition",
+  "phonetic": "/kәnˈdiʃәn/",
+  "gloss": "n. 情况, 条件；vt. 使健康, 以...为条件, 决定, 使适应；[计] 条件",
+  "src": "ec"
+ },
+ {
+  "word": "confidence",
+  "phonetic": "/ˈkɒnfidәns/",
+  "gloss": "n. 信心；[电] 可靠",
+  "src": "ec"
+ },
+ {
+  "word": "congratulation",
+  "phonetic": "/kənɡrætjʊˈleɪʃ(ə)n/",
+  "gloss": "n. 祝贺，庆贺",
+  "src": "zk"
+ },
+ {
+  "word": "connect",
+  "phonetic": "/kəˈnekt/",
+  "gloss": "v. 连接，把…联系起来",
+  "src": "zk"
+ },
+ {
+  "word": "consider",
+  "phonetic": "/kәnˈsidŋ/",
+  "gloss": "v. 考虑, 思考, 认为",
+  "src": "ec"
+ },
+ {
+  "word": "continue",
+  "phonetic": "/kənˈtɪnjuː/",
+  "gloss": "vi. 继续",
+  "src": "zk"
+ },
+ {
+  "word": "control",
+  "phonetic": "/kәnˈtrәul/",
+  "gloss": "n. 控制, 管理, 克制, 控制器, 操纵装置；vt. 控制, 操纵, 抑制；[计] 控制",
+  "src": "ec"
+ },
+ {
+  "word": "convenient",
+  "phonetic": "/kәnˈvi:njәnt/",
+  "gloss": "a. 方便的, 合宜的；[法] 适当的, 合理而可行的, 方便的",
+  "src": "ec"
+ },
+ {
+  "word": "conversation",
+  "phonetic": "/kɔnvəˈseɪʃ(ə)n/",
+  "gloss": "n. 谈话，交谈",
+  "src": "zk"
+ },
+ {
+  "word": "cook",
+  "phonetic": "/kʊk/",
+  "gloss": "n. 炊事员,厨师 v. 烹调,做饭",
+  "src": "zk"
+ },
+ {
+  "word": "cookie",
+  "phonetic": "/ˈkʊkɪ/",
+  "gloss": "n. 小甜饼",
+  "src": "zk"
+ },
+ {
+  "word": "cool",
+  "phonetic": "/kuːl/",
+  "gloss": "a. 凉的，凉爽的；酷",
+  "src": "zk"
+ },
+ {
+  "word": "cooperate",
+  "phonetic": "/kәuˈɒpәreit/",
+  "gloss": "vi. 合作, 协力, 配合；[化] 合作",
+  "src": "ec"
+ },
+ {
+  "word": "copy",
+  "phonetic": "/ˈkɔpɪ/",
+  "gloss": "n. 抄本，副本；一本（份，册…） v. 抄写,复印,拷贝",
+  "src": "zk"
+ },
+ {
+  "word": "corn",
+  "phonetic": "/kɔːn/",
+  "gloss": "n. 玉米，谷物",
+  "src": "zk"
+ },
+ {
+  "word": "corner",
+  "phonetic": "/ˈkɔːnə(r)/",
+  "gloss": "n. 角；角落；拐角",
+  "src": "zk"
+ },
+ {
+  "word": "correct",
+  "phonetic": "/kəˈrekt/",
+  "gloss": "v. 改正；纠正 a. 正确的，对的；恰当的",
+  "src": "zk"
+ },
+ {
+  "word": "cost",
+  "phonetic": "/kɔst; (US) kɔːst/",
+  "gloss": "v.值（钱），花费 n. 价格",
+  "src": "zk"
+ },
+ {
+  "word": "cotton",
+  "phonetic": "/ˈkɔt(ə)n/",
+  "gloss": "n. 棉花 a. 棉花的",
+  "src": "zk"
+ },
+ {
+  "word": "cough",
+  "phonetic": "/kɔf; (US) kɔːf/",
+  "gloss": "n.& vi. 咳嗽",
+  "src": "zk"
+ },
+ {
+  "word": "could",
+  "phonetic": "/kʊdˈ/",
+  "gloss": "v.（can的过去式）可以…；（表示许可或请求）可以…，行",
+  "src": "zk"
+ },
+ {
+  "word": "count",
+  "phonetic": "/kaʊnt/",
+  "gloss": "vt. 数，点数",
+  "src": "zk"
+ },
+ {
+  "word": "country",
+  "phonetic": "/ˈkʌntrɪ/",
+  "gloss": "n. 国家；农村，乡下",
+  "src": "zk"
+ },
+ {
+  "word": "countryside",
+  "phonetic": "/ˈkʌntrɪsaɪd/",
+  "gloss": "n. 乡下，农村",
+  "src": "zk"
+ },
+ {
+  "word": "couple",
+  "phonetic": "/ˈkʌp(ə)l/",
+  "gloss": "n. 夫妇，一对",
+  "src": "zk"
+ },
+ {
+  "word": "courage",
+  "phonetic": "/ˈkʌridʒ/",
+  "gloss": "n. 勇气, 胆量",
+  "src": "ec"
+ },
+ {
+  "word": "course",
+  "phonetic": "/kɔːs/",
+  "gloss": "n. 过程；经过；课程",
+  "src": "zk"
+ },
+ {
+  "word": "cousin",
+  "phonetic": "/ˈkʌz(ə)n/",
+  "gloss": "n. 堂（表）兄弟，堂（表）姐妹",
+  "src": "zk"
+ },
+ {
+  "word": "cover",
+  "phonetic": "/ˈkʌvə(r)/",
+  "gloss": "n. 盖子；罩 v. 覆盖，遮盖；掩盖",
+  "src": "zk"
+ },
+ {
+  "word": "cow",
+  "phonetic": "/kaʊ/",
+  "gloss": "n. 母牛，奶牛",
+  "src": "zk"
+ },
+ {
+  "word": "crazy",
+  "phonetic": "/ˈkreizi/",
+  "gloss": "a. 发狂的, 狂热的",
+  "src": "ec"
+ },
+ {
+  "word": "create",
+  "phonetic": "/kri:ˈeit/",
+  "gloss": "vt. 创造, 建造, 引起, 任命",
+  "src": "ec"
+ },
+ {
+  "word": "creative",
+  "phonetic": "/kri:ˈeitiv/",
+  "gloss": "a. 有创造力的, 创作的, 产生的",
+  "src": "ec"
+ },
+ {
+  "word": "cross",
+  "phonetic": "/krɔs/",
+  "gloss": "a. 脾气不好的，易怒的 n. 十字形的东西 vt. 越过；穿过",
+  "src": "zk"
+ },
+ {
+  "word": "crowded",
+  "phonetic": "/ˈkraudid/",
+  "gloss": "a. 拥挤的, 塞满的",
+  "src": "ec"
+ },
+ {
+  "word": "cry",
+  "phonetic": "/kraɪ/",
+  "gloss": "n. 叫喊；哭声 v. 喊叫；哭",
+  "src": "zk"
+ },
+ {
+  "word": "cucumber",
+  "phonetic": "/ˈkju:kәmbә/",
+  "gloss": "n. 黄瓜；[医] 黄瓜, 胡瓜",
+  "src": "ec"
+ },
+ {
+  "word": "culture",
+  "phonetic": "/ˈkʌltʃə(r)/",
+  "gloss": "n. 文化",
+  "src": "zk"
+ },
+ {
+  "word": "cup",
+  "phonetic": "/kʌp/",
+  "gloss": "n. 茶杯",
+  "src": "zk"
+ },
+ {
+  "word": "curious",
+  "phonetic": "/ˈkjuәriәs/",
+  "gloss": "a. 好奇的, 求知的, 古怪的",
+  "src": "ec"
+ },
+ {
+  "word": "customer",
+  "phonetic": "/ˈkʌstəmə(r)/",
+  "gloss": "n.（商店）顾客，主顾",
+  "src": "zk"
+ },
+ {
+  "word": "cut",
+  "phonetic": "/kʌt/",
+  "gloss": "v. 切，剪，削，割",
+  "src": "zk"
+ },
+ {
+  "word": "cute",
+  "phonetic": "/kju:t/",
+  "gloss": "adj.可爱的",
+  "src": "zk"
+ },
+ {
+  "word": "daily",
+  "phonetic": "/ˈdeɪlɪ/",
+  "gloss": "a. 每日的；日常的 ad. 每天 n. 日报",
+  "src": "zk"
+ },
+ {
+  "word": "dance",
+  "phonetic": "/dɑːns; (US) dæns/",
+  "gloss": "n.& vi. 跳舞",
+  "src": "zk"
+ },
+ {
+  "word": "danger",
+  "phonetic": "/ˈdeindʒә/",
+  "gloss": "n. 危险, 威胁；[法] 危险, 危险物, 危机",
+  "src": "ec"
+ },
+ {
+  "word": "dangerous",
+  "phonetic": "/ˈdeɪndʒərəs/",
+  "gloss": "a. 危险的",
+  "src": "zk"
+ },
+ {
+  "word": "dark",
+  "phonetic": "/dɑːk/",
+  "gloss": "n. 黑暗；暗处；日暮 a. 黑暗的；暗淡的；深色的",
+  "src": "zk"
+ },
+ {
+  "word": "date",
+  "phonetic": "/deɪt/",
+  "gloss": "n. 日期；约会 n.枣",
+  "src": "zk"
+ },
+ {
+  "word": "daughter",
+  "phonetic": "/ˈdɔːtə(r)/",
+  "gloss": "n. 女儿",
+  "src": "zk"
+ },
+ {
+  "word": "day",
+  "phonetic": "/deɪ/",
+  "gloss": "n.（一）天，（一）日；白天",
+  "src": "zk"
+ },
+ {
+  "word": "dead",
+  "phonetic": "/ded/",
+  "gloss": "a. 死的；无生命的",
+  "src": "zk"
+ },
+ {
+  "word": "deaf",
+  "phonetic": "/def/",
+  "gloss": "a. 聋的",
+  "src": "zk"
+ },
+ {
+  "word": "deal",
+  "phonetic": "/diːl/",
+  "gloss": "n. 量，数额；交易",
+  "src": "zk"
+ },
+ {
+  "word": "dear",
+  "phonetic": "/dɪə(r)/",
+  "gloss": "int.（表示惊愕）哎呀！唷！a. 亲爱的；贵的",
+  "src": "zk"
+ },
+ {
+  "word": "death",
+  "phonetic": "/deθ/",
+  "gloss": "n. 死",
+  "src": "zk"
+ },
+ {
+  "word": "decide",
+  "phonetic": "/dɪˈsaɪd/",
+  "gloss": "v. 决定；下决心",
+  "src": "zk"
+ },
+ {
+  "word": "deep",
+  "phonetic": "/diːp/",
+  "gloss": "a. 深 ad. 深；深厚",
+  "src": "zk"
+ },
+ {
+  "word": "degree",
+  "phonetic": "/diˈgri:/",
+  "gloss": "n. 程度, 度数, 学位, 度；[医] 度, 程度",
+  "src": "ec"
+ },
+ {
+  "word": "delicious",
+  "phonetic": "/dɪˈlɪʃəs/",
+  "gloss": "a. 美味的，可口的",
+  "src": "zk"
+ },
+ {
+  "word": "dentist",
+  "phonetic": "/ˈdentist/",
+  "gloss": "n. 牙科医生；[医] 牙医师",
+  "src": "ec"
+ },
+ {
+  "word": "depend",
+  "phonetic": "/dɪˈpend/",
+  "gloss": "vi. 依靠，依赖，指望；取决于",
+  "src": "zk"
+ },
+ {
+  "word": "describe",
+  "phonetic": "/dɪˈskraɪb/",
+  "gloss": "vt. 描写，叙述",
+  "src": "zk"
+ },
+ {
+  "word": "desert",
+  "phonetic": "/dɪˈzɜːt/",
+  "gloss": "n. 沙漠 vt. 舍弃；遗弃",
+  "src": "zk"
+ },
+ {
+  "word": "design",
+  "phonetic": "/diˈzain/",
+  "gloss": "n. 设计, 图样, 方案, 企图；v. 设计, 计划",
+  "src": "ec"
+ },
+ {
+  "word": "desk",
+  "phonetic": "/desk/",
+  "gloss": "n. 书桌，写字台",
+  "src": "zk"
+ },
+ {
+  "word": "develop",
+  "phonetic": "/dɪˈveləp/",
+  "gloss": "v.（使）发展；开发 vt. 冲洗（照片）",
+  "src": "zk"
+ },
+ {
+  "word": "dialogue",
+  "phonetic": "/ˈdaɪəlɔɡ; (US) ˈdaɪəlɔːɡ/",
+  "gloss": "n. 对话",
+  "src": "zk"
+ },
+ {
+  "word": "diary",
+  "phonetic": "/ˈdaɪərɪ/",
+  "gloss": "n. 日记；日记簿",
+  "src": "zk"
+ },
+ {
+  "word": "dictionary",
+  "phonetic": "/ˈdɪkʃənərɪ; (US) ˈdɪkʃənerɪ/",
+  "gloss": "n. 词典，字典",
+  "src": "zk"
+ },
+ {
+  "word": "die",
+  "phonetic": "/daɪ/",
+  "gloss": "v. 死",
+  "src": "zk"
+ },
+ {
+  "word": "diet",
+  "phonetic": "/ˈdaiәt/",
+  "gloss": "n. 日常饮食, 议会；vt. 照规定饮食；vi. 忌食",
+  "src": "ec"
+ },
+ {
+  "word": "difference",
+  "phonetic": "/ˈdɪfərəns/",
+  "gloss": "n. 不同",
+  "src": "zk"
+ },
+ {
+  "word": "different",
+  "phonetic": "/ˈdɪfərənt/",
+  "gloss": "a. 不同的，有差异的",
+  "src": "zk"
+ },
+ {
+  "word": "difficult",
+  "phonetic": "/ˈdɪfɪkəlt/",
+  "gloss": "a. 难；艰难；不易相处的",
+  "src": "zk"
+ },
+ {
+  "word": "dig",
+  "phonetic": "/dɪɡ/",
+  "gloss": "v. 挖（洞沟）,掘",
+  "src": "zk"
+ },
+ {
+  "word": "digital",
+  "phonetic": "/ˈdɪdʒɪt(ə)l/",
+  "gloss": "a. .数字的，数码的",
+  "src": "zk"
+ },
+ {
+  "word": "dining",
+  "phonetic": "/ˈdainiŋ/",
+  "gloss": "n. 正餐, 宴会",
+  "src": "ec"
+ },
+ {
+  "word": "dinner",
+  "phonetic": "/ˈdɪnə(r)/",
+  "gloss": "n. 正餐，宴会",
+  "src": "zk"
+ },
+ {
+  "word": "direct",
+  "phonetic": "/dɪˈrekt, daɪˈrekt/",
+  "gloss": "a. 直接的；直截了当的 vt. 指挥；指导；导演（电影）",
+  "src": "zk"
+ },
+ {
+  "word": "director",
+  "phonetic": "/dɪˈrektə(r)/",
+  "gloss": "n. 所长，处长，主任；董事；导演",
+  "src": "zk"
+ },
+ {
+  "word": "dirty",
+  "phonetic": "/ˈdɜːtɪ/",
+  "gloss": "a. 脏的",
+  "src": "zk"
+ },
+ {
+  "word": "disappoint",
+  "phonetic": "/.disәˈpɒint/",
+  "gloss": "vt. 使失望",
+  "src": "ec"
+ },
+ {
+  "word": "disaster",
+  "phonetic": "/diˈzɑ:stә/",
+  "gloss": "n. 灾祸, 不幸, 彻底失败",
+  "src": "ec"
+ },
+ {
+  "word": "discover",
+  "phonetic": "/dɪˈskʌvə(r)/",
+  "gloss": "vt. 发现",
+  "src": "zk"
+ },
+ {
+  "word": "discuss",
+  "phonetic": "/dɪsˈkʌs/",
+  "gloss": "vt. 讨论，议论",
+  "src": "zk"
+ },
+ {
+  "word": "disease",
+  "phonetic": "/dɪˈziːz/",
+  "gloss": "n. 病，疾病",
+  "src": "zk"
+ },
+ {
+  "word": "dish",
+  "phonetic": "/dɪʃ/",
+  "gloss": "n. 盘，碟；盘装菜；盘形物",
+  "src": "zk"
+ },
+ {
+  "word": "divide",
+  "phonetic": "/dɪˈvaɪd/",
+  "gloss": "vt. 分，划分",
+  "src": "zk"
+ },
+ {
+  "word": "do",
+  "phonetic": "/dʊ, duː/",
+  "gloss": "v. & aux. 做，干",
+  "src": "zk"
+ },
+ {
+  "word": "doctor",
+  "phonetic": "/ˈdɔktə(r)/",
+  "gloss": "n. 医生，大夫；博士",
+  "src": "zk"
+ },
+ {
+  "word": "dog",
+  "phonetic": "/dɔɡ; (US) dɔːɡ/",
+  "gloss": "n. 狗",
+  "src": "zk"
+ },
+ {
+  "word": "doll",
+  "phonetic": "/dɔl; (US) dɔːl/",
+  "gloss": "n. 玩偶，玩具娃娃",
+  "src": "zk"
+ },
+ {
+  "word": "dollar",
+  "phonetic": "/dɔlə/",
+  "gloss": "n. 元（美国、加拿大、澳大利亚等国货币单位）",
+  "src": "zk"
+ },
+ {
+  "word": "donate",
+  "phonetic": "/ˈdәuneit/",
+  "gloss": "v. 捐赠",
+  "src": "ec"
+ },
+ {
+  "word": "door",
+  "phonetic": "/dɔː(r)/",
+  "gloss": "n. 门",
+  "src": "zk"
+ },
+ {
+  "word": "double",
+  "phonetic": "/ˈdʌb(ə)l/",
+  "gloss": "a. 两倍.双的 n. 两个.双",
+  "src": "zk"
+ },
+ {
+  "word": "doubt",
+  "phonetic": "/daut/",
+  "gloss": "n. 怀疑, 疑惑；v. 怀疑, 不信",
+  "src": "ec"
+ },
+ {
+  "word": "down",
+  "phonetic": "/daʊn/",
+  "gloss": "prep. 沿着，沿…而下 ad. 向下",
+  "src": "zk"
+ },
+ {
+  "word": "download",
+  "phonetic": "/'daunləud/",
+  "gloss": "n.& v. 下载",
+  "src": "zk"
+ },
+ {
+  "word": "dragon",
+  "phonetic": "/ˈdræɡən/",
+  "gloss": "n.龙",
+  "src": "zk"
+ },
+ {
+  "word": "drama",
+  "phonetic": "/ˈdrɑ:mә/",
+  "gloss": "n. 戏剧, 戏剧艺术",
+  "src": "ec"
+ },
+ {
+  "word": "draw",
+  "phonetic": "/drɔː/",
+  "gloss": "v. 绘画；绘制；拉，拖；提取（金钱）",
+  "src": "zk"
+ },
+ {
+  "word": "dream",
+  "phonetic": "/dri:m/",
+  "gloss": "n. 梦, 空想, 愿望；v. 做梦, 想象, 梦想",
+  "src": "ec"
+ },
+ {
+  "word": "dress",
+  "phonetic": "/dres/",
+  "gloss": "n. 女服，连衣裙；(统指)服装；童装 v. 穿衣",
+  "src": "zk"
+ },
+ {
+  "word": "drink",
+  "phonetic": "/drɪŋk/",
+  "gloss": "n. 饮料；喝酒 ",
+  "src": "zk"
+ },
+ {
+  "word": "drive",
+  "phonetic": "/draiv/",
+  "gloss": "n. 驾车, 快车道, 推进力, 驱动, 动力, 击球, 驱动器；vt. 开车, 驱使, 推动, 驾驶；vi. 开车, 猛击, 飞跑",
+  "src": "ec"
+ },
+ {
+  "word": "driver",
+  "phonetic": "/ˈdraivә/",
+  "gloss": "n. 驾驶员, 驱动器, 驱动程序；[化] 驱动器",
+  "src": "ec"
+ },
+ {
+  "word": "drop",
+  "phonetic": "/drɔp/",
+  "gloss": "n.滴 v.掉下,落下,投递,放弃",
+  "src": "zk"
+ },
+ {
+  "word": "dry",
+  "phonetic": "/draɪ/",
+  "gloss": "v. 使…干；弄干；擦干 a. 干的；干燥的",
+  "src": "zk"
+ },
+ {
+  "word": "duck",
+  "phonetic": "/dʌk/",
+  "gloss": "n. 鸭子",
+  "src": "zk"
+ },
+ {
+  "word": "dumpling",
+  "phonetic": "/ˈdʌmplɪŋ/",
+  "gloss": "n. 饺子",
+  "src": "zk"
+ },
+ {
+  "word": "during",
+  "phonetic": "/ˈdjuərɪŋ; (US) ˈdɪərɪŋ/",
+  "gloss": "prep. 在…期间；在…过程中",
+  "src": "zk"
+ },
+ {
+  "word": "duty",
+  "phonetic": "/ˈdjuːtɪ/",
+  "gloss": "n. 责任，义务",
+  "src": "zk"
+ },
+ {
+  "word": "each",
+  "phonetic": "/iːtʃ/",
+  "gloss": "a.& pron. 每人,每个,每件",
+  "src": "zk"
+ },
+ {
+  "word": "eagle",
+  "phonetic": "/ˈi:gl/",
+  "gloss": "n. 鹰, 鹰状标饰",
+  "src": "ec"
+ },
+ {
+  "word": "ear",
+  "phonetic": "/ɪə(r)/",
+  "gloss": "n.耳朵.耳状物；听力，听觉",
+  "src": "zk"
+ },
+ {
+  "word": "early",
+  "phonetic": "/ɜːlɪ/",
+  "gloss": "a. 早的 ad. 早地",
+  "src": "zk"
+ },
+ {
+  "word": "earth",
+  "phonetic": "/ɜːθ/",
+  "gloss": "n. 地球；土，泥；大地",
+  "src": "zk"
+ },
+ {
+  "word": "earthquake",
+  "phonetic": "/ˈɜːθkweɪk/",
+  "gloss": "n. 地震",
+  "src": "zk"
+ },
+ {
+  "word": "east",
+  "phonetic": "/iːst/",
+  "gloss": "a. 东方；东部的；ad. 在东方；向东方； n. 东，东方；",
+  "src": "zk"
+ },
+ {
+  "word": "easy",
+  "phonetic": "/ˈiːzɪ/",
+  "gloss": "a. 容易的，不费力的",
+  "src": "zk"
+ },
+ {
+  "word": "eat",
+  "phonetic": "/iːt/",
+  "gloss": "v. 吃",
+  "src": "zk"
+ },
+ {
+  "word": "education",
+  "phonetic": "/edjʊːkeɪʃ (ə)n/",
+  "gloss": "n. 教育，培养",
+  "src": "zk"
+ },
+ {
+  "word": "effect",
+  "phonetic": "/iˈfekt/",
+  "gloss": "n. 结果, 影响, 效果, 印象；vt. 实行, 引起, 完成；[计] 效果",
+  "src": "ec"
+ },
+ {
+  "word": "effort",
+  "phonetic": "/ˈefәt/",
+  "gloss": "n. 努力, 成就",
+  "src": "ec"
+ },
+ {
+  "word": "egg",
+  "phonetic": "/eɡ/",
+  "gloss": "n. 蛋；卵",
+  "src": "zk"
+ },
+ {
+  "word": "either",
+  "phonetic": "/ˈaɪðə(r)/",
+  "gloss": "a. 两方任一方的；二者之一 conj. 二者之一；要么 ad. 也",
+  "src": "zk"
+ },
+ {
+  "word": "elder",
+  "phonetic": "/ˈeldə(r)/",
+  "gloss": "n. 长者；前辈",
+  "src": "zk"
+ },
+ {
+  "word": "electric",
+  "phonetic": "/iˈlektik/",
+  "gloss": "a. 电的, 导电的, 电动的；[医] 电的",
+  "src": "ec"
+ },
+ {
+  "word": "electronic",
+  "phonetic": "/.ilekˈtrɒnik/",
+  "gloss": "a. 电子的；[计] 电子工业协会接口",
+  "src": "ec"
+ },
+ {
+  "word": "elephant",
+  "phonetic": "/ˈelɪfənt/",
+  "gloss": "n. 象",
+  "src": "zk"
+ },
+ {
+  "word": "else",
+  "phonetic": "/els/",
+  "gloss": "ad. 别的，其他的",
+  "src": "zk"
+ },
+ {
+  "word": "email",
+  "phonetic": "/ˈi:ˈmeil/",
+  "gloss": "n. 电子信函",
+  "src": "ec"
+ },
+ {
+  "word": "emergency",
+  "phonetic": "/iˈmә:dʒәnsi/",
+  "gloss": "n. 紧急状况, 紧急事件, 紧急需要；[化] 紧急情况",
+  "src": "ec"
+ },
+ {
+  "word": "emperor",
+  "phonetic": "/ˈempәrә/",
+  "gloss": "n. 皇帝, 君主",
+  "src": "ec"
+ },
+ {
+  "word": "empress",
+  "phonetic": "/ˈempris/",
+  "gloss": "n. 皇后, 女皇",
+  "src": "ec"
+ },
+ {
+  "word": "empty",
+  "phonetic": "/ˈemptɪ/",
+  "gloss": "a. 空的",
+  "src": "zk"
+ },
+ {
+  "word": "encourage",
+  "phonetic": "/ɪnˈkʌrɪdʒ/",
+  "gloss": "vt. 鼓励",
+  "src": "zk"
+ },
+ {
+  "word": "end",
+  "phonetic": "/end/",
+  "gloss": "n. 末尾；终点；结束 v. 结束，终止",
+  "src": "zk"
+ },
+ {
+  "word": "enemy",
+  "phonetic": "/ˈenɪmɪ/",
+  "gloss": "n. 敌人；敌军",
+  "src": "zk"
+ },
+ {
+  "word": "energetic",
+  "phonetic": "/.enәˈdʒetik/",
+  "gloss": "a. 精力充沛的, 积极的",
+  "src": "ec"
+ },
+ {
+  "word": "energy",
+  "phonetic": "/ˈenәdʒi/",
+  "gloss": "n. 精力, 精神, 活力, 能量；[化] 能；能量",
+  "src": "ec"
+ },
+ {
+  "word": "engineer",
+  "phonetic": "/endʒɪˈnɪə(r)/",
+  "gloss": "n. 工程师；技师",
+  "src": "zk"
+ },
+ {
+  "word": "English",
+  "phonetic": "/ˈɪŋɡlɪʃ/",
+  "gloss": "a. 英国的，英国人的，英语的 n. 英语",
+  "src": "zk"
+ },
+ {
+  "word": "enjoy",
+  "phonetic": "/ɪnˈdʒɔɪ/",
+  "gloss": "vt. 欣赏；享受乐趣；喜欢",
+  "src": "zk"
+ },
+ {
+  "word": "enough",
+  "phonetic": "/ɪˈnʌf/",
+  "gloss": "n. 足够；充足 a. 足够；充分的 ad. 足够地；充分地",
+  "src": "zk"
+ },
+ {
+  "word": "enter",
+  "phonetic": "/ˈentə(r)/",
+  "gloss": "vt. 进入",
+  "src": "zk"
+ },
+ {
+  "word": "environment",
+  "phonetic": "/ɪnˈvaɪərənmənt/",
+  "gloss": "n.环境",
+  "src": "zk"
+ },
+ {
+  "word": "era",
+  "phonetic": "/ˈiәrә/",
+  "gloss": "n. 时代, 纪元, 时期",
+  "src": "ec"
+ },
+ {
+  "word": "eraser",
+  "phonetic": "/ɪˈreɪzə(r)/",
+  "gloss": "n. 橡皮擦；黑板擦",
+  "src": "zk"
+ },
+ {
+  "word": "especially",
+  "phonetic": "/ɪˈspeʃəlɪ/",
+  "gloss": "ad. 特别，尤其",
+  "src": "zk"
+ },
+ {
+  "word": "even",
+  "phonetic": "/ˈiːv(ə)n/",
+  "gloss": "ad. 甚至，连（…都）；更",
+  "src": "zk"
+ },
+ {
+  "word": "evening",
+  "phonetic": "/ˈiːvnɪŋ/",
+  "gloss": "n. 傍晚，晚上",
+  "src": "zk"
+ },
+ {
+  "word": "event",
+  "phonetic": "/ɪ'vent/",
+  "gloss": "n. 事件，大事",
+  "src": "zk"
+ },
+ {
+  "word": "ever",
+  "phonetic": "/ˈevə(r)/",
+  "gloss": "ad. 曾经；无论何时",
+  "src": "zk"
+ },
+ {
+  "word": "every",
+  "phonetic": "/ˈevrɪ/",
+  "gloss": "a. 每一，每个的",
+  "src": "zk"
+ },
+ {
+  "word": "everybody",
+  "phonetic": "/ˈevrɪbɔdɪ/",
+  "gloss": "pron. 每人，人人",
+  "src": "zk"
+ },
+ {
+  "word": "everyday",
+  "phonetic": "/ˈevrɪdeɪ/",
+  "gloss": "a. 每日的；日常的",
+  "src": "zk"
+ },
+ {
+  "word": "everyone",
+  "phonetic": "/ˈevrɪwʌn/",
+  "gloss": "pron. 每人，人人",
+  "src": "zk"
+ },
+ {
+  "word": "everything",
+  "phonetic": "/ˈevrɪθɪŋ/",
+  "gloss": "pron. 每件事，事事",
+  "src": "zk"
+ },
+ {
+  "word": "everywhere",
+  "phonetic": "/ˈevrɪweə(r)/",
+  "gloss": "ad. 到处",
+  "src": "zk"
+ },
+ {
+  "word": "exactly",
+  "phonetic": "/ɪɡˈzæktlɪ/",
+  "gloss": "ad. 精确地；确切地",
+  "src": "zk"
+ },
+ {
+  "word": "exam",
+  "phonetic": "/igˈzæm/",
+  "gloss": "n. 考试, 测验",
+  "src": "ec"
+ },
+ {
+  "word": "example",
+  "phonetic": "/ɪɡˈzɑːmp(ə)l; (US) ɪɡˈzæmpl/",
+  "gloss": "n. 例子；榜样",
+  "src": "zk"
+ },
+ {
+  "word": "excellent",
+  "phonetic": "/ˈeksələnt/",
+  "gloss": "a. 极好的，优秀的",
+  "src": "zk"
+ },
+ {
+  "word": "except",
+  "phonetic": "/ɪkˈsept/",
+  "gloss": "prep. 除…之外",
+  "src": "zk"
+ },
+ {
+  "word": "excited",
+  "phonetic": "/ikˈsaitid/",
+  "gloss": "a. 兴奋的, 已励磁的, 已激发的, 激昂的, 激动的",
+  "src": "ec"
+ },
+ {
+  "word": "exciting",
+  "phonetic": "/ikˈsaitiŋ/",
+  "gloss": "a. 令人兴奋的, 刺激的；[电] 激磁",
+  "src": "ec"
+ },
+ {
+  "word": "excuse",
+  "phonetic": "/ɪkˈskjuːz/",
+  "gloss": "n. 借口,辩解 vt. 原谅,宽恕",
+  "src": "zk"
+ },
+ {
+  "word": "exercise",
+  "phonetic": "/ˈeksəsaɪz/",
+  "gloss": "n. 锻炼，做操；练习，习题 vi. 锻炼",
+  "src": "zk"
+ },
+ {
+  "word": "expect",
+  "phonetic": "/ɪkˈspekt/",
+  "gloss": "vt. 预料；盼望；认为",
+  "src": "zk"
+ },
+ {
+  "word": "expensive",
+  "phonetic": "/ɪkˈspensɪv/",
+  "gloss": "a. 昂贵的",
+  "src": "zk"
+ },
+ {
+  "word": "experience",
+  "phonetic": "/ɪkˈspɪərɪəns/",
+  "gloss": "n. 经验；经历",
+  "src": "zk"
+ },
+ {
+  "word": "expert",
+  "phonetic": "/ˈekspɜːt/",
+  "gloss": "n. 专家，能手",
+  "src": "zk"
+ },
+ {
+  "word": "explain",
+  "phonetic": "/ɪksˈpleɪn/",
+  "gloss": "vt. 解释，说明",
+  "src": "zk"
+ },
+ {
+  "word": "explore",
+  "phonetic": "/ikˈsplɒ:/",
+  "gloss": "v. 探险, 探测, 探究",
+  "src": "ec"
+ },
+ {
+  "word": "express",
+  "phonetic": "/ɪkˈspres/",
+  "gloss": "vt. 表达；表示；表情 n. 快车，特快专递",
+  "src": "zk"
+ },
+ {
+  "word": "eye",
+  "phonetic": "/aɪ/",
+  "gloss": "n. 眼睛",
+  "src": "zk"
+ },
+ {
+  "word": "face",
+  "phonetic": "/feɪs/",
+  "gloss": "n. 脸 vt. 面向；面对",
+  "src": "zk"
+ },
+ {
+  "word": "fact",
+  "phonetic": "/fækt/",
+  "gloss": "n. 事实，现实",
+  "src": "zk"
+ },
+ {
+  "word": "factory",
+  "phonetic": "/ˈfæktəri/",
+  "gloss": "n. 工厂",
+  "src": "zk"
+ },
+ {
+  "word": "fail",
+  "phonetic": "/feɪl/",
+  "gloss": "v. 失败；不及格；衰退",
+  "src": "zk"
+ },
+ {
+  "word": "fair",
+  "phonetic": "/fєә/",
+  "gloss": "n. 展览会, 市集, 美好的事物；a. 公平的, 按规则进行的, 不好不坏的, 晴朗的, 美丽的；adv. 公平地, 正面地, 有教养地, 清楚地",
+  "src": "ec"
+ },
+ {
+  "word": "fall",
+  "phonetic": "/fɒ:l/",
+  "gloss": "n. 落下, 瀑布, 采伐量, 下降, 落差, 降低, 堕落, 秋天；vi. 倒下, 落下, 来临, 失守, 阵亡, 下跌, 减弱, 倾斜, 垮台, 轮到, 变成, 降低；a. 秋天的",
+  "src": "ec"
+ },
+ {
+  "word": "false",
+  "phonetic": "/fɒ:ls/",
+  "gloss": "a. 错误的, 虚伪的, 假的, 不老实的；adv. 不准确地, 欺诈地",
+  "src": "ec"
+ },
+ {
+  "word": "familiar",
+  "phonetic": "/fәˈmiljә/",
+  "gloss": "a. 熟悉的, 常见的, 亲密的；n. 熟友, 常客",
+  "src": "ec"
+ },
+ {
+  "word": "family",
+  "phonetic": "/ˈfæmɪlɪ/",
+  "gloss": "n. 家庭；家族；子女",
+  "src": "zk"
+ },
+ {
+  "word": "famous",
+  "phonetic": "/ˈfeɪməs/",
+  "gloss": "a. 著名的",
+  "src": "zk"
+ },
+ {
+  "word": "fan",
+  "phonetic": "/fæn/",
+  "gloss": "n.（电影、运动等的）迷；热心的爱好者（支持者） n. 风扇",
+  "src": "zk"
+ },
+ {
+  "word": "fantastic",
+  "phonetic": "/fænˈtæstik/",
+  "gloss": "a. 奇妙的, 稀奇的, 空想的",
+  "src": "ec"
+ },
+ {
+  "word": "far",
+  "phonetic": "/fɑː(r)/",
+  "gloss": "(farther, farthest 或further , furthest) a.& ad. 远的；远地",
+  "src": "zk"
+ },
+ {
+  "word": "farm",
+  "phonetic": "/fɑːm/",
+  "gloss": "n. 农场；农庄",
+  "src": "zk"
+ },
+ {
+  "word": "farmer",
+  "phonetic": "/ˈfɑːmə(r)/",
+  "gloss": "n. 农民",
+  "src": "zk"
+ },
+ {
+  "word": "fashion",
+  "phonetic": "/ˈfæʃәn/",
+  "gloss": "n. 流行, 风尚, 时样；vt. 形成, 造, 作",
+  "src": "ec"
+ },
+ {
+  "word": "fast",
+  "phonetic": "/ˈfɑːst/",
+  "gloss": "a. 快的，迅速的；紧密的 ad. 快地，迅速地；紧密地",
+  "src": "zk"
+ },
+ {
+  "word": "fat",
+  "phonetic": "/fæt/",
+  "gloss": "n. 脂肪 a. 胖的；肥的",
+  "src": "zk"
+ },
+ {
+  "word": "father",
+  "phonetic": "/ˈfɑːðə(r)/",
+  "gloss": "n. 父亲",
+  "src": "zk"
+ },
+ {
+  "word": "favourite",
+  "phonetic": "/'feivərit/",
+  "gloss": "(美 favorite) a. 喜爱的 n. 特别喜爱的人（或物）",
+  "src": "zk"
+ },
+ {
+  "word": "fear",
+  "phonetic": "/fiə(r)/",
+  "gloss": "n. 害怕；恐惧； 担忧",
+  "src": "zk"
+ },
+ {
+  "word": "feed",
+  "phonetic": "/fiːd/",
+  "gloss": "vt. 喂（养）；饲（养）",
+  "src": "zk"
+ },
+ {
+  "word": "feel",
+  "phonetic": "/fiːl/",
+  "gloss": "v.& link 感觉，觉得；摸，触",
+  "src": "zk"
+ },
+ {
+  "word": "feeling",
+  "phonetic": "/ˈfiːlɪŋ/",
+  "gloss": "n. 感情；感觉",
+  "src": "zk"
+ },
+ {
+  "word": "festival",
+  "phonetic": "/ˈfestɪvəl/",
+  "gloss": "n. 节日",
+  "src": "zk"
+ },
+ {
+  "word": "fever",
+  "phonetic": "/ˈfiːvə(r)/",
+  "gloss": "n. 发烧；发热",
+  "src": "zk"
+ },
+ {
+  "word": "few",
+  "phonetic": "/fjuː/",
+  "gloss": "pron. 不多;少数;不多的;少数的",
+  "src": "zk"
+ },
+ {
+  "word": "field",
+  "phonetic": "/fiːld/",
+  "gloss": "n. 田地;牧场;场地",
+  "src": "zk"
+ },
+ {
+  "word": "fight",
+  "phonetic": "/faɪt/",
+  "gloss": "n. 打仗（架），争论",
+  "src": "zk"
+ },
+ {
+  "word": "fill",
+  "phonetic": "/fɪl/",
+  "gloss": "vt. 填空，装满",
+  "src": "zk"
+ },
+ {
+  "word": "film",
+  "phonetic": "/fɪlm/",
+  "gloss": "n. 电影；影片；胶卷",
+  "src": "zk"
+ },
+ {
+  "word": "final",
+  "phonetic": "/ˈfaɪn(ə)l/",
+  "gloss": "a. 最后的；终极的",
+  "src": "zk"
+ },
+ {
+  "word": "find",
+  "phonetic": "/faɪnd/",
+  "gloss": "(found, found) vt. 找到，发现，感到",
+  "src": "zk"
+ },
+ {
+  "word": "fine",
+  "phonetic": "/faɪn/",
+  "gloss": "a. 晴朗的；美好的；（身体）健康的",
+  "src": "zk"
+ },
+ {
+  "word": "finger",
+  "phonetic": "/ˈfɪŋɡə(r)/",
+  "gloss": "n. 手指",
+  "src": "zk"
+ },
+ {
+  "word": "finish",
+  "phonetic": "/ˈfɪnɪʃ/",
+  "gloss": "v. 结束；做完",
+  "src": "zk"
+ },
+ {
+  "word": "fire",
+  "phonetic": "/ˈfaɪə(r)/",
+  "gloss": "n. 火；火炉；火灾 vi. 开火,射击,解雇",
+  "src": "zk"
+ },
+ {
+  "word": "fireman",
+  "phonetic": "/ˈfaiәmәn/",
+  "gloss": "n. 救火队员, 消防队员；[机] 司炉",
+  "src": "ec"
+ },
+ {
+  "word": "firework",
+  "phonetic": "",
+  "gloss": "n. 烟火具, 烟火, 烟火信号弹, 焰火, 激情的表现",
+  "src": "ec"
+ },
+ {
+  "word": "fish",
+  "phonetic": "/fɪʃ/",
+  "gloss": "n. 鱼；鱼肉 vi. 钓鱼；捕鱼",
+  "src": "zk"
+ },
+ {
+  "word": "fit",
+  "phonetic": "/fɪt/",
+  "gloss": "a. 健康的,适合的 v.（使）适合,安装",
+  "src": "zk"
+ },
+ {
+  "word": "fix",
+  "phonetic": "/fɪks/",
+  "gloss": "vt. 修理；安装；确定，决定",
+  "src": "zk"
+ },
+ {
+  "word": "flag",
+  "phonetic": "/flæɡ/",
+  "gloss": "n. 旗；标志；旗舰",
+  "src": "zk"
+ },
+ {
+  "word": "flat",
+  "phonetic": "/flæt/",
+  "gloss": "a. 平坦的, 单调的, 无力的, 浅的, 萧条的, 干脆的, 无聊的；adv. 平直地, 断然地；n. 扁平物, 平面, 平地, 平原, 平板车",
+  "src": "ec"
+ },
+ {
+  "word": "flood",
+  "phonetic": "/flʌd/",
+  "gloss": "n. 洪水 vt. 淹没，使泛滥",
+  "src": "zk"
+ },
+ {
+  "word": "floor",
+  "phonetic": "/flɔː(r)/",
+  "gloss": "n. 地面，地板.（楼房的）层",
+  "src": "zk"
+ },
+ {
+  "word": "flower",
+  "phonetic": "/ˈflaʊə(r)/",
+  "gloss": "n. 花",
+  "src": "zk"
+ },
+ {
+  "word": "flu",
+  "phonetic": "/flu:/",
+  "gloss": "n. 流感, 流行性感冒",
+  "src": "ec"
+ },
+ {
+  "word": "fly",
+  "phonetic": "/flaɪ/",
+  "gloss": "vi. 飞；飞行；飘动 vt. 放（风筝、飞机模型等）n. 苍蝇",
+  "src": "zk"
+ },
+ {
+  "word": "focus",
+  "phonetic": "/ˈfəʊkəs/",
+  "gloss": "v. / n. 集中（注意力，精力）于，焦点，中心点",
+  "src": "zk"
+ },
+ {
+  "word": "fog",
+  "phonetic": "/fɔɡ/",
+  "gloss": "n. 雾",
+  "src": "zk"
+ },
+ {
+  "word": "folk",
+  "phonetic": "/fәuk/",
+  "gloss": "n. 人们, 家人, 亲属, 民族；a. 民间的",
+  "src": "ec"
+ },
+ {
+  "word": "follow",
+  "phonetic": "/ˈfɔləʊ/",
+  "gloss": "vt. 跟随；仿效；跟得上",
+  "src": "zk"
+ },
+ {
+  "word": "food",
+  "phonetic": "/fuːd/",
+  "gloss": "n. 食物，食品",
+  "src": "zk"
+ },
+ {
+  "word": "fool",
+  "phonetic": "/fuːl/",
+  "gloss": "n. 傻子，蠢人",
+  "src": "zk"
+ },
+ {
+  "word": "foot",
+  "phonetic": "/fʊt/",
+  "gloss": "n. 足，脚；英尺",
+  "src": "zk"
+ },
+ {
+  "word": "football",
+  "phonetic": "/ˈfutbɔːl/",
+  "gloss": "n.（英式）足球；（美式）橄榄球",
+  "src": "zk"
+ },
+ {
+  "word": "for",
+  "phonetic": "/fə(r), f ɔː (r)/",
+  "gloss": "prep. 为了…；因为…；对于…；对…来说 conj. 因为，由于",
+  "src": "zk"
+ },
+ {
+  "word": "force",
+  "phonetic": "/fɒ:s/",
+  "gloss": "n. 力量, 武力, 势力, 影响力, 军队, 力, 效力；vt. 强迫, 强夺, 推动, 提高；[计] 人工转移",
+  "src": "ec"
+ },
+ {
+  "word": "foreign",
+  "phonetic": "/ˈfɔrən; (US) ˈfɔrɪn/",
+  "gloss": "a. 外国的",
+  "src": "zk"
+ },
+ {
+  "word": "forest",
+  "phonetic": "/ˈfɔrɪst/",
+  "gloss": "n. 森林",
+  "src": "zk"
+ },
+ {
+  "word": "forever",
+  "phonetic": "/fəˈrevə(r)/",
+  "gloss": "ad. 永远；永恒的",
+  "src": "zk"
+ },
+ {
+  "word": "forget",
+  "phonetic": "/fəˈɡet/",
+  "gloss": "v. 忘记；忘掉",
+  "src": "zk"
+ },
+ {
+  "word": "fork",
+  "phonetic": "/fɔːk/",
+  "gloss": "n. 叉，餐叉",
+  "src": "zk"
+ },
+ {
+  "word": "form",
+  "phonetic": "/fɔːm/",
+  "gloss": "n. 表格；形式；结构",
+  "src": "zk"
+ },
+ {
+  "word": "forward",
+  "phonetic": "/ˈfɒ:wәd/",
+  "gloss": "a. 向前的, 早的, 迅速的, 在前的, 进步的；vt. 促进...的生长, 转寄, 运送；adv. 向前地",
+  "src": "ec"
+ },
+ {
+  "word": "found",
+  "phonetic": "/faʊnd/",
+  "gloss": "vt. 成立，建立",
+  "src": "zk"
+ },
+ {
+  "word": "fox",
+  "phonetic": "/fɔks/",
+  "gloss": "n. 狐狸",
+  "src": "zk"
+ },
+ {
+  "word": "free",
+  "phonetic": "/friː/",
+  "gloss": "a. 自由，空闲的；免费的",
+  "src": "zk"
+ },
+ {
+  "word": "freeze",
+  "phonetic": "/friːz/",
+  "gloss": "(froze, frozen) vi. 结冰",
+  "src": "zk"
+ },
+ {
+  "word": "fresh",
+  "phonetic": "/freʃ/",
+  "gloss": "a. 新鲜的",
+  "src": "zk"
+ },
+ {
+  "word": "fridge",
+  "phonetic": "/fridʒ/",
+  "gloss": "n. 电冰箱",
+  "src": "ec"
+ },
+ {
+  "word": "friend",
+  "phonetic": "/frend/",
+  "gloss": "n. 朋友",
+  "src": "zk"
+ },
+ {
+  "word": "friendly",
+  "phonetic": "/ˈfrendlɪ/",
+  "gloss": "a. 友好的",
+  "src": "zk"
+ },
+ {
+  "word": "friendship",
+  "phonetic": "/ˈfrendʃɪp/",
+  "gloss": "n. 友谊，友情",
+  "src": "zk"
+ },
+ {
+  "word": "from",
+  "phonetic": "/frəm, frɔm/",
+  "gloss": "prep. 从,从…起,来自",
+  "src": "zk"
+ },
+ {
+  "word": "front",
+  "phonetic": "/frʌnt/",
+  "gloss": "a. 前面的；前部的 n. 前面；前部；前线",
+  "src": "zk"
+ },
+ {
+  "word": "fruit",
+  "phonetic": "/fruːt/",
+  "gloss": "n. 水果；果实",
+  "src": "zk"
+ },
+ {
+  "word": "full",
+  "phonetic": "/fʊl/",
+  "gloss": "a. 满的，充满的；完全的",
+  "src": "zk"
+ },
+ {
+  "word": "fun",
+  "phonetic": "/fʌn/",
+  "gloss": "n. 有趣的事，娱乐，玩笑",
+  "src": "zk"
+ },
+ {
+  "word": "funny",
+  "phonetic": "/ˈfʌnɪ/",
+  "gloss": "a. 有趣的，滑稽可笑的",
+  "src": "zk"
+ },
+ {
+  "word": "future",
+  "phonetic": "/ˈfjuːtʃə(r)/",
+  "gloss": "n. 将来、未来",
+  "src": "zk"
+ },
+ {
+  "word": "game",
+  "phonetic": "/ɡeɪm/",
+  "gloss": "n. 游戏；运动；比赛",
+  "src": "zk"
+ },
+ {
+  "word": "garden",
+  "phonetic": "/ˈɡɑːd(ə)n/",
+  "gloss": "n. 花园，果园，菜园",
+  "src": "zk"
+ },
+ {
+  "word": "gas",
+  "phonetic": "/gæs/",
+  "gloss": "n. 气体, 汽油, 瓦斯；[化] 气体；煤气",
+  "src": "ec"
+ },
+ {
+  "word": "gate",
+  "phonetic": "/ɡeɪt/",
+  "gloss": "n. 大门",
+  "src": "zk"
+ },
+ {
+  "word": "general",
+  "phonetic": "/ˈdʒenər(ə)l/",
+  "gloss": "a. 大体，笼统的，总的",
+  "src": "zk"
+ },
+ {
+  "word": "gentleman",
+  "phonetic": "/ˈdʒentlmәn/",
+  "gloss": "n. 绅士, 先生",
+  "src": "ec"
+ },
+ {
+  "word": "geography",
+  "phonetic": "/dʒɪˈɔɡrəfɪ/",
+  "gloss": "n. 地理学",
+  "src": "zk"
+ },
+ {
+  "word": "get",
+  "phonetic": "/ɡet/",
+  "gloss": "vt. 成为；得到；具有；到达",
+  "src": "zk"
+ },
+ {
+  "word": "gift",
+  "phonetic": "/ɡɪft/",
+  "gloss": "n. 赠品；礼物",
+  "src": "zk"
+ },
+ {
+  "word": "giraffe",
+  "phonetic": "/dʒiˈrɑ:f/",
+  "gloss": "n. 长颈鹿, 鹿豹座",
+  "src": "ec"
+ },
+ {
+  "word": "girl",
+  "phonetic": "/ɡɜːl/",
+  "gloss": "n. 女孩",
+  "src": "zk"
+ },
+ {
+  "word": "give",
+  "phonetic": "/ɡɪv/",
+  "gloss": "vt. 给,递给,付出,给予",
+  "src": "zk"
+ },
+ {
+  "word": "glad",
+  "phonetic": "/ɡlæd/",
+  "gloss": "a. 高兴的；乐意的",
+  "src": "zk"
+ },
+ {
+  "word": "glass",
+  "phonetic": "/ɡlɑːs; (US) ɡlæs/",
+  "gloss": "n. 玻璃杯,玻璃；(复)眼镜",
+  "src": "zk"
+ },
+ {
+  "word": "glove",
+  "phonetic": "/ɡlʌv/",
+  "gloss": "n. 手套",
+  "src": "zk"
+ },
+ {
+  "word": "glue",
+  "phonetic": "/glu:/",
+  "gloss": "n. 胶, 粘性物；vt. 粘合, 胶合",
+  "src": "ec"
+ },
+ {
+  "word": "go",
+  "phonetic": "/ɡəʊ/",
+  "gloss": "vi. 去；走；驶；通到；到达 n. 尝试（做某事）",
+  "src": "zk"
+ },
+ {
+  "word": "goal",
+  "phonetic": "/ɡəʊl/",
+  "gloss": "n.（足球）球门，目标",
+  "src": "zk"
+ },
+ {
+  "word": "god",
+  "phonetic": "/^ɔd/",
+  "gloss": "n. 上帝, 神像, 偶像；vt. 使神化",
+  "src": "ec"
+ },
+ {
+  "word": "gold",
+  "phonetic": "/ɡəʊld/",
+  "gloss": "n. 黄金 a 金的，黄金的",
+  "src": "zk"
+ },
+ {
+  "word": "good",
+  "phonetic": "/ɡʊd/",
+  "gloss": "a. 好；良好",
+  "src": "zk"
+ },
+ {
+  "word": "goodbye",
+  "phonetic": "/gudˈbai/",
+  "gloss": "interj. 再见",
+  "src": "ec"
+ },
+ {
+  "word": "government",
+  "phonetic": "/ˈɡʌvənmənt/",
+  "gloss": "n. 政府",
+  "src": "zk"
+ },
+ {
+  "word": "grade",
+  "phonetic": "/ɡreɪd/",
+  "gloss": "n. 等级（中小学的）；学年；成绩，分数",
+  "src": "zk"
+ },
+ {
+  "word": "graduate",
+  "phonetic": "/ˈɡrædjʊeit ˈɡrædʒueit/",
+  "gloss": "v. 毕业",
+  "src": "zk"
+ },
+ {
+  "word": "grammar",
+  "phonetic": "/ˈɡræmə(r)/",
+  "gloss": "n. 语法",
+  "src": "zk"
+ },
+ {
+  "word": "grandfather",
+  "phonetic": "/ˈgrændfɑ:ðә/",
+  "gloss": "n. 祖父, 始祖；[电] 原始资料组",
+  "src": "ec"
+ },
+ {
+  "word": "grandmother",
+  "phonetic": "/ˈgrændmʌðә/",
+  "gloss": "n. 祖母, 女祖先",
+  "src": "ec"
+ },
+ {
+  "word": "grape",
+  "phonetic": "/ɡreɪp/",
+  "gloss": "n. 葡萄",
+  "src": "zk"
+ },
+ {
+  "word": "grass",
+  "phonetic": "/ɡrɑːs; (US) ɡræs/",
+  "gloss": "n. 草；草场；牧草",
+  "src": "zk"
+ },
+ {
+  "word": "great",
+  "phonetic": "/ɡreɪt/",
+  "gloss": "a. 伟大的,重要的,好极了 ad.（口语）好极了，很好",
+  "src": "zk"
+ },
+ {
+  "word": "green",
+  "phonetic": "/ɡriːn/",
+  "gloss": "a. 绿色的；青的 n. 绿色",
+  "src": "zk"
+ },
+ {
+  "word": "greet",
+  "phonetic": "/ɡriːt/",
+  "gloss": "vt. 问候；向…致敬",
+  "src": "zk"
+ },
+ {
+  "word": "grey",
+  "phonetic": "/grei/",
+  "gloss": "n. 灰色；a. 灰色的, 阴沉的；v. (使)成灰色",
+  "src": "ec"
+ },
+ {
+  "word": "ground",
+  "phonetic": "/graund/",
+  "gloss": "n. 土地, 战场, 场地, 地面, 范围；a. 土地的, 地面上的；vt. 放在地上, 使搁浅, 打基础, 给...以训练",
+  "src": "ec"
+ },
+ {
+  "word": "group",
+  "phonetic": "/ɡruːp/",
+  "gloss": "n. 组，群",
+  "src": "zk"
+ },
+ {
+  "word": "grow",
+  "phonetic": "/ɡrəʊ/",
+  "gloss": "v. 生长；发育；种植；变成",
+  "src": "zk"
+ },
+ {
+  "word": "guard",
+  "phonetic": "/gɑ:d/",
+  "gloss": "n. 守卫者, 警戒, 护卫队, 防护装置；vt. 保卫, 看守, 当心；vi. 防止, 警惕, 警卫, 看守",
+  "src": "ec"
+ },
+ {
+  "word": "guess",
+  "phonetic": "/ɡes/",
+  "gloss": "vi. 猜",
+  "src": "zk"
+ },
+ {
+  "word": "guest",
+  "phonetic": "/ɡest/",
+  "gloss": "n. 客人，宾客",
+  "src": "zk"
+ },
+ {
+  "word": "guide",
+  "phonetic": "/ɡaɪd/",
+  "gloss": "n. 向导，导游者",
+  "src": "zk"
+ },
+ {
+  "word": "guitar",
+  "phonetic": "/ɡɪˈtɑː(r)/",
+  "gloss": "n. 吉他，六弦琴",
+  "src": "zk"
+ },
+ {
+  "word": "gun",
+  "phonetic": "/gʌn/",
+  "gloss": "n.炮，枪",
+  "src": "zk"
+ },
+ {
+  "word": "gym",
+  "phonetic": "/dʒɪm/",
+  "gloss": "n.体育馆，健身房",
+  "src": "zk"
+ },
+ {
+  "word": "habit",
+  "phonetic": "/ˈhæbɪt/",
+  "gloss": "n. 习惯，习性",
+  "src": "zk"
+ },
+ {
+  "word": "hair",
+  "phonetic": "/heə(r)/",
+  "gloss": "n. 头发",
+  "src": "zk"
+ },
+ {
+  "word": "half",
+  "phonetic": "/hɑːf; (US) hæf/",
+  "gloss": "a.& n. 半，一半，半个",
+  "src": "zk"
+ },
+ {
+  "word": "hall",
+  "phonetic": "/hɔːl/",
+  "gloss": "n. 大厅,会堂,礼堂;过道",
+  "src": "zk"
+ },
+ {
+  "word": "hamburger",
+  "phonetic": "/ˈhæmbɜːɡə(r)/",
+  "gloss": "n. 汉堡包",
+  "src": "zk"
+ },
+ {
+  "word": "hand",
+  "phonetic": "/hænd/",
+  "gloss": "n. 手；指针 v. 递;给;交付;交上",
+  "src": "zk"
+ },
+ {
+  "word": "handsome",
+  "phonetic": "/ˈhænsәm/",
+  "gloss": "a. 英俊的, 大方的, 慷慨的, 相当可观的, 美观的, 灵敏的",
+  "src": "ec"
+ },
+ {
+  "word": "hang",
+  "phonetic": "/hæŋ/",
+  "gloss": "v. 悬挂，吊着；把…吊起  hang (hung, hung) 绞死",
+  "src": "zk"
+ },
+ {
+  "word": "happen",
+  "phonetic": "/ˈhæpən/",
+  "gloss": "vi.（偶然）发生,碰巧",
+  "src": "zk"
+ },
+ {
+  "word": "happy",
+  "phonetic": "/ˈhæpɪ/",
+  "gloss": "a. 幸福；快乐的，高兴的",
+  "src": "zk"
+ },
+ {
+  "word": "hard",
+  "phonetic": "/hɑːd/",
+  "gloss": "ad. 努力地；猛烈地 a. 硬的；困难的；艰难的",
+  "src": "zk"
+ },
+ {
+  "word": "hardly",
+  "phonetic": "/ˈhɑːdlɪ/",
+  "gloss": "ad. 几乎不",
+  "src": "zk"
+ },
+ {
+  "word": "harm",
+  "phonetic": "/hɑːm/",
+  "gloss": "n.&v. 伤害；损伤",
+  "src": "zk"
+ },
+ {
+  "word": "hat",
+  "phonetic": "/hæt/",
+  "gloss": "n. 帽子(一般指有边的)；礼帽",
+  "src": "zk"
+ },
+ {
+  "word": "hate",
+  "phonetic": "/heɪt/",
+  "gloss": "vt.& n. 恨，讨厌",
+  "src": "zk"
+ },
+ {
+  "word": "have",
+  "phonetic": "/hæv/",
+  "gloss": "vt. 有；吃；喝；进行；经受",
+  "src": "zk"
+ },
+ {
+  "word": "he",
+  "phonetic": "/heɪ/",
+  "gloss": "pron. 他",
+  "src": "zk"
+ },
+ {
+  "word": "head",
+  "phonetic": "/hed/",
+  "gloss": "n. 头；头脑；首脑；标题 a. 头部的；主要的 v. 率领；驶向",
+  "src": "zk"
+ },
+ {
+  "word": "health",
+  "phonetic": "/helθ/",
+  "gloss": "n. 健康，卫生",
+  "src": "zk"
+ },
+ {
+  "word": "healthy",
+  "phonetic": "/ˈhelθɪ/",
+  "gloss": "a. 健康的，健壮的",
+  "src": "zk"
+ },
+ {
+  "word": "hear",
+  "phonetic": "/hɪə(r)/",
+  "gloss": "v. 听见；听说",
+  "src": "zk"
+ },
+ {
+  "word": "heart",
+  "phonetic": "/hɑːt/",
+  "gloss": "n. 心,心脏,纸牌中的红桃",
+  "src": "zk"
+ },
+ {
+  "word": "heat",
+  "phonetic": "/hiːt/",
+  "gloss": "n. 热 vt. 把…加热",
+  "src": "zk"
+ },
+ {
+  "word": "heavy",
+  "phonetic": "/ˈhevɪ/",
+  "gloss": "a. 重的",
+  "src": "zk"
+ },
+ {
+  "word": "height",
+  "phonetic": "/hait/",
+  "gloss": "n. 高度, 海拔, 高地, 顶点；[化] 高度",
+  "src": "ec"
+ },
+ {
+  "word": "hello",
+  "phonetic": "/həˈləʊ/",
+  "gloss": "int. 喂；你好（表示打招呼，问候或唤起注意）",
+  "src": "zk"
+ },
+ {
+  "word": "help",
+  "phonetic": "/help/",
+  "gloss": "n. & vt. 帮助，帮忙",
+  "src": "zk"
+ },
+ {
+  "word": "helpful",
+  "phonetic": "/ˈhelpfʊl/",
+  "gloss": "a. 有帮助的，有益的",
+  "src": "zk"
+ },
+ {
+  "word": "hen",
+  "phonetic": "/hen/",
+  "gloss": "n. 母鸡",
+  "src": "zk"
+ },
+ {
+  "word": "her",
+  "phonetic": "/hɜː(r)/",
+  "gloss": "pron. 她(宾格),她的",
+  "src": "zk"
+ },
+ {
+  "word": "here",
+  "phonetic": "/hɪə(r)/",
+  "gloss": "ad. 这里，在这里；向这里",
+  "src": "zk"
+ },
+ {
+  "word": "hero",
+  "phonetic": "/ˈhɪərəʊ/",
+  "gloss": "n. 英雄，勇士，男主角",
+  "src": "zk"
+ },
+ {
+  "word": "hers",
+  "phonetic": "/hɜːz/",
+  "gloss": "pron. 她的",
+  "src": "zk"
+ },
+ {
+  "word": "herself",
+  "phonetic": "/hɜːˈself/",
+  "gloss": "pron. 她自己",
+  "src": "zk"
+ },
+ {
+  "word": "hi",
+  "phonetic": "/haɪ/",
+  "gloss": "int. 你好（表示打招呼、问候或唤起注意）",
+  "src": "zk"
+ },
+ {
+  "word": "hide",
+  "phonetic": "/haɪd/",
+  "gloss": "v. 把…藏起来，隐藏",
+  "src": "zk"
+ },
+ {
+  "word": "high",
+  "phonetic": "/haɪ/",
+  "gloss": "a. 高的;高度的 ad. 高地",
+  "src": "zk"
+ },
+ {
+  "word": "hike",
+  "phonetic": "/haik/",
+  "gloss": "n. 徒步旅行, 远足, 涨价, 提高；vi. 步行, 徒步旅行, 上升；vt. 使高涨, 拉起",
+  "src": "ec"
+ },
+ {
+  "word": "hill",
+  "phonetic": "/hɪl/",
+  "gloss": "n. 小山;丘陵;土堆;斜坡",
+  "src": "zk"
+ },
+ {
+  "word": "him",
+  "phonetic": "/hɪm/",
+  "gloss": "pron. 他（宾格）",
+  "src": "zk"
+ },
+ {
+  "word": "himself",
+  "phonetic": "/hɪmˈself/",
+  "gloss": "pron. 他自己",
+  "src": "zk"
+ },
+ {
+  "word": "his",
+  "phonetic": "/hɪz/",
+  "gloss": "pron. 他的",
+  "src": "zk"
+ },
+ {
+  "word": "history",
+  "phonetic": "/ˈhɪstərɪ/",
+  "gloss": "n. 历史，历史学",
+  "src": "zk"
+ },
+ {
+  "word": "hit",
+  "phonetic": "/hɪt/",
+  "gloss": "n.& vt. 打,撞,击中",
+  "src": "zk"
+ },
+ {
+  "word": "hobby",
+  "phonetic": "/ˈhɔbi/",
+  "gloss": "n. 业余爱好，嗜好",
+  "src": "zk"
+ },
+ {
+  "word": "hold",
+  "phonetic": "/həʊld/",
+  "gloss": "vt. 拿；抱；握住；举行；进行",
+  "src": "zk"
+ },
+ {
+  "word": "hole",
+  "phonetic": "/həʊl/",
+  "gloss": "n. 洞，坑",
+  "src": "zk"
+ },
+ {
+  "word": "holiday",
+  "phonetic": "/ˈhɔlədi/",
+  "gloss": "n. 假日；假期",
+  "src": "zk"
+ },
+ {
+  "word": "home",
+  "phonetic": "/həʊm/",
+  "gloss": "n. 家 ad. 到家；回家",
+  "src": "zk"
+ },
+ {
+  "word": "hometown",
+  "phonetic": "/ˈhəʊmtaʊn/",
+  "gloss": "n. 故乡",
+  "src": "zk"
+ },
+ {
+  "word": "homework",
+  "phonetic": "/ˈhəʊmwɜːk/",
+  "gloss": "n. 家庭作业",
+  "src": "zk"
+ },
+ {
+  "word": "honest",
+  "phonetic": "/ˈɔnɪst/",
+  "gloss": "a. 诚实的，正直的",
+  "src": "zk"
+ },
+ {
+  "word": "honey",
+  "phonetic": "/ˈhʌni/",
+  "gloss": "n. 蜂蜜, 甜蜜, 爱人；a. 蜂蜜似的, 甜蜜的, 甘美的；vt. 加蜜使甜, 对...说甜言蜜语",
+  "src": "ec"
+ },
+ {
+  "word": "honour",
+  "phonetic": "/ˈɒnә/",
+  "gloss": "n. 荣誉, 头衔, 信用, 尊敬, 名誉, 阁下, 勋章；vt. 尊敬, 授予荣誉, 承兑, 实践",
+  "src": "ec"
+ },
+ {
+  "word": "hope",
+  "phonetic": "/həʊp/",
+  "gloss": "n.& v. 希望",
+  "src": "zk"
+ },
+ {
+  "word": "horse",
+  "phonetic": "/hɔːs/",
+  "gloss": "n. 马",
+  "src": "zk"
+ },
+ {
+  "word": "hospital",
+  "phonetic": "/ˈhɔspɪt(ə)l/",
+  "gloss": "n. 医院",
+  "src": "zk"
+ },
+ {
+  "word": "host",
+  "phonetic": "/hәust/",
+  "gloss": "n. 主人, 旅馆老板, 节目主持人；vt. 当主人招待, 作...节目主持人；[计] 主机, 宿主机",
+  "src": "ec"
+ },
+ {
+  "word": "hostess",
+  "phonetic": "/ˈhәustis/",
+  "gloss": "n. 女主人, 女房东, 女老板",
+  "src": "ec"
+ },
+ {
+  "word": "hot",
+  "phonetic": "/hɔt,hʌt/",
+  "gloss": "a. 热的",
+  "src": "zk"
+ },
+ {
+  "word": "hotel",
+  "phonetic": "/həʊˈtel/",
+  "gloss": "n. 旅馆，饭店，宾馆",
+  "src": "zk"
+ },
+ {
+  "word": "hour",
+  "phonetic": "/ˈaʊə(r)/",
+  "gloss": "n. 小时",
+  "src": "zk"
+ },
+ {
+  "word": "house",
+  "phonetic": "/haʊs/",
+  "gloss": "n. 房子；住宅",
+  "src": "zk"
+ },
+ {
+  "word": "housework",
+  "phonetic": "/ˈhaʊswɜːk/",
+  "gloss": "n. 家务劳动",
+  "src": "zk"
+ },
+ {
+  "word": "how",
+  "phonetic": "/haʊ/",
+  "gloss": "ad. 怎样,如何；多么",
+  "src": "zk"
+ },
+ {
+  "word": "however",
+  "phonetic": "/haʊˈevə(r)/",
+  "gloss": "ad. 可是 conj. 然而，可是，尽管如此",
+  "src": "zk"
+ },
+ {
+  "word": "hug",
+  "phonetic": "/hʌɡ/",
+  "gloss": "v. 拥抱",
+  "src": "zk"
+ },
+ {
+  "word": "huge",
+  "phonetic": "/hjuːdʒ/",
+  "gloss": "a. 巨大的，庞大的",
+  "src": "zk"
+ },
+ {
+  "word": "human",
+  "phonetic": "/ˈhjuːmən/",
+  "gloss": "a. 人的，人类的",
+  "src": "zk"
+ },
+ {
+  "word": "humour",
+  "phonetic": "/ˈhju:mә/",
+  "gloss": "n. 幽默, 诙谐, 情绪, 体液；vt. 使满足, 迁就",
+  "src": "ec"
+ },
+ {
+  "word": "hungry",
+  "phonetic": "/ˈhʌŋɡrɪ/",
+  "gloss": "a.（饥）饿的",
+  "src": "zk"
+ },
+ {
+  "word": "hunt",
+  "phonetic": "/hʌnt/",
+  "gloss": "n. 狩猎, 追捕, 搜寻, 猎区；vt. 狩猎, 打猎, 搜索；vi. 打猎, 猎食, 搜寻",
+  "src": "ec"
+ },
+ {
+  "word": "hurry",
+  "phonetic": "/ˈhʌrɪ/",
+  "gloss": "vi. 赶快；急忙",
+  "src": "zk"
+ },
+ {
+  "word": "hurt",
+  "phonetic": "/hɜːt/",
+  "gloss": "vt. 伤害，受伤；伤人感情",
+  "src": "zk"
+ },
+ {
+  "word": "husband",
+  "phonetic": "/ˈhʌzbənd/",
+  "gloss": "n. 丈夫",
+  "src": "zk"
+ },
+ {
+  "word": "I",
+  "phonetic": "/aɪ/",
+  "gloss": "pron. 我",
+  "src": "zk"
+ },
+ {
+  "word": "ice",
+  "phonetic": "/aɪs/",
+  "gloss": "n. 冰",
+  "src": "zk"
+ },
+ {
+  "word": "idea",
+  "phonetic": "/aɪˈdɪə/",
+  "gloss": "n. 主意,意见,打算,想法",
+  "src": "zk"
+ },
+ {
+  "word": "if",
+  "phonetic": "/ɪf/",
+  "gloss": "conj. 如果,假使,是否,是不是",
+  "src": "zk"
+ },
+ {
+  "word": "ill",
+  "phonetic": "/ɪl/",
+  "gloss": "a. 有病的；不健康的",
+  "src": "zk"
+ },
+ {
+  "word": "illness",
+  "phonetic": "/ˈɪlnɪs/",
+  "gloss": "n. 疾病",
+  "src": "zk"
+ },
+ {
+  "word": "imagine",
+  "phonetic": "/ɪˈmædʒɪn/",
+  "gloss": "vt. 想像，设想",
+  "src": "zk"
+ },
+ {
+  "word": "important",
+  "phonetic": "/ɪmˈpɔːtənt/",
+  "gloss": "a. 重要的",
+  "src": "zk"
+ },
+ {
+  "word": "impossible",
+  "phonetic": "/ɪmˈpɔsɪb(ə)l/",
+  "gloss": "a. 不可能的",
+  "src": "zk"
+ },
+ {
+  "word": "improve",
+  "phonetic": "/ɪmˈpruːv/",
+  "gloss": "vt. 改进，更新",
+  "src": "zk"
+ },
+ {
+  "word": "in",
+  "phonetic": "/ɪn/",
+  "gloss": "prep. 在…里(内)；在 ad. 在家，在内，向内",
+  "src": "zk"
+ },
+ {
+  "word": "include",
+  "phonetic": "/ɪnˈkluːd/",
+  "gloss": "vt. 包含，包括",
+  "src": "zk"
+ },
+ {
+  "word": "increase",
+  "phonetic": "/ɪnˈkriːs/",
+  "gloss": "v. & n. 增加，繁殖",
+  "src": "zk"
+ },
+ {
+  "word": "industry",
+  "phonetic": "/ˈindәstri/",
+  "gloss": "n. 勤劳, 工业, 企业, 产业, 有组织的劳动；[经] 工业, 实业",
+  "src": "ec"
+ },
+ {
+  "word": "influence",
+  "phonetic": "/ˈinfluәns/",
+  "gloss": "n. 影响力, 权力, 势力；vt. 影响, 改变",
+  "src": "ec"
+ },
+ {
+  "word": "information",
+  "phonetic": "/ɪnfəˈmeɪʃ(ə)n/",
+  "gloss": "n. 信息",
+  "src": "zk"
+ },
+ {
+  "word": "insect",
+  "phonetic": "/ˈɪnsekt/",
+  "gloss": "n. 昆虫",
+  "src": "zk"
+ },
+ {
+  "word": "inside",
+  "phonetic": "/ɪnˈsaɪd/",
+  "gloss": "prep. 在…里面 ad. 在里面",
+  "src": "zk"
+ },
+ {
+  "word": "instead",
+  "phonetic": "/inˈsted/",
+  "gloss": "adv. 作为替代, 反而",
+  "src": "ec"
+ },
+ {
+  "word": "instruction",
+  "phonetic": "/ɪnˈstrʌkʃ(ə)n/",
+  "gloss": "n. 说明,须知;教导",
+  "src": "zk"
+ },
+ {
+  "word": "instrument",
+  "phonetic": "/ˈinstrumәnt/",
+  "gloss": "n. 工具, 手段, 仪器；[化] 仪器",
+  "src": "ec"
+ },
+ {
+  "word": "interest",
+  "phonetic": "/ˈɪntrɪst/",
+  "gloss": "n. 兴趣，趣味;利息",
+  "src": "zk"
+ },
+ {
+  "word": "interesting",
+  "phonetic": "/ˈɪntrɪstɪŋ/",
+  "gloss": "a. 有趣的",
+  "src": "zk"
+ },
+ {
+  "word": "international",
+  "phonetic": "/ɪntəˈnæʃən(ə)l/",
+  "gloss": "a. 国际的",
+  "src": "zk"
+ },
+ {
+  "word": "Internet",
+  "phonetic": "/ˈɪntənet/",
+  "gloss": "n. 互联网，英特网",
+  "src": "zk"
+ },
+ {
+  "word": "interview",
+  "phonetic": "/ˈintәvju:/",
+  "gloss": "n. 面谈, 访问, 接见, 面试；vt. 接见, 对...进行面谈(试)",
+  "src": "ec"
+ },
+ {
+  "word": "into",
+  "phonetic": "/ˈɪntʊ, ˈɪntə/",
+  "gloss": "prep. 到…里;向内；变成",
+  "src": "zk"
+ },
+ {
+  "word": "introduce",
+  "phonetic": "/ɪntrəˈdjuːs; (US) -duːs/",
+  "gloss": "vt. 介绍",
+  "src": "zk"
+ },
+ {
+  "word": "invent",
+  "phonetic": "/ɪnˈvent/",
+  "gloss": "vt. 发明，创造",
+  "src": "zk"
+ },
+ {
+  "word": "invite",
+  "phonetic": "/ɪnˈvaɪt/",
+  "gloss": "vt. 邀请，招待",
+  "src": "zk"
+ },
+ {
+  "word": "island",
+  "phonetic": "/ˈaɪlənd/",
+  "gloss": "n. 岛",
+  "src": "zk"
+ },
+ {
+  "word": "it",
+  "phonetic": "/ɪt/",
+  "gloss": "pron. 它",
+  "src": "zk"
+ },
+ {
+  "word": "its",
+  "phonetic": "/ɪts/",
+  "gloss": "pron. 它的",
+  "src": "zk"
+ },
+ {
+  "word": "itself",
+  "phonetic": "/ɪtˈself/",
+  "gloss": "pron. 它自己",
+  "src": "zk"
+ },
+ {
+  "word": "jacket",
+  "phonetic": "/ˈdʒækɪt/",
+  "gloss": "n. 短上衣，夹克衫",
+  "src": "zk"
+ },
+ {
+  "word": "jeans",
+  "phonetic": "/dʒi:nz/",
+  "gloss": "n. 工装裤, 牛仔裤",
+  "src": "ec"
+ },
+ {
+  "word": "job",
+  "phonetic": "/dʒɔb/",
+  "gloss": "n. （一份）工作",
+  "src": "zk"
+ },
+ {
+  "word": "jog",
+  "phonetic": "/dʒɒg/",
+  "gloss": "n. 轻推, 轻撞, 慢跑；v. 轻推, (使)蹒跚行进, (使)慢跑",
+  "src": "ec"
+ },
+ {
+  "word": "join",
+  "phonetic": "/dʒɔɪn/",
+  "gloss": "v. 参加,加入;连接;会合",
+  "src": "zk"
+ },
+ {
+  "word": "joke",
+  "phonetic": "/dʒəʊk/",
+  "gloss": "n. 笑话",
+  "src": "zk"
+ },
+ {
+  "word": "journey",
+  "phonetic": "/ˈdʒɜːnɪ/",
+  "gloss": "n. 旅行，路程",
+  "src": "zk"
+ },
+ {
+  "word": "joy",
+  "phonetic": "/dʒɔɪ/",
+  "gloss": "n. 欢乐，高兴，乐趣",
+  "src": "zk"
+ },
+ {
+  "word": "judge",
+  "phonetic": "/dʒʌdʒ/",
+  "gloss": "n. 裁判；审判员；法官 vt. 判断，断定",
+  "src": "zk"
+ },
+ {
+  "word": "juice",
+  "phonetic": "/dʒuːs/",
+  "gloss": "n. 汁、液",
+  "src": "zk"
+ },
+ {
+  "word": "jump",
+  "phonetic": "/dʒʌmp/",
+  "gloss": "n. 跳跃；跳变 v. 跳跃；惊起；猛扑",
+  "src": "zk"
+ },
+ {
+  "word": "junior",
+  "phonetic": "/ˈdʒuːnɪə(r)/",
+  "gloss": "a. 初级的；年少的",
+  "src": "zk"
+ },
+ {
+  "word": "just",
+  "phonetic": "/dʒʌst/",
+  "gloss": "ad. 刚才；恰好；不过；仅 a. 公正的",
+  "src": "zk"
+ },
+ {
+  "word": "keep",
+  "phonetic": "/kiːp/",
+  "gloss": "v. 保持；保存；继续不断 vt. 培育，饲养",
+  "src": "zk"
+ },
+ {
+  "word": "key",
+  "phonetic": "/kiː/",
+  "gloss": "n. 钥匙;答案;键;关键",
+  "src": "zk"
+ },
+ {
+  "word": "keyboard",
+  "phonetic": "/kiːbɔːd/",
+  "gloss": "n. 键盘",
+  "src": "zk"
+ },
+ {
+  "word": "kick",
+  "phonetic": "/kɪk/",
+  "gloss": "v.& n. 踢",
+  "src": "zk"
+ },
+ {
+  "word": "kid",
+  "phonetic": "/kɪd/",
+  "gloss": "n. 小孩",
+  "src": "zk"
+ },
+ {
+  "word": "kill",
+  "phonetic": "/kɪl/",
+  "gloss": "v. 杀死，弄死",
+  "src": "zk"
+ },
+ {
+  "word": "kilo",
+  "phonetic": "/ˈkiːləʊ/",
+  "gloss": "n. 千克；千米",
+  "src": "zk"
+ },
+ {
+  "word": "kilometre",
+  "phonetic": "/'kiləumi:tə(r)/",
+  "gloss": "n. 千米（公里）",
+  "src": "zk"
+ },
+ {
+  "word": "kind",
+  "phonetic": "/kaɪnd/",
+  "gloss": "n. 种;类 a. 善良,友好的",
+  "src": "zk"
+ },
+ {
+  "word": "king",
+  "phonetic": "/kɪŋ/",
+  "gloss": "n. 国王",
+  "src": "zk"
+ },
+ {
+  "word": "kiss",
+  "phonetic": "/kɪs/",
+  "gloss": "n.& vt. 吻，亲吻",
+  "src": "zk"
+ },
+ {
+  "word": "kitchen",
+  "phonetic": "/ˈkɪtʃɪn/",
+  "gloss": "n. 厨房",
+  "src": "zk"
+ },
+ {
+  "word": "kite",
+  "phonetic": "/kaɪt/",
+  "gloss": "n. 风筝",
+  "src": "zk"
+ },
+ {
+  "word": "knee",
+  "phonetic": "/niː/",
+  "gloss": "n. 膝盖",
+  "src": "zk"
+ },
+ {
+  "word": "knife",
+  "phonetic": "/naɪf/",
+  "gloss": "(复 knives) n. 小刀;匕首;刀片",
+  "src": "zk"
+ },
+ {
+  "word": "knock",
+  "phonetic": "/nɔk/",
+  "gloss": "n.& v. 敲；打；击 ",
+  "src": "zk"
+ },
+ {
+  "word": "know",
+  "phonetic": "/nəʊ/",
+  "gloss": "v. 知道，了解；认识；懂得",
+  "src": "zk"
+ },
+ {
+  "word": "knowledge",
+  "phonetic": "/ˈnɔlɪdʒ/",
+  "gloss": "n. 知识，学问",
+  "src": "zk"
+ },
+ {
+  "word": "lab",
+  "phonetic": "/læb/",
+  "gloss": "= laboratory n. 实验室",
+  "src": "zk"
+ },
+ {
+  "word": "lady",
+  "phonetic": "/ˈleɪdɪ/",
+  "gloss": "n. 女士，夫人",
+  "src": "zk"
+ },
+ {
+  "word": "lake",
+  "phonetic": "/leɪk/",
+  "gloss": "n. 湖",
+  "src": "zk"
+ },
+ {
+  "word": "lamp",
+  "phonetic": "/læmp/",
+  "gloss": "n. 灯，油灯；光源",
+  "src": "zk"
+ },
+ {
+  "word": "land",
+  "phonetic": "/lænd/",
+  "gloss": "n. 陆地,土地 v. 登岸(陆)降落",
+  "src": "zk"
+ },
+ {
+  "word": "landscape",
+  "phonetic": "/ˈlændskeip/",
+  "gloss": "n. 风景, 山水, 风景画；vi. 从事景观美化；vt. 美化...景观",
+  "src": "ec"
+ },
+ {
+  "word": "language",
+  "phonetic": "/ˈlæŋɡwɪdʒ/",
+  "gloss": "n. 语言",
+  "src": "zk"
+ },
+ {
+  "word": "lantern",
+  "phonetic": "/ˈlæntәn/",
+  "gloss": "n. 灯笼, 提灯, 航标灯；vt. 装上提灯",
+  "src": "ec"
+ },
+ {
+  "word": "laptop",
+  "phonetic": "",
+  "gloss": "[计] 膝上型的",
+  "src": "ec"
+ },
+ {
+  "word": "large",
+  "phonetic": "/lɑːdʒ/",
+  "gloss": "a. 大的；巨大的",
+  "src": "zk"
+ },
+ {
+  "word": "last",
+  "phonetic": "/lɑːst; (US) læst/",
+  "gloss": "a. 最后的 ad. 最后地 n. 最后 v. 持续",
+  "src": "zk"
+ },
+ {
+  "word": "late",
+  "phonetic": "/leɪt/",
+  "gloss": "a. 晚的,迟的 ad. 晚地,迟地",
+  "src": "zk"
+ },
+ {
+  "word": "later",
+  "phonetic": "/ˈleɪtə(r)/",
+  "gloss": "a. 晚些的，迟些的",
+  "src": "zk"
+ },
+ {
+  "word": "laugh",
+  "phonetic": "/lɑːf/",
+  "gloss": "n.& v. 笑，大笑；嘲笑",
+  "src": "zk"
+ },
+ {
+  "word": "law",
+  "phonetic": "/lɔː/",
+  "gloss": "n. 法律，法令；定律",
+  "src": "zk"
+ },
+ {
+  "word": "lawyer",
+  "phonetic": "/ˈlɒ:jә/",
+  "gloss": "n. 律师；[经] 律师",
+  "src": "ec"
+ },
+ {
+  "word": "lay",
+  "phonetic": "/leɪ/",
+  "gloss": "vt. 放，搁",
+  "src": "zk"
+ },
+ {
+  "word": "lazy",
+  "phonetic": "/ˈleɪzɪ/",
+  "gloss": "a. 懒惰的",
+  "src": "zk"
+ },
+ {
+  "word": "lead",
+  "phonetic": "/liːd/",
+  "gloss": "v. 领导，带领 n. 铅",
+  "src": "zk"
+ },
+ {
+  "word": "leaf",
+  "phonetic": "/liːf/",
+  "gloss": "n. （树，菜）叶",
+  "src": "zk"
+ },
+ {
+  "word": "learn",
+  "phonetic": "/lә:n/",
+  "gloss": "vt. 学习；认识到；得知",
+  "src": "ec"
+ },
+ {
+  "word": "least",
+  "phonetic": "/liːst/",
+  "gloss": "n. 最少，最少量",
+  "src": "zk"
+ },
+ {
+  "word": "leave",
+  "phonetic": "/liːv/",
+  "gloss": "v. 离开;把…留下，剩下",
+  "src": "zk"
+ },
+ {
+  "word": "left",
+  "phonetic": "/left/",
+  "gloss": "a. 左边的 ad. 向左 n. 左,左边",
+  "src": "zk"
+ },
+ {
+  "word": "leg",
+  "phonetic": "/leɡ/",
+  "gloss": "n. 腿；腿脚；支柱",
+  "src": "zk"
+ },
+ {
+  "word": "lemon",
+  "phonetic": "/ˈlemәn/",
+  "gloss": "n. 柠檬, 柠檬树, 柠檬色；[医] 柠檬",
+  "src": "ec"
+ },
+ {
+  "word": "lend",
+  "phonetic": "/lend/",
+  "gloss": "vt. 借(出),把…借给",
+  "src": "zk"
+ },
+ {
+  "word": "less",
+  "phonetic": "/les/",
+  "gloss": "a.& ad. 少于,小于",
+  "src": "zk"
+ },
+ {
+  "word": "lesson",
+  "phonetic": "/ˈlesn/",
+  "gloss": "n. 课, 课业, 教训",
+  "src": "ec"
+ },
+ {
+  "word": "let",
+  "phonetic": "/let/",
+  "gloss": "vt. 让",
+  "src": "zk"
+ },
+ {
+  "word": "letter",
+  "phonetic": "/ˈletə(r)/",
+  "gloss": "n. 信；字母",
+  "src": "zk"
+ },
+ {
+  "word": "level",
+  "phonetic": "/ˈlevl/",
+  "gloss": "n. 水平, 水准, 平地；a. 同高的, 平坦的, 齐平的, 水平的；vt. 弄平, 夷平, 使同等, 瞄准, 对准",
+  "src": "ec"
+ },
+ {
+  "word": "library",
+  "phonetic": "/ˈlaibrəri; (US) ˈlaibreri/",
+  "gloss": "n. 图书馆，图书室",
+  "src": "zk"
+ },
+ {
+  "word": "lie",
+  "phonetic": "/lai/",
+  "gloss": "v. 躺;卧;平放;位于n.& vi.(lied,lied) 说谎",
+  "src": "zk"
+ },
+ {
+  "word": "life",
+  "phonetic": "/laif/",
+  "gloss": "n. 生命；生涯；生活；人生；生物",
+  "src": "zk"
+ },
+ {
+  "word": "lift",
+  "phonetic": "/lift/",
+  "gloss": "v. 举起，抬起；（云、烟等）消散 n. （英）电梯",
+  "src": "zk"
+ },
+ {
+  "word": "light",
+  "phonetic": "/laɪt/",
+  "gloss": "n. 光，光亮；灯，灯光 vt. 点（火），点燃 a. 明亮的；轻的；浅色的",
+  "src": "zk"
+ },
+ {
+  "word": "lightning",
+  "phonetic": "/ˈlaitniŋ/",
+  "gloss": "n. 闪电；vi. 闪电；a. 闪电的",
+  "src": "ec"
+ },
+ {
+  "word": "like",
+  "phonetic": "/laɪk/",
+  "gloss": "prep. 像，跟…一样 vt. 喜欢，喜爱",
+  "src": "zk"
+ },
+ {
+  "word": "likely",
+  "phonetic": "/ˈlaikli/",
+  "gloss": "a. 有可能的, 合适的, 前途有望的；adv. 或许, 可能",
+  "src": "ec"
+ },
+ {
+  "word": "line",
+  "phonetic": "/laɪn/",
+  "gloss": "n. 绳索，线，排，行，线路 v. 画线于，（使）成行",
+  "src": "zk"
+ },
+ {
+  "word": "lion",
+  "phonetic": "/ˈlaɪən/",
+  "gloss": "n. 狮子",
+  "src": "zk"
+ },
+ {
+  "word": "list",
+  "phonetic": "/lɪst/",
+  "gloss": "n. 一览表，清单",
+  "src": "zk"
+ },
+ {
+  "word": "listen",
+  "phonetic": "/ˈlɪs(ə)n/",
+  "gloss": "vi. 听,仔细听",
+  "src": "zk"
+ },
+ {
+  "word": "literature",
+  "phonetic": "/ˈlitәrәtʃә/",
+  "gloss": "n. 文学, 文艺, 著作；[经] 广告, 商品介绍等文学",
+  "src": "ec"
+ },
+ {
+  "word": "litter",
+  "phonetic": "/ˈlɪtə(r)/",
+  "gloss": "v. 乱丢杂物",
+  "src": "zk"
+ },
+ {
+  "word": "little",
+  "phonetic": "/ˈlɪt(ə)l/",
+  "gloss": "a. 小的,少的 ad. 很少地, 稍许 n. 没有多少",
+  "src": "zk"
+ },
+ {
+  "word": "live",
+  "phonetic": "/lɪv/",
+  "gloss": "vi. 生活;居住;活着 a. 活的,活着的;现场（直播）的",
+  "src": "zk"
+ },
+ {
+  "word": "lively",
+  "phonetic": "/ˈlaɪvlɪ/",
+  "gloss": "a. 活泼的;充满生气的",
+  "src": "zk"
+ },
+ {
+  "word": "local",
+  "phonetic": "/ˈlәukәl/",
+  "gloss": "a. 地方性的, 当地的, 局部的, 乡土的, 本地的；n. 当地居民, 本地新闻, 局部；[计] 本地的",
+  "src": "ec"
+ },
+ {
+  "word": "lock",
+  "phonetic": "/lɔk/",
+  "gloss": "n. 锁 vt. 锁，锁上",
+  "src": "zk"
+ },
+ {
+  "word": "lonely",
+  "phonetic": "/ˈləʊnlɪ/",
+  "gloss": "a. 孤独的，寂寞的",
+  "src": "zk"
+ },
+ {
+  "word": "long",
+  "phonetic": "/lɔŋ; (US) lɔːŋ/",
+  "gloss": "a. 长的，远 ad. 长久",
+  "src": "zk"
+ },
+ {
+  "word": "look",
+  "phonetic": "/lʊk/",
+  "gloss": "n. 看，瞧 v. 看，观看 v. link 看起来",
+  "src": "zk"
+ },
+ {
+  "word": "lose",
+  "phonetic": "/luːz/",
+  "gloss": "vt. 失去，丢失",
+  "src": "zk"
+ },
+ {
+  "word": "loss",
+  "phonetic": "/lɒs/",
+  "gloss": "n. 损失, 遗失, 失败, 输, 错过, 伤亡；[化] 损失；损耗",
+  "src": "ec"
+ },
+ {
+  "word": "lost",
+  "phonetic": "/lɒst/",
+  "gloss": "a. 失去的, 遗失的, 迷惑的；lose的过去式和过去分词",
+  "src": "ec"
+ },
+ {
+  "word": "lot",
+  "phonetic": "/lɔt/",
+  "gloss": "n. 许多，好些",
+  "src": "zk"
+ },
+ {
+  "word": "loud",
+  "phonetic": "/laʊd/",
+  "gloss": "a. 大声的",
+  "src": "zk"
+ },
+ {
+  "word": "love",
+  "phonetic": "/lʌv/",
+  "gloss": "n.& vt. 爱；热爱;很喜欢",
+  "src": "zk"
+ },
+ {
+  "word": "lovely",
+  "phonetic": "/ˈlʌvlɪ/",
+  "gloss": "a. 美好的，可爱的",
+  "src": "zk"
+ },
+ {
+  "word": "low",
+  "phonetic": "/ləʊ/",
+  "gloss": "a.& ad. 低；矮",
+  "src": "zk"
+ },
+ {
+  "word": "luck",
+  "phonetic": "/lʌk/",
+  "gloss": "n. 运气，好运",
+  "src": "zk"
+ },
+ {
+  "word": "lunch",
+  "phonetic": "/lʌntʃ/",
+  "gloss": "n. 午餐，午饭",
+  "src": "zk"
+ },
+ {
+  "word": "machine",
+  "phonetic": "/məˈʃiːn/",
+  "gloss": "n. 机器",
+  "src": "zk"
+ },
+ {
+  "word": "mad",
+  "phonetic": "/mæd/",
+  "gloss": "a. 疯狂的, 发疯的, 生气的, 愚蠢的, 狂欢的；n. 狂怒",
+  "src": "ec"
+ },
+ {
+  "word": "madam",
+  "phonetic": "/ˈmædәm/",
+  "gloss": "n. 女士, 夫人",
+  "src": "ec"
+ },
+ {
+  "word": "magazine",
+  "phonetic": "/mæɡəˈziːn/",
+  "gloss": "n. 杂志",
+  "src": "zk"
+ },
+ {
+  "word": "magic",
+  "phonetic": "/ˈmædʒɪk/",
+  "gloss": "a. 有魔力的",
+  "src": "zk"
+ },
+ {
+  "word": "main",
+  "phonetic": "/meɪn/",
+  "gloss": "a. 主要的",
+  "src": "zk"
+ },
+ {
+  "word": "make",
+  "phonetic": "/meɪk/",
+  "gloss": "vt. 制造,做;使得",
+  "src": "zk"
+ },
+ {
+  "word": "mall",
+  "phonetic": "/mɔ:l/",
+  "gloss": "n. 林荫路",
+  "src": "ec"
+ },
+ {
+  "word": "man",
+  "phonetic": "/mæn/",
+  "gloss": "n. 成年男人;人类",
+  "src": "zk"
+ },
+ {
+  "word": "manage",
+  "phonetic": "/ˈmænɪdʒ/",
+  "gloss": "v. 管理；设法对付",
+  "src": "zk"
+ },
+ {
+  "word": "manner",
+  "phonetic": "/ˈmænә/",
+  "gloss": "n. 样子, 礼貌, 风格；[法] 方式, 方法, 样式",
+  "src": "ec"
+ },
+ {
+  "word": "many",
+  "phonetic": "/ˈmenɪ/",
+  "gloss": "pron. 许多人（或物）a. 许多的",
+  "src": "zk"
+ },
+ {
+  "word": "map",
+  "phonetic": "/mæp/",
+  "gloss": "n. 地图",
+  "src": "zk"
+ },
+ {
+  "word": "mark",
+  "phonetic": "/mɑːk/",
+  "gloss": "n. 标记 vt. 标明,作记号于",
+  "src": "zk"
+ },
+ {
+  "word": "market",
+  "phonetic": "/ˈmɑːkɪt/",
+  "gloss": "n. 市场，集市",
+  "src": "zk"
+ },
+ {
+  "word": "marry",
+  "phonetic": "/ˈmærɪ/",
+  "gloss": "v.（使）成婚，结婚",
+  "src": "zk"
+ },
+ {
+  "word": "master",
+  "phonetic": "/ˈmɑ:stә. ˈmæstә/",
+  "gloss": "n. 主人, 硕士, 大师, 母机；a. 主人的, 主要的；vt. 征服, 控制, 精通",
+  "src": "ec"
+ },
+ {
+  "word": "match",
+  "phonetic": "/mætʃ/",
+  "gloss": "vt. 使相配，使成对 n. 比赛，竞赛 n. 火柴",
+  "src": "zk"
+ },
+ {
+  "word": "material",
+  "phonetic": "/mәˈtiәriәl/",
+  "gloss": "n. 材料, 物资, 素材, 布料, 资料；a. 物质的, 肉体的, 重要的",
+  "src": "ec"
+ },
+ {
+  "word": "maths",
+  "phonetic": "/mæθs/",
+  "gloss": "n. 数学",
+  "src": "ec"
+ },
+ {
+  "word": "matter",
+  "phonetic": "/ˈmætə(r)/",
+  "gloss": "n. 要紧事，要紧, 事情；问题 vi. 要紧，有重大关系",
+  "src": "zk"
+ },
+ {
+  "word": "may",
+  "phonetic": "/meɪ/",
+  "gloss": "n. 5月",
+  "src": "zk"
+ },
+ {
+  "word": "maybe",
+  "phonetic": "/ˈmeɪbiː/",
+  "gloss": "ad. 可能，大概，也许",
+  "src": "zk"
+ },
+ {
+  "word": "me",
+  "phonetic": "/miː, mɪ/",
+  "gloss": "pron. 我（宾格）",
+  "src": "zk"
+ },
+ {
+  "word": "meal",
+  "phonetic": "/miːl/",
+  "gloss": "n. 一餐（饭） ",
+  "src": "zk"
+ },
+ {
+  "word": "mean",
+  "phonetic": "/miːn/",
+  "gloss": "vt. 意思,意指",
+  "src": "zk"
+ },
+ {
+  "word": "meaning",
+  "phonetic": "/ˈmiːnɪŋ/",
+  "gloss": "n. 意思，含意",
+  "src": "zk"
+ },
+ {
+  "word": "meat",
+  "phonetic": "/miːt/",
+  "gloss": "n.（猪、牛、羊等的）肉",
+  "src": "zk"
+ },
+ {
+  "word": "medal",
+  "phonetic": "/ˈmedl/",
+  "gloss": "n. 奖牌, 勋章；vt. 授勋予",
+  "src": "ec"
+ },
+ {
+  "word": "medical",
+  "phonetic": "/ˈmedikl/",
+  "gloss": "n. 医生, 体格检查；a. 医学的, 内科的, 药的",
+  "src": "ec"
+ },
+ {
+  "word": "medicine",
+  "phonetic": "/ˈmedisin/",
+  "gloss": "n. 药, 医学, 内科；vt. 给...用药",
+  "src": "ec"
+ },
+ {
+  "word": "medium",
+  "phonetic": "/ˈmi:diәm/",
+  "gloss": "n. 媒体, 方法, 媒介；a. 半生熟的, 中间的；[计] 媒体, 中",
+  "src": "ec"
+ },
+ {
+  "word": "meet",
+  "phonetic": "/miːt/",
+  "gloss": "vt./ n. 遇见，见到 会；集会",
+  "src": "zk"
+ },
+ {
+  "word": "meeting",
+  "phonetic": "/ˈmiːtɪŋ/",
+  "gloss": "n. 会,集会,会见,汇合点",
+  "src": "zk"
+ },
+ {
+  "word": "member",
+  "phonetic": "/ˈmembə(r)/",
+  "gloss": "n. 成员，会员",
+  "src": "zk"
+ },
+ {
+  "word": "mention",
+  "phonetic": "/ˈmenʃ(ə)n/",
+  "gloss": "n. 提及；记载 vt. 提到，说起",
+  "src": "zk"
+ },
+ {
+  "word": "menu",
+  "phonetic": "/ˈmenjuː/",
+  "gloss": "n. 菜单",
+  "src": "zk"
+ },
+ {
+  "word": "mess",
+  "phonetic": "/mes/",
+  "gloss": "n. 食堂, 伙食, 用膳, 一份食品, 混乱, 乱七八糟, 困境；vt. 将...弄糟, 妨碍, 使紊乱, 使就餐；vi. 陷入困境, 搞乱, 用膳",
+  "src": "ec"
+ },
+ {
+  "word": "message",
+  "phonetic": "/ˈmesɪdʒ/",
+  "gloss": "n. 消息，音信",
+  "src": "zk"
+ },
+ {
+  "word": "method",
+  "phonetic": "/ˈmeθәd/",
+  "gloss": "n. 方法, 办法, 条理, 秩序；[医] [方]法",
+  "src": "ec"
+ },
+ {
+  "word": "metre",
+  "phonetic": "/'mi:tə/",
+  "gloss": "n. 米，公尺",
+  "src": "zk"
+ },
+ {
+  "word": "middle",
+  "phonetic": "/ˈmɪd(ə)l/",
+  "gloss": "n. 中间;当中;中级的",
+  "src": "zk"
+ },
+ {
+  "word": "might",
+  "phonetic": "/maɪt/",
+  "gloss": "v. aux. (may的过去式，助动词) 可能，也许，或许",
+  "src": "zk"
+ },
+ {
+  "word": "mile",
+  "phonetic": "/maɪl/",
+  "gloss": "n. 英里",
+  "src": "zk"
+ },
+ {
+  "word": "milk",
+  "phonetic": "/mɪlk/",
+  "gloss": "n. 牛奶 vt. 挤奶",
+  "src": "zk"
+ },
+ {
+  "word": "mind",
+  "phonetic": "/maɪnd/",
+  "gloss": "n. 思想,想法 v.介意,关心",
+  "src": "zk"
+ },
+ {
+  "word": "mine",
+  "phonetic": "/maɪn/",
+  "gloss": "n. 矿藏,矿山 vt. 开采(矿物)  pron. 我的",
+  "src": "zk"
+ },
+ {
+  "word": "minute",
+  "phonetic": "/ˈmɪnɪt/",
+  "gloss": "n. 分钟;一会儿，瞬间",
+  "src": "zk"
+ },
+ {
+  "word": "mirror",
+  "phonetic": "/ˈmɪrə(r)/",
+  "gloss": "n. 镜子",
+  "src": "zk"
+ },
+ {
+  "word": "Miss",
+  "phonetic": "/mɪs/",
+  "gloss": "vt. 失去，错过，缺",
+  "src": "zk"
+ },
+ {
+  "word": "mistake",
+  "phonetic": "/misˈteik/",
+  "gloss": "n. 错误, 误会；vi. 犯错, 误认；vt. 误解, 弄错",
+  "src": "ec"
+ },
+ {
+  "word": "mix",
+  "phonetic": "/miks/",
+  "gloss": "n. 混合物, 混乱, 糊涂；vt. 使混合, 弄混, 使结合, 混淆；vi. 相混合, 交往, 参与",
+  "src": "ec"
+ },
+ {
+  "word": "mobile",
+  "phonetic": "/ˈməubaɪl; (US) məubl/",
+  "gloss": "a. 活动的，可移动的",
+  "src": "zk"
+ },
+ {
+  "word": "model",
+  "phonetic": "/ˈmɔd(ə)l/",
+  "gloss": "n. 模型,原形,范例,模范",
+  "src": "zk"
+ },
+ {
+  "word": "modern",
+  "phonetic": "/ˈmɔd(ə)n/",
+  "gloss": "a. 现代的",
+  "src": "zk"
+ },
+ {
+  "word": "moment",
+  "phonetic": "/ˈməumənt/",
+  "gloss": "n. 片刻，瞬间",
+  "src": "zk"
+ },
+ {
+  "word": "money",
+  "phonetic": "/ˈmʌnɪ/",
+  "gloss": "n. 钱；货币",
+  "src": "zk"
+ },
+ {
+  "word": "monkey",
+  "phonetic": "/ˈmʌŋkɪ/",
+  "gloss": "n. 猴子",
+  "src": "zk"
+ },
+ {
+  "word": "month",
+  "phonetic": "/mʌnθ/",
+  "gloss": "n. 月，月份",
+  "src": "zk"
+ },
+ {
+  "word": "moon",
+  "phonetic": "/muːn/",
+  "gloss": "n. 月球；月光；月状物",
+  "src": "zk"
+ },
+ {
+  "word": "more",
+  "phonetic": "/mɔː(r)/",
+  "gloss": "a./ ad. 另外的;较多的;而且;更 n. 更多的量",
+  "src": "zk"
+ },
+ {
+  "word": "morning",
+  "phonetic": "/ˈmɔːnɪŋ/",
+  "gloss": "n. 早晨，上午",
+  "src": "zk"
+ },
+ {
+  "word": "most",
+  "phonetic": "/məʊst; (US) mɔːst/",
+  "gloss": "a. & ad. 最多 n. 大部分,大多数",
+  "src": "zk"
+ },
+ {
+  "word": "mother",
+  "phonetic": "/ˈmʌðə(r)/",
+  "gloss": "n. 母亲",
+  "src": "zk"
+ },
+ {
+  "word": "mountain",
+  "phonetic": "/ˈmaʊntɪn(z)/",
+  "gloss": "n. 山，山脉",
+  "src": "zk"
+ },
+ {
+  "word": "mouse",
+  "phonetic": "/maʊs/",
+  "gloss": "n. 鼠，耗子；（计算机）鼠标",
+  "src": "zk"
+ },
+ {
+  "word": "mouth",
+  "phonetic": "/maʊθ/",
+  "gloss": "n. 嘴，口",
+  "src": "zk"
+ },
+ {
+  "word": "move",
+  "phonetic": "/muːv/",
+  "gloss": "v. 移动，搬动，搬家",
+  "src": "zk"
+ },
+ {
+  "word": "movie",
+  "phonetic": "/ˈmuːvɪ/",
+  "gloss": "n.（口语）电影",
+  "src": "zk"
+ },
+ {
+  "word": "Mr",
+  "phonetic": "/ˈmɪstə(r)/",
+  "gloss": "n. 先生（用于姓名前）",
+  "src": "zk"
+ },
+ {
+  "word": "Mrs",
+  "phonetic": "/ˈmɪsɪz/",
+  "gloss": "n. 夫人, 太太（称呼已婚妇女）",
+  "src": "zk"
+ },
+ {
+  "word": "Ms",
+  "phonetic": "/mɪz/",
+  "gloss": "n. 女士(用在婚姻状况不明的女子姓名前)",
+  "src": "zk"
+ },
+ {
+  "word": "much",
+  "phonetic": "/mʌtʃ/",
+  "gloss": "a./ ad. 许多，大量，非常，更加",
+  "src": "zk"
+ },
+ {
+  "word": "museum",
+  "phonetic": "/mjuːˈzɪəm/",
+  "gloss": "n. 博物馆，博物院",
+  "src": "zk"
+ },
+ {
+  "word": "music",
+  "phonetic": "/ˈmjuːzɪk/",
+  "gloss": "n. 音乐，乐曲",
+  "src": "zk"
+ },
+ {
+  "word": "must",
+  "phonetic": "/mʌst/",
+  "gloss": "v. 必须,应当;必定是",
+  "src": "zk"
+ },
+ {
+  "word": "mutton",
+  "phonetic": "/ˈmʌt(ə)n/",
+  "gloss": "n. 羊肉",
+  "src": "zk"
+ },
+ {
+  "word": "my",
+  "phonetic": "/maɪ/",
+  "gloss": "pron. 我的",
+  "src": "zk"
+ },
+ {
+  "word": "myself",
+  "phonetic": "/maɪˈself/",
+  "gloss": "pron. 我自己",
+  "src": "zk"
+ },
+ {
+  "word": "name",
+  "phonetic": "/neɪm/",
+  "gloss": "n. 名字,姓名,名称 vt. 命名,名叫",
+  "src": "zk"
+ },
+ {
+  "word": "narrow",
+  "phonetic": "/ˈnærəʊ/",
+  "gloss": "a. 狭窄的",
+  "src": "zk"
+ },
+ {
+  "word": "nation",
+  "phonetic": "/ˈneɪʃ(ə)n/",
+  "gloss": "n. 民族，国家",
+  "src": "zk"
+ },
+ {
+  "word": "nature",
+  "phonetic": "/ˈneɪtʃə(r)/",
+  "gloss": "n. 自然, 性质，种类",
+  "src": "zk"
+ },
+ {
+  "word": "near",
+  "phonetic": "/nɪə(r)/",
+  "gloss": "a. 近的 ad. 附近，邻近 prep. 在…附近，靠近",
+  "src": "zk"
+ },
+ {
+  "word": "nearly",
+  "phonetic": "/ˈnɪəlɪ/",
+  "gloss": "ad. 将近，几乎",
+  "src": "zk"
+ },
+ {
+  "word": "necessary",
+  "phonetic": "/ˈnesisərɪ; (US) ˈnesəserɪ/",
+  "gloss": "a. 必需的，必要的",
+  "src": "zk"
+ },
+ {
+  "word": "neck",
+  "phonetic": "/nek/",
+  "gloss": "n. 颈，脖子",
+  "src": "zk"
+ },
+ {
+  "word": "need",
+  "phonetic": "/niːd/",
+  "gloss": "n. 需要,需求 aux.& v. 需要,必须",
+  "src": "zk"
+ },
+ {
+  "word": "negative",
+  "phonetic": "/ˈnegәtiv/",
+  "gloss": "n. 否定, 否定语, 负数, 底片；a. 否定的, 消极的, 负的, 阴性的；n. 负数, 负值",
+  "src": "ec"
+ },
+ {
+  "word": "neighbour",
+  "phonetic": "/ˈneibə(r)/",
+  "gloss": "n. 邻居，邻人",
+  "src": "zk"
+ },
+ {
+  "word": "neither",
+  "phonetic": "/ˈnaɪðə(r), ˈniːðə(r)/",
+  "gloss": "a.（两者）都不;也不",
+  "src": "zk"
+ },
+ {
+  "word": "nervous",
+  "phonetic": "/ˈnəːvəs/",
+  "gloss": "a. 紧张不安的",
+  "src": "zk"
+ },
+ {
+  "word": "never",
+  "phonetic": "/ˈnevə(r)/",
+  "gloss": "ad. 决不，从来没有",
+  "src": "zk"
+ },
+ {
+  "word": "new",
+  "phonetic": "/njuː; (US) nuː/",
+  "gloss": "a. 新的；新鲜的",
+  "src": "zk"
+ },
+ {
+  "word": "news",
+  "phonetic": "/njuːz; (US) nuːz/",
+  "gloss": "n. 新闻，消息",
+  "src": "zk"
+ },
+ {
+  "word": "newspaper",
+  "phonetic": "/njuːzˈpeɪpə(r); (US) nuːzˈpeɪpə(r)/",
+  "gloss": "n. 报纸",
+  "src": "zk"
+ },
+ {
+  "word": "next",
+  "phonetic": "/nekst/",
+  "gloss": "a. 下一个的,紧挨着的，隔壁的 ad. 随后，然后，下一步",
+  "src": "zk"
+ },
+ {
+  "word": "nice",
+  "phonetic": "/naɪs/",
+  "gloss": "a. 令人愉快;好的,漂亮的",
+  "src": "zk"
+ },
+ {
+  "word": "night",
+  "phonetic": "/naɪt/",
+  "gloss": "n. 夜；夜间",
+  "src": "zk"
+ },
+ {
+  "word": "no",
+  "phonetic": "/nəʊ/",
+  "gloss": "ad. 不,不是 a. 没有,无,不",
+  "src": "zk"
+ },
+ {
+  "word": "nobody",
+  "phonetic": "/ˈnəʊbədɪ/",
+  "gloss": "n. 渺小人物 pron. 没有人，谁也不",
+  "src": "zk"
+ },
+ {
+  "word": "nod",
+  "phonetic": "/nɔd/",
+  "gloss": "vi. 点头",
+  "src": "zk"
+ },
+ {
+  "word": "noise",
+  "phonetic": "/nɔɪz/",
+  "gloss": "n. 声音，噪声，喧闹声",
+  "src": "zk"
+ },
+ {
+  "word": "none",
+  "phonetic": "/nʌn/",
+  "gloss": "pron. 无任何东西, 无一人",
+  "src": "zk"
+ },
+ {
+  "word": "noodle",
+  "phonetic": "/ˈnuːd(ə)l/",
+  "gloss": "n. 面条",
+  "src": "zk"
+ },
+ {
+  "word": "noon",
+  "phonetic": "/nuːn/",
+  "gloss": "n. 中午，正午",
+  "src": "zk"
+ },
+ {
+  "word": "nor",
+  "phonetic": "/nɔː(r)/",
+  "gloss": "conj. 也不",
+  "src": "zk"
+ },
+ {
+  "word": "normal",
+  "phonetic": "/ˈnɔːm(ə)l/",
+  "gloss": "n.& a. 正常的（状态）",
+  "src": "zk"
+ },
+ {
+  "word": "north",
+  "phonetic": "/nɔːθ/",
+  "gloss": "a. 北的;朝北的 ad. 向（在,从）北方 n. 北;北方;北部",
+  "src": "zk"
+ },
+ {
+  "word": "nose",
+  "phonetic": "/nəʊz/",
+  "gloss": "n. 鼻子",
+  "src": "zk"
+ },
+ {
+  "word": "not",
+  "phonetic": "/nɔt/",
+  "gloss": "ad. 不，没",
+  "src": "zk"
+ },
+ {
+  "word": "note",
+  "phonetic": "/nəʊt/",
+  "gloss": "n. 便条，笔记，注释；钞票，音调",
+  "src": "zk"
+ },
+ {
+  "word": "notebook",
+  "phonetic": "/ˈnəʊtbʊk/",
+  "gloss": "n. 笔记簿",
+  "src": "zk"
+ },
+ {
+  "word": "nothing",
+  "phonetic": "/ˈnʌθɪŋ/",
+  "gloss": "n. 没有东西,没有什么",
+  "src": "zk"
+ },
+ {
+  "word": "notice",
+  "phonetic": "/ˈnəʊtɪs/",
+  "gloss": "n. 布告，通告；注意 vt. 注意，注意到",
+  "src": "zk"
+ },
+ {
+  "word": "novel",
+  "phonetic": "/ˈnɔv(ə)l/",
+  "gloss": "n.（长篇）小说",
+  "src": "zk"
+ },
+ {
+  "word": "now",
+  "phonetic": "/naʊ/",
+  "gloss": "ad. 现在",
+  "src": "zk"
+ },
+ {
+  "word": "number",
+  "phonetic": "/ˈnʌmbə(r)/",
+  "gloss": "n. 数,数字,号码,数量",
+  "src": "zk"
+ },
+ {
+  "word": "nurse",
+  "phonetic": "/nəːs/",
+  "gloss": "n. 护士；保姆；保育员",
+  "src": "zk"
+ },
+ {
+  "word": "o'clock",
+  "phonetic": "/əʃklɔk/",
+  "gloss": "n. 点钟",
+  "src": "zk"
+ },
+ {
+  "word": "object",
+  "phonetic": "/ˈɔbdʒɪkt/",
+  "gloss": "n. 物，物体；宾语",
+  "src": "zk"
+ },
+ {
+  "word": "ocean",
+  "phonetic": "/ˈəʊʃ(ə)n/",
+  "gloss": "n. 海洋",
+  "src": "zk"
+ },
+ {
+  "word": "of",
+  "phonetic": "/ɔv, əv; (US) ˈɔf/",
+  "gloss": "prep. ….的",
+  "src": "zk"
+ },
+ {
+  "word": "off",
+  "phonetic": "/ɔːf/",
+  "gloss": "prep. 离开,脱离,（走）开",
+  "src": "zk"
+ },
+ {
+  "word": "offer",
+  "phonetic": "/ˈɔfə(r)/",
+  "gloss": "n.& vt. 提供；建议",
+  "src": "zk"
+ },
+ {
+  "word": "office",
+  "phonetic": "/ˈɔfɪs/",
+  "gloss": "n. 办公室",
+  "src": "zk"
+ },
+ {
+  "word": "officer",
+  "phonetic": "/ˈɒfisә/",
+  "gloss": "n. 军官, 主管, 官员, 公务员；vt. 指挥",
+  "src": "ec"
+ },
+ {
+  "word": "often",
+  "phonetic": "/ˈɔf(ə)n; (US) ˈɔːfn/",
+  "gloss": "ad. 经常，常常",
+  "src": "zk"
+ },
+ {
+  "word": "oil",
+  "phonetic": "/ɔɪl/",
+  "gloss": "n. 油",
+  "src": "zk"
+ },
+ {
+  "word": "OK",
+  "phonetic": "/əʊˈkeɪ/",
+  "gloss": "ad.（口语）好,对,不错",
+  "src": "zk"
+ },
+ {
+  "word": "old",
+  "phonetic": "/əʊld/",
+  "gloss": "a. 老的，旧的",
+  "src": "zk"
+ },
+ {
+  "word": "Olympic",
+  "phonetic": "/əʊˈlɪmpɪk/",
+  "gloss": "a. & n. 奥林匹克",
+  "src": "zk"
+ },
+ {
+  "word": "on",
+  "phonetic": "/ɔn/",
+  "gloss": "prep. 在…上（时），关于 ad. 接通；进行下去；（电灯）开",
+  "src": "zk"
+ },
+ {
+  "word": "once",
+  "phonetic": "/wʌns/",
+  "gloss": "n.& ad. 一次,一度,从前 conj. 一旦",
+  "src": "zk"
+ },
+ {
+  "word": "onion",
+  "phonetic": "/ˈʌnjən/",
+  "gloss": "n. 洋葱；洋葱头",
+  "src": "zk"
+ },
+ {
+  "word": "online",
+  "phonetic": "",
+  "gloss": "[计] 联机",
+  "src": "ec"
+ },
+ {
+  "word": "only",
+  "phonetic": "/ˈəʊnlɪ/",
+  "gloss": "a. 惟一的，仅有的 ad. 仅仅，只，才",
+  "src": "zk"
+ },
+ {
+  "word": "open",
+  "phonetic": "/ˈəʊpən/",
+  "gloss": "a. 开着的,开的 vt. 开,打开",
+  "src": "zk"
+ },
+ {
+  "word": "opera",
+  "phonetic": "/ˈɔpərə/",
+  "gloss": "n. 歌剧",
+  "src": "zk"
+ },
+ {
+  "word": "operate",
+  "phonetic": "/ˈɔpəreɪt/",
+  "gloss": "v. 做手术，运转；实施，负责, 经营，管理",
+  "src": "zk"
+ },
+ {
+  "word": "opinion",
+  "phonetic": "/əˈpɪnjən/",
+  "gloss": "n. 看法，见解",
+  "src": "zk"
+ },
+ {
+  "word": "opposite",
+  "phonetic": "/ˈɒpәzit/",
+  "gloss": "a. 相对的, 相反的, 对面的；prep. 对面；n. 对立面",
+  "src": "ec"
+ },
+ {
+  "word": "or",
+  "phonetic": "/ə(r), ɔː(r)/",
+  "gloss": "conj. 或；就是；否则",
+  "src": "zk"
+ },
+ {
+  "word": "orange",
+  "phonetic": "/ˈɔrɪndʒ; (US) ˈɔːr-/",
+  "gloss": "n. 橘子，橙子，橘汁 a. 橘色的，橙色的",
+  "src": "zk"
+ },
+ {
+  "word": "order",
+  "phonetic": "/ˈɔːdə(r)/",
+  "gloss": "vt. 定购，定货；点菜n. 顺序",
+  "src": "zk"
+ },
+ {
+  "word": "organise",
+  "phonetic": "/ˈɒ:gәnaiz/",
+  "gloss": "vt. 组织, 有机化, 给予生机",
+  "src": "ec"
+ },
+ {
+  "word": "other",
+  "phonetic": "/ˈʌðə(r)/",
+  "gloss": "pron. 别人，别的东西 a. 别的,另外的",
+  "src": "zk"
+ },
+ {
+  "word": "our",
+  "phonetic": "/ˈaʊə(r)/",
+  "gloss": "pron. 我们的",
+  "src": "zk"
+ },
+ {
+  "word": "ours",
+  "phonetic": "/ˈaʊəz/",
+  "gloss": "pron. 我们的",
+  "src": "zk"
+ },
+ {
+  "word": "ourselves",
+  "phonetic": "/aʊəˈselvz/",
+  "gloss": "pron. 我们自己",
+  "src": "zk"
+ },
+ {
+  "word": "out",
+  "phonetic": "/aʊt/",
+  "gloss": "ad. 出外;在外,向外;熄",
+  "src": "zk"
+ },
+ {
+  "word": "outside",
+  "phonetic": "/aʊtˈsaɪd/",
+  "gloss": "n. 外面 ad. 在外面；向外面 prep. 在…外面",
+  "src": "zk"
+ },
+ {
+  "word": "oven",
+  "phonetic": "/ˈʌvәn/",
+  "gloss": "n. 烤箱, 灶, 子宫；[化] 烘箱",
+  "src": "ec"
+ },
+ {
+  "word": "over",
+  "phonetic": "/ˈəʊvə(r)/",
+  "gloss": "prep. 在…上方,越过,遍及 ad. 翻倒,遍布,越过,结束",
+  "src": "zk"
+ },
+ {
+  "word": "own",
+  "phonetic": "/əʊn/",
+  "gloss": "a. 自己的 v. 拥有,所有",
+  "src": "zk"
+ },
+ {
+  "word": "pack",
+  "phonetic": "/pæk/",
+  "gloss": "n. 包,捆;（猎犬、野兽的）一群 v. (为运输或储存而)打包",
+  "src": "zk"
+ },
+ {
+  "word": "packet",
+  "phonetic": "/ˈpækɪt/",
+  "gloss": "n. 小包裹，袋",
+  "src": "zk"
+ },
+ {
+  "word": "page",
+  "phonetic": "/peɪdʒ/",
+  "gloss": "n. 页，页码",
+  "src": "zk"
+ },
+ {
+  "word": "pain",
+  "phonetic": "/peɪn/",
+  "gloss": "n. 疼痛，疼",
+  "src": "zk"
+ },
+ {
+  "word": "paint",
+  "phonetic": "/peɪnt/",
+  "gloss": "n. 油漆 vt. 油漆,粉刷,绘画",
+  "src": "zk"
+ },
+ {
+  "word": "pair",
+  "phonetic": "/peə(r)/",
+  "gloss": "n. 一双，一对",
+  "src": "zk"
+ },
+ {
+  "word": "palace",
+  "phonetic": "/ˈpælɪs/",
+  "gloss": "n. 宫，宫殿",
+  "src": "zk"
+ },
+ {
+  "word": "pale",
+  "phonetic": "/peɪl/",
+  "gloss": "a. 苍白的，灰白的",
+  "src": "zk"
+ },
+ {
+  "word": "pancake",
+  "phonetic": "/ˈpænkeik/",
+  "gloss": "n. 薄烤饼, 薄煎饼, 烙饼",
+  "src": "ec"
+ },
+ {
+  "word": "panda",
+  "phonetic": "/ˈpændə/",
+  "gloss": "n. 熊猫",
+  "src": "zk"
+ },
+ {
+  "word": "paper",
+  "phonetic": "/ˈpeɪpə(r)/",
+  "gloss": "n. 纸；报纸",
+  "src": "zk"
+ },
+ {
+  "word": "paragraph",
+  "phonetic": "/ˈpærәgrɑ:f/",
+  "gloss": "n. 段落, 短评；vt. 将...分段, 分段落；vi. 写短讯",
+  "src": "ec"
+ },
+ {
+  "word": "pardon",
+  "phonetic": "/ˈpɑːd(ə)n/",
+  "gloss": "n. 原谅,宽恕,对不起",
+  "src": "zk"
+ },
+ {
+  "word": "parent",
+  "phonetic": "/ˈpeərənt/",
+  "gloss": "n. 父(母)，双亲",
+  "src": "zk"
+ },
+ {
+  "word": "park",
+  "phonetic": "/pɑːk/",
+  "gloss": "n. 公园 vt. 停放（汽车）",
+  "src": "zk"
+ },
+ {
+  "word": "part",
+  "phonetic": "/pɑːt/",
+  "gloss": "n. 部分；角色；部件；零件 a. 局部的；部分的",
+  "src": "zk"
+ },
+ {
+  "word": "partner",
+  "phonetic": "/ˈpɑ:tnә/",
+  "gloss": "n. 合伙人, 股东, 伙伴, 伴侣；vt. 与...合伙, 组成一对；vi. 做伙伴, 当助手",
+  "src": "ec"
+ },
+ {
+  "word": "party",
+  "phonetic": "/ˈpɑːtɪ/",
+  "gloss": "n. 聚会，晚会；党派",
+  "src": "zk"
+ },
+ {
+  "word": "pass",
+  "phonetic": "/pɑːs; (US) pæs/",
+  "gloss": "vt. 传，递；经过；通过",
+  "src": "zk"
+ },
+ {
+  "word": "passage",
+  "phonetic": "/ˈpæsɪdʒ/",
+  "gloss": "n.（文章等的）一节，一段；通道；走廊",
+  "src": "zk"
+ },
+ {
+  "word": "passenger",
+  "phonetic": "/ˈpæsɪndʒə(r)/",
+  "gloss": "n. 乘客，旅客",
+  "src": "zk"
+ },
+ {
+  "word": "passport",
+  "phonetic": "/ˈpɑːspɔːt; (US) ˈpæspɔːt/",
+  "gloss": "n. 护照",
+  "src": "zk"
+ },
+ {
+  "word": "past",
+  "phonetic": "/pɑːst; (US) pæst/",
+  "gloss": "ad. 过 n. 过去，昔日，往事 prep. 过…，走过某处",
+  "src": "zk"
+ },
+ {
+  "word": "patient",
+  "phonetic": "/ˈpeɪʃ(ə)nt/",
+  "gloss": "n. 病人",
+  "src": "zk"
+ },
+ {
+  "word": "pay",
+  "phonetic": "/peɪ/",
+  "gloss": "(paid, paid) v. 付钱，给…报酬 n. 工资",
+  "src": "zk"
+ },
+ {
+  "word": "PE",
+  "phonetic": "/pei/",
+  "gloss": "[计] 相位编码；[化] 磷脂酰乙醇胺",
+  "src": "ec"
+ },
+ {
+  "word": "peace",
+  "phonetic": "/piːs/",
+  "gloss": "n. 和平",
+  "src": "zk"
+ },
+ {
+  "word": "pear",
+  "phonetic": "/peə(r)/",
+  "gloss": "n. 梨子，梨树",
+  "src": "zk"
+ },
+ {
+  "word": "pen",
+  "phonetic": "/pen/",
+  "gloss": "n. 钢笔，笔",
+  "src": "zk"
+ },
+ {
+  "word": "pencil",
+  "phonetic": "/ˈpens(ə)l/",
+  "gloss": "n. 铅笔",
+  "src": "zk"
+ },
+ {
+  "word": "penguin",
+  "phonetic": "/ˈpengwin/",
+  "gloss": "n. 企鹅, 空军地勤人员",
+  "src": "ec"
+ },
+ {
+  "word": "people",
+  "phonetic": "/ˈpiːp(ə)l/",
+  "gloss": "n. 人，人们；人民",
+  "src": "zk"
+ },
+ {
+  "word": "pepper",
+  "phonetic": "/ˈpepə(r)/",
+  "gloss": "n. 胡椒粉",
+  "src": "zk"
+ },
+ {
+  "word": "perfect",
+  "phonetic": "/ˈpә:fikt/",
+  "gloss": "n. 完成时；a. 完美的, 完好的, 理想的, 熟练的, 精确的, 完成式的；vt. 使完美, 修改, 使精通, 改善, 使熟练",
+  "src": "ec"
+ },
+ {
+  "word": "perform",
+  "phonetic": "/pәˈfɒ:m/",
+  "gloss": "vt. 进行, 履行, 完成, 执行, 表演；vi. 行动, 工作, 执行, 演出",
+  "src": "ec"
+ },
+ {
+  "word": "perhaps",
+  "phonetic": "/pəˈhæps/",
+  "gloss": "ad. 可能，或",
+  "src": "zk"
+ },
+ {
+  "word": "period",
+  "phonetic": "/ˈpiәriәd/",
+  "gloss": "n. 时期, 节段, 节, 句点, 学时, 周期；a. 当时特有的, 过去某段时期的；interj. 就是这话, 就是这么回事",
+  "src": "ec"
+ },
+ {
+  "word": "person",
+  "phonetic": "/ˈpɜːs(ə)n/",
+  "gloss": "n. 人",
+  "src": "zk"
+ },
+ {
+  "word": "personal",
+  "phonetic": "/ˈpɜːsən(ə)l/",
+  "gloss": "a. 个人的，私人的",
+  "src": "zk"
+ },
+ {
+  "word": "pet",
+  "phonetic": "/pet/",
+  "gloss": "n. 宠物，爱畜",
+  "src": "zk"
+ },
+ {
+  "word": "phone",
+  "phonetic": "/fәun/",
+  "gloss": "n. 电话, 受话器, 耳机；vt. 打电话给；vi. 打电话",
+  "src": "ec"
+ },
+ {
+  "word": "photo",
+  "phonetic": "/ˈfәutәu/",
+  "gloss": "n. 相片, 照片, 逼真的描绘；v. 照相；a. 照相的, 摄影用的, 详细记录的, 逼真的, 酷似的",
+  "src": "ec"
+ },
+ {
+  "word": "physics",
+  "phonetic": "/ˈfɪzɪks/",
+  "gloss": "n. 物理（学）",
+  "src": "zk"
+ },
+ {
+  "word": "piano",
+  "phonetic": "/pɪˈænəʊ/",
+  "gloss": "n. 钢琴",
+  "src": "zk"
+ },
+ {
+  "word": "pick",
+  "phonetic": "/pɪk/",
+  "gloss": "v. 拾起，采集；挑选",
+  "src": "zk"
+ },
+ {
+  "word": "picnic",
+  "phonetic": "/ˈpɪknɪk/",
+  "gloss": "n.& v. 野餐",
+  "src": "zk"
+ },
+ {
+  "word": "picture",
+  "phonetic": "/ˈpɪktʃə(r)/",
+  "gloss": "n. 图片，画片，照片",
+  "src": "zk"
+ },
+ {
+  "word": "pie",
+  "phonetic": "/paɪ/",
+  "gloss": "n. 甜馅饼",
+  "src": "zk"
+ },
+ {
+  "word": "piece",
+  "phonetic": "/pɪs/",
+  "gloss": "n. 一块（片，张，件…）",
+  "src": "zk"
+ },
+ {
+  "word": "pig",
+  "phonetic": "/pɪg/",
+  "gloss": "n. 猪",
+  "src": "zk"
+ },
+ {
+  "word": "pill",
+  "phonetic": "/pɪl/",
+  "gloss": "n. 药丸，药片",
+  "src": "zk"
+ },
+ {
+  "word": "pilot",
+  "phonetic": "/ˈpaɪlət/",
+  "gloss": "n. 飞行员",
+  "src": "zk"
+ },
+ {
+  "word": "ping-pong",
+  "phonetic": "/pɪŋ-pɔɡ/",
+  "gloss": "n. 乒乓球",
+  "src": "zk"
+ },
+ {
+  "word": "pink",
+  "phonetic": "/pɪŋk/",
+  "gloss": "a. 粉红色的",
+  "src": "zk"
+ },
+ {
+  "word": "pioneer",
+  "phonetic": "/paɪəˈnɪə(r)/",
+  "gloss": "n. 先锋，开拓者",
+  "src": "zk"
+ },
+ {
+  "word": "pity",
+  "phonetic": "/ˈpɪtɪ/",
+  "gloss": "n. 怜悯，同情",
+  "src": "zk"
+ },
+ {
+  "word": "pizza",
+  "phonetic": "/ˈpi:tsә/",
+  "gloss": "n. 比萨饼",
+  "src": "ec"
+ },
+ {
+  "word": "place",
+  "phonetic": "/pleɪs/",
+  "gloss": "n. 地方，处所 v. 放置，安置，安排",
+  "src": "zk"
+ },
+ {
+  "word": "plan",
+  "phonetic": "/plæn/",
+  "gloss": "n.& v. 计划，打算",
+  "src": "zk"
+ },
+ {
+  "word": "plane",
+  "phonetic": "/pleɪn/",
+  "gloss": "n. 飞机",
+  "src": "zk"
+ },
+ {
+  "word": "planet",
+  "phonetic": "/ˈplænɪt/",
+  "gloss": "n. 行星",
+  "src": "zk"
+ },
+ {
+  "word": "plant",
+  "phonetic": "/plɑːnt; (US) ˈplænt/",
+  "gloss": "vt. 种植，播种 n. 植物",
+  "src": "zk"
+ },
+ {
+  "word": "plastic",
+  "phonetic": "/ˈplæstɪk/",
+  "gloss": "a. 塑料的",
+  "src": "zk"
+ },
+ {
+  "word": "plate",
+  "phonetic": "/pleɪt/",
+  "gloss": "n. 板；片；牌；盘子；盆子",
+  "src": "zk"
+ },
+ {
+  "word": "play",
+  "phonetic": "/pleɪ/",
+  "gloss": "v. 玩；打（球）；游戏；播放 n. 玩耍，戏剧",
+  "src": "zk"
+ },
+ {
+  "word": "playground",
+  "phonetic": "/ˈpleɪgraʊnd/",
+  "gloss": "n. 操场，运动场",
+  "src": "zk"
+ },
+ {
+  "word": "please",
+  "phonetic": "/pliːz/",
+  "gloss": "v. 请,使人高兴,使人满意",
+  "src": "zk"
+ },
+ {
+  "word": "pleasure",
+  "phonetic": "/ˈpleʒə/",
+  "gloss": "n. 高兴，愉快",
+  "src": "zk"
+ },
+ {
+  "word": "plenty",
+  "phonetic": "/plenti/",
+  "gloss": "n. 充足，大量",
+  "src": "zk"
+ },
+ {
+  "word": "pocket",
+  "phonetic": "/ˈpɔkɪt/",
+  "gloss": "n.（衣服的）口袋",
+  "src": "zk"
+ },
+ {
+  "word": "poem",
+  "phonetic": "/ˈpәuim/",
+  "gloss": "n. 诗, 诗般美的事物",
+  "src": "ec"
+ },
+ {
+  "word": "poet",
+  "phonetic": "/ˈpәuit/",
+  "gloss": "n. 诗人",
+  "src": "ec"
+ },
+ {
+  "word": "point",
+  "phonetic": "/pɔɪnt/",
+  "gloss": "v. 指，指向 n. 点；分数",
+  "src": "zk"
+ },
+ {
+  "word": "police",
+  "phonetic": "/pəˈliːs/",
+  "gloss": "n. 警察，警务人员",
+  "src": "zk"
+ },
+ {
+  "word": "policeman",
+  "phonetic": "/pəˈliːsmən/",
+  "gloss": "n. 警察,巡警 policewoman ( -women) n. 女警察",
+  "src": "zk"
+ },
+ {
+  "word": "policewoman",
+  "phonetic": "/pәˈli:swumәn/",
+  "gloss": "n. 女警察；[法] 女警察",
+  "src": "ec"
+ },
+ {
+  "word": "polite",
+  "phonetic": "/pəˈlaɪt/",
+  "gloss": "a. 有礼貌的,有教养的",
+  "src": "zk"
+ },
+ {
+  "word": "pollute",
+  "phonetic": "/pəˈluːt/",
+  "gloss": "vt. 污染",
+  "src": "zk"
+ },
+ {
+  "word": "pool",
+  "phonetic": "/puːl/",
+  "gloss": "n. 水塘，水池",
+  "src": "zk"
+ },
+ {
+  "word": "poor",
+  "phonetic": "/pʊə(r)/",
+  "gloss": "a. 贫穷；可怜；不好的,差的",
+  "src": "zk"
+ },
+ {
+  "word": "popular",
+  "phonetic": "/ˈpɔpjʊlə(r)/",
+  "gloss": "a. 流行,大众,受欢迎的",
+  "src": "zk"
+ },
+ {
+  "word": "population",
+  "phonetic": "/pɔpjʊˈleɪʃ(ə)n/",
+  "gloss": "n. 人口，人数",
+  "src": "zk"
+ },
+ {
+  "word": "pork",
+  "phonetic": "/pɔːk/",
+  "gloss": "n. 猪肉",
+  "src": "zk"
+ },
+ {
+  "word": "porridge",
+  "phonetic": "/ˈpɔrɪdʒ; (US) ˈpɔːrɪdʒ/",
+  "gloss": "n. 稀饭，粥",
+  "src": "zk"
+ },
+ {
+  "word": "position",
+  "phonetic": "/pәˈziʃәn/",
+  "gloss": "n. 位置, 地位, 身分, 形势, 姿势, 立场, 职位, 状态, 阵地；vt. 安置, 决定...的位置；[计] 位置",
+  "src": "ec"
+ },
+ {
+  "word": "positive",
+  "phonetic": "/ˈpɒzitiv/",
+  "gloss": "a. 肯定的, 积极的, 有把握的；[医] 正的, 阳性的",
+  "src": "ec"
+ },
+ {
+  "word": "possible",
+  "phonetic": "/ˈpɔsɪb(ə)l/",
+  "gloss": "a. 可能的",
+  "src": "zk"
+ },
+ {
+  "word": "post",
+  "phonetic": "/pəʊst/",
+  "gloss": "n. 邮政，邮寄，邮件 v. 投寄；邮寄",
+  "src": "zk"
+ },
+ {
+  "word": "postcard",
+  "phonetic": "/ˈpəʊstkɑːd/",
+  "gloss": "n. 明信片",
+  "src": "zk"
+ },
+ {
+  "word": "postman",
+  "phonetic": "/ˈpəʊstmən/",
+  "gloss": "n. 邮递员",
+  "src": "zk"
+ },
+ {
+  "word": "pot",
+  "phonetic": "/pɒt/",
+  "gloss": "n. 盆, 罐, 壶, 坩埚, 奖杯；vt. 装入盆中, 在锅中煮, 随手射击；vi. 随手射击",
+  "src": "ec"
+ },
+ {
+  "word": "potato",
+  "phonetic": "/pəʊteɪtəʊ/",
+  "gloss": "n. 土豆，马铃薯",
+  "src": "zk"
+ },
+ {
+  "word": "pound",
+  "phonetic": "/paund/",
+  "gloss": "n. 磅；英镑",
+  "src": "zk"
+ },
+ {
+  "word": "pour",
+  "phonetic": "/paʊ(r)/",
+  "gloss": "vi. 倾泻，不断流出",
+  "src": "zk"
+ },
+ {
+  "word": "power",
+  "phonetic": "/ˈpauә/",
+  "gloss": "n. 力, 体力, 力量, 势力, 动力, 权力, 强国, 乘方, 强度, 幂, 功率；vt. 使...有力量, 供以动力, 激励；[计] 乘幂",
+  "src": "ec"
+ },
+ {
+  "word": "practice",
+  "phonetic": "/ˈpræktis/",
+  "gloss": "n. 实践, 练习, 实行, 惯例, 习惯, 开业；v. 实践, 实行, 练习, 实习, 业务",
+  "src": "ec"
+ },
+ {
+  "word": "praise",
+  "phonetic": "/preɪz/",
+  "gloss": "n.& vt. 赞扬，表扬",
+  "src": "zk"
+ },
+ {
+  "word": "prefer",
+  "phonetic": "/prɪˈfəː (r)/",
+  "gloss": "vt.宁愿（选择）,更喜欢",
+  "src": "zk"
+ },
+ {
+  "word": "prepare",
+  "phonetic": "/prɪˈpeə(r)/",
+  "gloss": "vt. 准备,预备,调制,配制",
+  "src": "zk"
+ },
+ {
+  "word": "present",
+  "phonetic": "/ˈprez(ə)nt/",
+  "gloss": "a. 出现的，出席的 n. 礼物，赠品 vt. 呈奉，奉送",
+  "src": "zk"
+ },
+ {
+  "word": "president",
+  "phonetic": "/ˈprezidәnt/",
+  "gloss": "n. 总统, 总裁, 董事长, (学院)院长, (大学)校长, 主管人, 主持人；[经] 总经理, 董事长, 总裁",
+  "src": "ec"
+ },
+ {
+  "word": "press",
+  "phonetic": "/pres/",
+  "gloss": "vt. 压,按 n. 新闻界,出版社",
+  "src": "zk"
+ },
+ {
+  "word": "pressure",
+  "phonetic": "/ˈpreʃә/",
+  "gloss": "n. 压, 榨, 按, 强制, 压力, 压迫, 压强；vt. 迫使, 使增压, 密封",
+  "src": "ec"
+ },
+ {
+  "word": "pretty",
+  "phonetic": "/ˈprɪtɪ/",
+  "gloss": "a. 漂亮的，俊俏的",
+  "src": "zk"
+ },
+ {
+  "word": "price",
+  "phonetic": "/praɪs/",
+  "gloss": "n. 价格，价钱",
+  "src": "zk"
+ },
+ {
+  "word": "pride",
+  "phonetic": "/praɪd/",
+  "gloss": "n. 自豪，骄傲",
+  "src": "zk"
+ },
+ {
+  "word": "primary",
+  "phonetic": "/ˈpraimәri/",
+  "gloss": "n. 最主要者, 原色；a. 主要的, 初期的, 根本的, 原始的, 首要的, 基本的；[计] 初等量",
+  "src": "ec"
+ },
+ {
+  "word": "prince",
+  "phonetic": "/prins/",
+  "gloss": "n. 王子, 亲王, 国君, 贵族, 诸侯, 有权势的大人物",
+  "src": "ec"
+ },
+ {
+  "word": "princess",
+  "phonetic": "/ˈprinsis/",
+  "gloss": "n. 公主, 王妃, 女巨头",
+  "src": "ec"
+ },
+ {
+  "word": "print",
+  "phonetic": "/prɪnt/",
+  "gloss": "vt. 印刷",
+  "src": "zk"
+ },
+ {
+  "word": "private",
+  "phonetic": "/ˈpraivit/",
+  "gloss": "a. 私人的, 秘密的, 私立的, 隐蔽的；n. 士兵, 隐士, 阴部；[计] 私人的",
+  "src": "ec"
+ },
+ {
+  "word": "prize",
+  "phonetic": "/praɪz/",
+  "gloss": "n. 奖赏，奖品",
+  "src": "zk"
+ },
+ {
+  "word": "probably",
+  "phonetic": "/ˈprɔbəb(ə)lɪ/",
+  "gloss": "ad. 很可能，大概",
+  "src": "zk"
+ },
+ {
+  "word": "problem",
+  "phonetic": "/ˈprɔbləm/",
+  "gloss": "n. 问题，难题",
+  "src": "zk"
+ },
+ {
+  "word": "produce",
+  "phonetic": "/prəˈdjuːs; (US) -ˈduːs/",
+  "gloss": "vt. 生产；制造",
+  "src": "zk"
+ },
+ {
+  "word": "product",
+  "phonetic": "/ˈprɒdʌkt/",
+  "gloss": "n. 产品, 结果, 乘积；[化] 生产物",
+  "src": "ec"
+ },
+ {
+  "word": "programme",
+  "phonetic": "/ˈprəʊɡræm/",
+  "gloss": "n. 节目；项目",
+  "src": "zk"
+ },
+ {
+  "word": "progress",
+  "phonetic": "/ˈprəʊɡres; (US) ˈprɔɡres/",
+  "gloss": "n. 进步,上进 vi. 进展,进行",
+  "src": "zk"
+ },
+ {
+  "word": "project",
+  "phonetic": "/ˈprɒdʒekt/",
+  "gloss": "n. 计划, 设计, 事业；vt. 计划, 设计, 投掷, 发射, 使凸出, 放映；vi. 凸出",
+  "src": "ec"
+ },
+ {
+  "word": "promise",
+  "phonetic": "/ˈprɔmɪs/",
+  "gloss": "n.& vi. 答应，允诺",
+  "src": "zk"
+ },
+ {
+  "word": "pronounce",
+  "phonetic": "/prəˈnaʊns/",
+  "gloss": "vt. 发音",
+  "src": "zk"
+ },
+ {
+  "word": "proper",
+  "phonetic": "/ˈprɔpə(r)/",
+  "gloss": "a. 恰当的，合适的",
+  "src": "zk"
+ },
+ {
+  "word": "protect",
+  "phonetic": "/prəˈtekt/",
+  "gloss": "vt. 保护",
+  "src": "zk"
+ },
+ {
+  "word": "proud",
+  "phonetic": "/praʊd/",
+  "gloss": "a. 自豪的；骄傲的",
+  "src": "zk"
+ },
+ {
+  "word": "prove",
+  "phonetic": "/pru:v/",
+  "gloss": "vt. 证明, 查验, 检验, 勘探, 显示；vi. 证明是",
+  "src": "ec"
+ },
+ {
+  "word": "provide",
+  "phonetic": "/prəˈvaɪd/",
+  "gloss": "vt. 提供",
+  "src": "zk"
+ },
+ {
+  "word": "public",
+  "phonetic": "/ˈpʌblɪk/",
+  "gloss": "a. 公共,公众的 n. 公众",
+  "src": "zk"
+ },
+ {
+  "word": "publish",
+  "phonetic": "/ˈpʌbliʃ/",
+  "gloss": "vt. 出版, 发行, 公开, 发表, 宣传, 公布；vi. 出版, 发行",
+  "src": "ec"
+ },
+ {
+  "word": "pull",
+  "phonetic": "/pʊl/",
+  "gloss": "拉，拖 n. 拉力，引力",
+  "src": "zk"
+ },
+ {
+  "word": "punish",
+  "phonetic": "/ˈpʌniʃ/",
+  "gloss": "vt. 处罚, 惩罚, 严厉对待；vi. 惩罚",
+  "src": "ec"
+ },
+ {
+  "word": "purple",
+  "phonetic": "/ˈpɜːp(ə)l/",
+  "gloss": "n. / a. 紫色",
+  "src": "zk"
+ },
+ {
+  "word": "purpose",
+  "phonetic": "/ˈpә:pәs/",
+  "gloss": "n. 目的, 意向, 决心, 用途, 效果, 论题；vt. 意欲, 企图, 计划",
+  "src": "ec"
+ },
+ {
+  "word": "push",
+  "phonetic": "/pʊʃ/",
+  "gloss": "n.& v. 推",
+  "src": "zk"
+ },
+ {
+  "word": "put",
+  "phonetic": "/pʊt/",
+  "gloss": "vt. 放，摆",
+  "src": "zk"
+ },
+ {
+  "word": "quality",
+  "phonetic": "/ˈkwɒlәti/",
+  "gloss": "n. 品质, 特性, 才能, 质量；a. 优质的；[计] 品质",
+  "src": "ec"
+ },
+ {
+  "word": "quarter",
+  "phonetic": "/ˈkwɔːtə(r)/",
+  "gloss": "n. 四分之一，一刻钟",
+  "src": "zk"
+ },
+ {
+  "word": "queen",
+  "phonetic": "/kwiːn/",
+  "gloss": "n. 皇后，女王",
+  "src": "zk"
+ },
+ {
+  "word": "question",
+  "phonetic": "/ˈkwestʃ(ə)n/",
+  "gloss": "vt. 询问 n. 问题",
+  "src": "zk"
+ },
+ {
+  "word": "quick",
+  "phonetic": "/kwɪk/",
+  "gloss": "a. 快；敏捷的；急剧的",
+  "src": "zk"
+ },
+ {
+  "word": "quiet",
+  "phonetic": "/ˈkwaɪət/",
+  "gloss": "a. 安静的；寂静的",
+  "src": "zk"
+ },
+ {
+  "word": "quite",
+  "phonetic": "/kwaɪt/",
+  "gloss": "ad. 完全，十分",
+  "src": "zk"
+ },
+ {
+  "word": "rabbit",
+  "phonetic": "/ˈræbɪt/",
+  "gloss": "n. 兔，家兔",
+  "src": "zk"
+ },
+ {
+  "word": "race",
+  "phonetic": "/reɪs/",
+  "gloss": "n. 种族，民族 v.（速度）竞赛，比赛 n. 赛跑，竞赛",
+  "src": "zk"
+ },
+ {
+  "word": "radio",
+  "phonetic": "/reɪdɪəʊ/",
+  "gloss": "n. 无线电，收音机",
+  "src": "zk"
+ },
+ {
+  "word": "railway",
+  "phonetic": "/ˈreɪlweɪ/",
+  "gloss": "n. 铁路；铁道",
+  "src": "zk"
+ },
+ {
+  "word": "rain",
+  "phonetic": "/reɪn/",
+  "gloss": "n. 雨，雨水 vi. 下雨",
+  "src": "zk"
+ },
+ {
+  "word": "rainbow",
+  "phonetic": "/ˈreinbәu/",
+  "gloss": "n. 彩虹；a. 五彩缤纷的",
+  "src": "ec"
+ },
+ {
+  "word": "raise",
+  "phonetic": "/reɪz/",
+  "gloss": "vt. 使升高；饲养",
+  "src": "zk"
+ },
+ {
+  "word": "rapid",
+  "phonetic": "/ˈræpid/",
+  "gloss": "a. 迅速的, 飞快的, 急促的, 陡的；n. 急流",
+  "src": "ec"
+ },
+ {
+  "word": "rather",
+  "phonetic": "/ˈrɑːðə; (US) ˈræðər/",
+  "gloss": "ad. 相当，宁可",
+  "src": "zk"
+ },
+ {
+  "word": "reach",
+  "phonetic": "/riːtʃ/",
+  "gloss": "v. 到达,伸手(脚)够到",
+  "src": "zk"
+ },
+ {
+  "word": "read",
+  "phonetic": "/riːd/",
+  "gloss": "v. 读；朗读",
+  "src": "zk"
+ },
+ {
+  "word": "ready",
+  "phonetic": "/ˈredɪ/",
+  "gloss": "a. 准备好的",
+  "src": "zk"
+ },
+ {
+  "word": "real",
+  "phonetic": "/riːl/",
+  "gloss": "a. 真实的，确实的",
+  "src": "zk"
+ },
+ {
+  "word": "realise",
+  "phonetic": "/ˈrɪəlaɪz/",
+  "gloss": "vt. 认识到,实现",
+  "src": "zk"
+ },
+ {
+  "word": "really",
+  "phonetic": "/ˈrɪəlɪ/",
+  "gloss": "ad. 真正地；到底；确实",
+  "src": "zk"
+ },
+ {
+  "word": "reason",
+  "phonetic": "/ˈriːz(ə)n/",
+  "gloss": "n. 理由,原因",
+  "src": "zk"
+ },
+ {
+  "word": "receive",
+  "phonetic": "/rɪˈsiːv/",
+  "gloss": "v. 收到，得到",
+  "src": "zk"
+ },
+ {
+  "word": "recent",
+  "phonetic": "/ˈriːsənt/",
+  "gloss": "a. 近来的，最近的",
+  "src": "zk"
+ },
+ {
+  "word": "recognise",
+  "phonetic": "/ˈrekә^naiz/",
+  "gloss": "vt. 认识, 辩认, 认出, 承认, 认可, 清楚地认识到, 自认, 公认, 赏识, 准许某人发言",
+  "src": "ec"
+ },
+ {
+  "word": "recommend",
+  "phonetic": "/.rekәˈmend/",
+  "gloss": "vt. 推荐, 介绍, 劝告, 使受欢迎, 托付；[经] 建议, 推荐",
+  "src": "ec"
+ },
+ {
+  "word": "record",
+  "phonetic": "/ˈrekɔːd; (US) ˈrekərd/",
+  "gloss": "n. 记录；唱片",
+  "src": "zk"
+ },
+ {
+  "word": "recycle",
+  "phonetic": "/riːˈsaɪk(ə)l/",
+  "gloss": "vt. 回收；再循环",
+  "src": "zk"
+ },
+ {
+  "word": "red",
+  "phonetic": "/red/",
+  "gloss": "n. 红色 a. 红色的",
+  "src": "zk"
+ },
+ {
+  "word": "reduce",
+  "phonetic": "/riˈdju:s/",
+  "gloss": "vt. 减少, 分解, 降低, 使衰退, 把...分解, 把...归纳；vi. 减少, 减肥, 缩小；[计] 缩小",
+  "src": "ec"
+ },
+ {
+  "word": "refuse",
+  "phonetic": "/rɪˈfjuːz/",
+  "gloss": "vi. 拒绝，不愿",
+  "src": "zk"
+ },
+ {
+  "word": "regret",
+  "phonetic": "/rɪˈɡret/",
+  "gloss": "n./ vt. 可惜,遗憾;痛惜;哀悼",
+  "src": "zk"
+ },
+ {
+  "word": "relationship",
+  "phonetic": "/riˈleiʃәnʃip/",
+  "gloss": "n. 关系, 关联；[医] 关系",
+  "src": "ec"
+ },
+ {
+  "word": "relative",
+  "phonetic": "/ˈrelәtiv/",
+  "gloss": "n. 亲戚, 关系词；a. 有关系的, 相对的, 比较的",
+  "src": "ec"
+ },
+ {
+  "word": "relax",
+  "phonetic": "/rɪˈlæks/",
+  "gloss": "v.（使）放松，轻松",
+  "src": "zk"
+ },
+ {
+  "word": "remain",
+  "phonetic": "/rɪˈmeɪn/",
+  "gloss": "vt. 余下,留下 vi. 保持,仍是",
+  "src": "zk"
+ },
+ {
+  "word": "remember",
+  "phonetic": "/rɪˈmembə(r)/",
+  "gloss": "v. 记得，想起",
+  "src": "zk"
+ },
+ {
+  "word": "remind",
+  "phonetic": "/riˈmaind/",
+  "gloss": "vt. 提醒, 使想起",
+  "src": "ec"
+ },
+ {
+  "word": "repair",
+  "phonetic": "/rɪˈpeə(r)/",
+  "gloss": "n.& vt. 修理；修补",
+  "src": "zk"
+ },
+ {
+  "word": "repeat",
+  "phonetic": "/rɪˈpiːt/",
+  "gloss": "vt. 重说，重做",
+  "src": "zk"
+ },
+ {
+  "word": "reply",
+  "phonetic": "/rɪˈplaɪ/",
+  "gloss": "n. 回答，答复",
+  "src": "zk"
+ },
+ {
+  "word": "report",
+  "phonetic": "/rɪˈpɔːt/",
+  "gloss": "n.& v. 报道，报告",
+  "src": "zk"
+ },
+ {
+  "word": "require",
+  "phonetic": "/riˈkwaiә/",
+  "gloss": "vt. 需要, 命令, 要求；[法] 需要, 要求, 命令",
+  "src": "ec"
+ },
+ {
+  "word": "research",
+  "phonetic": "/rɪˈsɜːtʃ/",
+  "gloss": "n. 研究，调查",
+  "src": "zk"
+ },
+ {
+  "word": "respect",
+  "phonetic": "/riˈspekt/",
+  "gloss": "n. 尊敬, 尊重, 问候；vt. 尊敬, 注意, 遵守",
+  "src": "ec"
+ },
+ {
+  "word": "responsible",
+  "phonetic": "/riˈspɒnsәbl/",
+  "gloss": "a. 有责任的, 负责的, 责任重大的；[法] 应负责任的, 有责任的, 能履行责任的",
+  "src": "ec"
+ },
+ {
+  "word": "rest",
+  "phonetic": "/rest/",
+  "gloss": "n. 休息；剩余的部分，其余的人（物） vi. 休息，歇息",
+  "src": "zk"
+ },
+ {
+  "word": "restaurant",
+  "phonetic": "/ˈrestərɔnt; (US) ˈrestərənt/",
+  "gloss": "n. 饭馆, 饭店",
+  "src": "zk"
+ },
+ {
+  "word": "result",
+  "phonetic": "/rɪˈzʌlt/",
+  "gloss": "n. 结果，效果",
+  "src": "zk"
+ },
+ {
+  "word": "return",
+  "phonetic": "/rɪˈtɜːn/",
+  "gloss": "v. 归还",
+  "src": "zk"
+ },
+ {
+  "word": "review",
+  "phonetic": "/rɪˈvjuː/",
+  "gloss": "vt. 重新调查；回顾；复习 n. 复查；复习；评论",
+  "src": "zk"
+ },
+ {
+  "word": "rice",
+  "phonetic": "/raɪs/",
+  "gloss": "n. 稻米；米饭",
+  "src": "zk"
+ },
+ {
+  "word": "rich",
+  "phonetic": "/rɪtʃ/",
+  "gloss": "a. 富裕的，有钱的",
+  "src": "zk"
+ },
+ {
+  "word": "ride",
+  "phonetic": "/raɪd/",
+  "gloss": "v. 骑（马、自行车）；乘车 n. 乘车旅行",
+  "src": "zk"
+ },
+ {
+  "word": "right",
+  "phonetic": "/raɪt/",
+  "gloss": "n. 权利 a. 对,正确的 ad. 正确地,恰恰,完全地 a. 右,右边的",
+  "src": "zk"
+ },
+ {
+  "word": "ring",
+  "phonetic": "/rɪŋ/",
+  "gloss": "v.（钟、铃等）响；打电话 n. 铃声 n. 环形物（如环、圈、戒指等）",
+  "src": "zk"
+ },
+ {
+  "word": "rise",
+  "phonetic": "/raɪz/",
+  "gloss": "vi. 上升，上涨",
+  "src": "zk"
+ },
+ {
+  "word": "risk",
+  "phonetic": "/risk/",
+  "gloss": "n. 冒险, 危险, 保险额；vt. 冒...的危险, 冒险干",
+  "src": "ec"
+ },
+ {
+  "word": "river",
+  "phonetic": "/ˈrɪvə(r)/",
+  "gloss": "n. 江；河；水道；巨流",
+  "src": "zk"
+ },
+ {
+  "word": "road",
+  "phonetic": "/rəud/",
+  "gloss": "n. 路，道路",
+  "src": "zk"
+ },
+ {
+  "word": "robot",
+  "phonetic": "/ˈrəubɔt/",
+  "gloss": "n. 机器人",
+  "src": "zk"
+ },
+ {
+  "word": "rock",
+  "phonetic": "/rɔk/",
+  "gloss": "n. 岩石,大石头 vt. 摇,摇晃",
+  "src": "zk"
+ },
+ {
+  "word": "rocket",
+  "phonetic": "/ˈrɒkit/",
+  "gloss": "n. 火箭, 烟火；vi. 急升, 猛涨, 飞驰；vt. 用火箭运载",
+  "src": "ec"
+ },
+ {
+  "word": "role",
+  "phonetic": "/rәul/",
+  "gloss": "n. 角色, 职责, 任务；[医] 作用, 功用",
+  "src": "ec"
+ },
+ {
+  "word": "room",
+  "phonetic": "/rum/",
+  "gloss": "n. 房间,室;空间;地方",
+  "src": "zk"
+ },
+ {
+  "word": "rope",
+  "phonetic": "/rәup/",
+  "gloss": "n. 绳, 索, 粗绳, 绞索, 决窍；vt. 捆, 缚, 绑, 圈起, 以绳将...系住；vi. 拧成绳状",
+  "src": "ec"
+ },
+ {
+  "word": "rose",
+  "phonetic": "/rəuz/",
+  "gloss": "n. 玫瑰花",
+  "src": "zk"
+ },
+ {
+  "word": "round",
+  "phonetic": "/raund/",
+  "gloss": "ad. 转过来 prep. 环绕一周，围着 a. 圆的；球形的",
+  "src": "zk"
+ },
+ {
+  "word": "row",
+  "phonetic": "/rəu/",
+  "gloss": "n.（一）排,（一）行 v. 划船",
+  "src": "zk"
+ },
+ {
+  "word": "rubbish",
+  "phonetic": "/ˈrʌbiːʃ/",
+  "gloss": "n. 垃圾；废物",
+  "src": "zk"
+ },
+ {
+  "word": "rule",
+  "phonetic": "/ruːl/",
+  "gloss": "n. 规则,规定 vt. 统治,支配",
+  "src": "zk"
+ },
+ {
+  "word": "ruler",
+  "phonetic": "/ˈruːlə(r)/",
+  "gloss": "n. 统治者；直尺",
+  "src": "zk"
+ },
+ {
+  "word": "run",
+  "phonetic": "/rʌn/",
+  "gloss": "vi. 跑，奔跑；（颜色）褪色",
+  "src": "zk"
+ },
+ {
+  "word": "rush",
+  "phonetic": "/rʌʃ/",
+  "gloss": "vi. 冲，奔跑",
+  "src": "zk"
+ },
+ {
+  "word": "sad",
+  "phonetic": "/sæd/",
+  "gloss": "a.（使人）悲伤的",
+  "src": "zk"
+ },
+ {
+  "word": "safe",
+  "phonetic": "/seɪf/",
+  "gloss": "a. 安全的 n. 保险柜",
+  "src": "zk"
+ },
+ {
+  "word": "safety",
+  "phonetic": "/ˈseɪftɪ/",
+  "gloss": "n. 安全，保险",
+  "src": "zk"
+ },
+ {
+  "word": "salad",
+  "phonetic": "/ˈsæləd/",
+  "gloss": "n. 色拉",
+  "src": "zk"
+ },
+ {
+  "word": "sale",
+  "phonetic": "/seɪl/",
+  "gloss": "n. 卖，出售",
+  "src": "zk"
+ },
+ {
+  "word": "salt",
+  "phonetic": "/sɔːlt, sɔlt/",
+  "gloss": "n. 盐",
+  "src": "zk"
+ },
+ {
+  "word": "same",
+  "phonetic": "/seɪm/",
+  "gloss": "n. 同样的事 a. 同样的,同一",
+  "src": "zk"
+ },
+ {
+  "word": "sand",
+  "phonetic": "/sænd/",
+  "gloss": "n. 沙，沙子",
+  "src": "zk"
+ },
+ {
+  "word": "sandwich",
+  "phonetic": "/ˈsænwɪdʒ/",
+  "gloss": "n. 三明治（夹心面包片）",
+  "src": "zk"
+ },
+ {
+  "word": "satisfy",
+  "phonetic": "/ˈsætɪsfaɪ/",
+  "gloss": "vt. 满足，使满意",
+  "src": "zk"
+ },
+ {
+  "word": "save",
+  "phonetic": "/seɪv/",
+  "gloss": "vt. 救，挽救，节省",
+  "src": "zk"
+ },
+ {
+  "word": "say",
+  "phonetic": "/seɪ/",
+  "gloss": "vt. 说，讲",
+  "src": "zk"
+ },
+ {
+  "word": "scare",
+  "phonetic": "/skєә/",
+  "gloss": "n. 惊吓, 恐慌；vt. 惊吓, 使恐慌；vi. 受惊",
+  "src": "ec"
+ },
+ {
+  "word": "scarf",
+  "phonetic": "/skɑ:f/",
+  "gloss": "n. 围巾, 头巾, 领带, 领巾, 嵌接；vt. 用围巾围, 嵌接",
+  "src": "ec"
+ },
+ {
+  "word": "school",
+  "phonetic": "/skuːl/",
+  "gloss": "n. 学校",
+  "src": "zk"
+ },
+ {
+  "word": "schoolbag",
+  "phonetic": "/'sku:lbæg/",
+  "gloss": "n. 书包",
+  "src": "zk"
+ },
+ {
+  "word": "science",
+  "phonetic": "/ˈsaɪəns/",
+  "gloss": "n. 科学，自然科学",
+  "src": "zk"
+ },
+ {
+  "word": "scientist",
+  "phonetic": "/ˈsaɪəntɪst/",
+  "gloss": "n. 科学家",
+  "src": "zk"
+ },
+ {
+  "word": "scissors",
+  "phonetic": "/ˈsɪzəz/",
+  "gloss": "n. 剪刀，剪子",
+  "src": "zk"
+ },
+ {
+  "word": "score",
+  "phonetic": "/skɔː(r)/",
+  "gloss": "n.& v. 得分，分数,二十",
+  "src": "zk"
+ },
+ {
+  "word": "screen",
+  "phonetic": "/skriːn/",
+  "gloss": "n. 幕，荧光屏",
+  "src": "zk"
+ },
+ {
+  "word": "sea",
+  "phonetic": "/siː/",
+  "gloss": "n. 海，海洋",
+  "src": "zk"
+ },
+ {
+  "word": "search",
+  "phonetic": "/sɜːtʃ/",
+  "gloss": "n.& v. 搜寻，搜查",
+  "src": "zk"
+ },
+ {
+  "word": "season",
+  "phonetic": "/ˈsiːz(ə)n/",
+  "gloss": "n. 季；季节",
+  "src": "zk"
+ },
+ {
+  "word": "seat",
+  "phonetic": "/siːt/",
+  "gloss": "n. 座位，座",
+  "src": "zk"
+ },
+ {
+  "word": "secret",
+  "phonetic": "/ˈsiːkrɪt/",
+  "gloss": "n. 秘密，内情",
+  "src": "zk"
+ },
+ {
+  "word": "see",
+  "phonetic": "/siː/",
+  "gloss": "vt. 看见，看到；领会；拜会",
+  "src": "zk"
+ },
+ {
+  "word": "seem",
+  "phonetic": "/siːm/",
+  "gloss": "v. 似乎，好像",
+  "src": "zk"
+ },
+ {
+  "word": "seldom",
+  "phonetic": "/ˈseldəm/",
+  "gloss": "ad. 很少，不常",
+  "src": "zk"
+ },
+ {
+  "word": "sell",
+  "phonetic": "/sel/",
+  "gloss": "v. 卖，售",
+  "src": "zk"
+ },
+ {
+  "word": "send",
+  "phonetic": "/send/",
+  "gloss": "v. 打发，派遣；送，邮寄",
+  "src": "zk"
+ },
+ {
+  "word": "sense",
+  "phonetic": "/sens/",
+  "gloss": "n. 感应, 感觉, 感官, 意识, 观念, 情理, 知觉, 理智；vt. 感觉, 觉察, 检测；[计] 阅读",
+  "src": "ec"
+ },
+ {
+  "word": "sentence",
+  "phonetic": "/ˈsent(ə)ns/",
+  "gloss": "n. 句子",
+  "src": "zk"
+ },
+ {
+  "word": "separate",
+  "phonetic": "/ˈsepərət/",
+  "gloss": "v. 使分开，使分离 a. 单独的，分开的",
+  "src": "zk"
+ },
+ {
+  "word": "serious",
+  "phonetic": "/ˈsɪərɪəs/",
+  "gloss": "a. 严肃的,严重的,认真的",
+  "src": "zk"
+ },
+ {
+  "word": "serve",
+  "phonetic": "/sɜːv/",
+  "gloss": "vt. 招待（顾客等）,服务",
+  "src": "zk"
+ },
+ {
+  "word": "service",
+  "phonetic": "/ˈsә:vis/",
+  "gloss": "n. 服务, 贡献, 雇佣, 公职, 服役, 功劳, 仪式, 送达, 行政部门；vt. 保养, 维修；a. 武装部队的, 服务性的, 仆人的, 耐用的",
+  "src": "ec"
+ },
+ {
+  "word": "set",
+  "phonetic": "/set/",
+  "gloss": "vt. 释放，安置 n. 装备，设备",
+  "src": "zk"
+ },
+ {
+  "word": "several",
+  "phonetic": "/ˈsevr(ə)l/",
+  "gloss": "pron. 几个,数个 a. 若干",
+  "src": "zk"
+ },
+ {
+  "word": "shake",
+  "phonetic": "/ʃeik/",
+  "gloss": "n. 摇动, 震动；vt. 摇动, 动摇, 使震动, 挥舞；vi. 震动, 发抖, 动摇",
+  "src": "ec"
+ },
+ {
+  "word": "shall",
+  "phonetic": "/ʃæl, ʃ(ə)l/",
+  "gloss": "v. aux.（表示将来）将要，会；…好吗",
+  "src": "zk"
+ },
+ {
+  "word": "shame",
+  "phonetic": "/ʃeim/",
+  "gloss": "n. 羞耻, 羞愧, 耻辱；vt. 使羞愧, 侮辱",
+  "src": "ec"
+ },
+ {
+  "word": "shape",
+  "phonetic": "/ʃeɪp/",
+  "gloss": "n. 形状，外形 v. 使成型，制造，塑造",
+  "src": "zk"
+ },
+ {
+  "word": "share",
+  "phonetic": "/ʃeə(r)/",
+  "gloss": "vt. 分享，共同使用",
+  "src": "zk"
+ },
+ {
+  "word": "shark",
+  "phonetic": "/ʃɑ:k/",
+  "gloss": "n. 鲨鱼, 骗子；v. 诈骗",
+  "src": "ec"
+ },
+ {
+  "word": "she",
+  "phonetic": "/ʃiː/",
+  "gloss": "pron. 她",
+  "src": "zk"
+ },
+ {
+  "word": "sheep",
+  "phonetic": "/ʃiːp/",
+  "gloss": "n.（绵）羊；羊皮；驯服者",
+  "src": "zk"
+ },
+ {
+  "word": "shelf",
+  "phonetic": "/ʃelf/",
+  "gloss": "n. 架子；搁板；格层；礁；陆架",
+  "src": "zk"
+ },
+ {
+  "word": "shine",
+  "phonetic": "/ʃaɪn/",
+  "gloss": "n. 光泽；光彩；阳光；晴天；光(亮)",
+  "src": "zk"
+ },
+ {
+  "word": "ship",
+  "phonetic": "/ʃɪp/",
+  "gloss": "n. 船，轮船 vi. 用船装运",
+  "src": "zk"
+ },
+ {
+  "word": "shirt",
+  "phonetic": "/ʃɜːt/",
+  "gloss": "n. 男衬衫",
+  "src": "zk"
+ },
+ {
+  "word": "shock",
+  "phonetic": "/ʃɒk/",
+  "gloss": "n. 震动, 冲突, 震惊, 冲击, 突击, 禾束堆, 休克, 长毛狗；vt. 使震动, 使休克, 使受电击, 震惊得；vi. 震动, 吓人",
+  "src": "ec"
+ },
+ {
+  "word": "shoe",
+  "phonetic": "/ʃuː/",
+  "gloss": "n. 鞋",
+  "src": "zk"
+ },
+ {
+  "word": "shoot",
+  "phonetic": "/ʃuːt/",
+  "gloss": "(shot, shot) vt. 射击，射中，发射",
+  "src": "zk"
+ },
+ {
+  "word": "shop",
+  "phonetic": "/ʃɔp/",
+  "gloss": "vi. 买东西 n. 商店,车间",
+  "src": "zk"
+ },
+ {
+  "word": "short",
+  "phonetic": "/ʃɔːt/",
+  "gloss": "a. 短的；矮的",
+  "src": "zk"
+ },
+ {
+  "word": "shorts",
+  "phonetic": "/ʃɔ:ts/",
+  "gloss": "n. 短裤, (美)男人的短衬裤；[经] 空头户, 空头, 短期债券",
+  "src": "ec"
+ },
+ {
+  "word": "should",
+  "phonetic": "/ʃud/",
+  "gloss": "v. mod. 应当，应该，会 v. aux. 会,应该（shall的过去时态）",
+  "src": "zk"
+ },
+ {
+  "word": "shoulder",
+  "phonetic": "/ˈʃәuldә/",
+  "gloss": "n. 肩, 肩膀, 衣肩；vt. 肩负, 负担, 担任；vi. 用肩推挤",
+  "src": "ec"
+ },
+ {
+  "word": "shout",
+  "phonetic": "/ˈʃaut/",
+  "gloss": "n.& v. 喊，高声呼喊",
+  "src": "zk"
+ },
+ {
+  "word": "show",
+  "phonetic": "/ʃəʊ/",
+  "gloss": "n. 展示,展览（会）;演出",
+  "src": "zk"
+ },
+ {
+  "word": "shower",
+  "phonetic": "/ˈʃaʊə(r)/",
+  "gloss": "n. 阵雨；淋浴",
+  "src": "zk"
+ },
+ {
+  "word": "shut",
+  "phonetic": "/ʃʌt/",
+  "gloss": "v. / n. 关上，封闭；禁闭；",
+  "src": "zk"
+ },
+ {
+  "word": "shy",
+  "phonetic": "/ʃaɪ/",
+  "gloss": "a. 害羞的",
+  "src": "zk"
+ },
+ {
+  "word": "sick",
+  "phonetic": "/sɪk/",
+  "gloss": "a. 有病,患病的,（想）呕吐",
+  "src": "zk"
+ },
+ {
+  "word": "side",
+  "phonetic": "/said/",
+  "gloss": "n. 边，旁边，面，侧面",
+  "src": "zk"
+ },
+ {
+  "word": "sign",
+  "phonetic": "/sain/",
+  "gloss": "n. 符号，标记",
+  "src": "zk"
+ },
+ {
+  "word": "silent",
+  "phonetic": "/ˈsailәnt/",
+  "gloss": "a. 沉默的, 安静的, 无声的, 静止的；[医] 静止的, 无症状的",
+  "src": "ec"
+ },
+ {
+  "word": "silk",
+  "phonetic": "/silk/",
+  "gloss": "n.（蚕）丝，丝织品",
+  "src": "zk"
+ },
+ {
+  "word": "silly",
+  "phonetic": "/ˈsili/",
+  "gloss": "a. 傻的，愚蠢的",
+  "src": "zk"
+ },
+ {
+  "word": "silver",
+  "phonetic": "/ˈsilvә/",
+  "gloss": "n. 银, 银币, 银器；a. 银的, 银制的, 银器的；vt. 镀银",
+  "src": "ec"
+ },
+ {
+  "word": "similar",
+  "phonetic": "/ˈsimilә/",
+  "gloss": "a. 相似的, 类似的；n. 相似的东西",
+  "src": "ec"
+ },
+ {
+  "word": "simple",
+  "phonetic": "/ˈsimp(ə)l/",
+  "gloss": "a. 简单的，简易的",
+  "src": "zk"
+ },
+ {
+  "word": "since",
+  "phonetic": "/sins/",
+  "gloss": "ad. 从那时以来 conj. 从…以来，…以后，由于 prep. 从…以来",
+  "src": "zk"
+ },
+ {
+  "word": "sing",
+  "phonetic": "/siŋ/",
+  "gloss": "v. 唱，唱歌",
+  "src": "zk"
+ },
+ {
+  "word": "single",
+  "phonetic": "/ˈsiŋɡ(ə)l/",
+  "gloss": "a. 单一的，单个的",
+  "src": "zk"
+ },
+ {
+  "word": "sir",
+  "phonetic": "/səː (r)/",
+  "gloss": "n. 先生；阁下",
+  "src": "zk"
+ },
+ {
+  "word": "sister",
+  "phonetic": "/ˈsistə(r)/",
+  "gloss": "n. 姐；妹",
+  "src": "zk"
+ },
+ {
+  "word": "sit",
+  "phonetic": "/sɪt/",
+  "gloss": "vi. 坐",
+  "src": "zk"
+ },
+ {
+  "word": "situation",
+  "phonetic": "/sɪtjʊˈeɪʃ(ə)n/",
+  "gloss": "n. 形势，情况",
+  "src": "zk"
+ },
+ {
+  "word": "size",
+  "phonetic": "/saiz/",
+  "gloss": "n. 尺寸，大小",
+  "src": "zk"
+ },
+ {
+  "word": "skate",
+  "phonetic": "/skeɪt/",
+  "gloss": "vi. 溜冰，滑冰",
+  "src": "zk"
+ },
+ {
+  "word": "ski",
+  "phonetic": "/skiː/",
+  "gloss": "n.& vi. 滑雪板；滑雪",
+  "src": "zk"
+ },
+ {
+  "word": "skill",
+  "phonetic": "/ˈskil/",
+  "gloss": "n. 技术, 技巧, 技能, 熟练, 熟练工人；[化] 技能",
+  "src": "ec"
+ },
+ {
+  "word": "skirt",
+  "phonetic": "/skɜːt/",
+  "gloss": "n. 女裙",
+  "src": "zk"
+ },
+ {
+  "word": "sky",
+  "phonetic": "/skaɪ/",
+  "gloss": "n. 天；天空",
+  "src": "zk"
+ },
+ {
+  "word": "sleep",
+  "phonetic": "/sliːp/",
+  "gloss": "vi. 睡觉",
+  "src": "zk"
+ },
+ {
+  "word": "slim",
+  "phonetic": "/slim/",
+  "gloss": "a. 瘦的, 苗条的, 微小的, 稀少的, 微薄的；vi. 变苗条；vt. 使苗条",
+  "src": "ec"
+ },
+ {
+  "word": "slow",
+  "phonetic": "/sləʊ/",
+  "gloss": "ad. 慢慢地，缓慢地",
+  "src": "zk"
+ },
+ {
+  "word": "small",
+  "phonetic": "/smɔːl/",
+  "gloss": "a. 小的，少的",
+  "src": "zk"
+ },
+ {
+  "word": "smart",
+  "phonetic": "/smɑ:t/",
+  "gloss": "a. 聪明的, 漂亮的, 刺痛的, 剧烈的, 敏捷的, 巧妙的, 伶俐的, 潇洒的；n. 刺痛, 痛苦；vi. 刺痛",
+  "src": "ec"
+ },
+ {
+  "word": "smell",
+  "phonetic": "/smel/",
+  "gloss": "n. 味道, 气味, 嗅觉, 嗅, 臭味, 气息；vt. 闻, 探出, 察觉, 发出...的气味；vi. 嗅, 散发气味, 发臭",
+  "src": "ec"
+ },
+ {
+  "word": "smile",
+  "phonetic": "/smaɪl/",
+  "gloss": "n.& v. 微笑",
+  "src": "zk"
+ },
+ {
+  "word": "smoke",
+  "phonetic": "/sməʊk/",
+  "gloss": "n. 烟 v. 冒烟；吸烟",
+  "src": "zk"
+ },
+ {
+  "word": "smooth",
+  "phonetic": "/smu:ð/",
+  "gloss": "a. 平滑的, 平稳的, 流畅的, 和蔼的, 安祥的, 圆滑的, 调匀的, 无毛的；vt. 使光滑, 烫平, 使平和, 消除；vi. 变平滑, 变平静",
+  "src": "ec"
+ },
+ {
+  "word": "snack",
+  "phonetic": "/snæk/",
+  "gloss": "n. 小吃, 点心, 快餐；vi. 吃零食, 吃快餐",
+  "src": "ec"
+ },
+ {
+  "word": "snake",
+  "phonetic": "/sneɪk/",
+  "gloss": "n. 蛇 v. 蛇般爬行;蜿蜒行进",
+  "src": "zk"
+ },
+ {
+  "word": "snow",
+  "phonetic": "/snəʊ/",
+  "gloss": "n. 雪 vi.下雪",
+  "src": "zk"
+ },
+ {
+  "word": "so",
+  "phonetic": "/səʊ/",
+  "gloss": "ad. 如此，这么；非常；同样 conj. 因此，所以",
+  "src": "zk"
+ },
+ {
+  "word": "social",
+  "phonetic": "/ˈsәuʃәl/",
+  "gloss": "a. 社会的, 群居的, 社交的；n. 联欢会",
+  "src": "ec"
+ },
+ {
+  "word": "socialism",
+  "phonetic": "/ˈsәuʃәlizm/",
+  "gloss": "n. 社会主义, 社会主义运动",
+  "src": "ec"
+ },
+ {
+  "word": "society",
+  "phonetic": "/səˈsaɪətɪ/",
+  "gloss": "n. 社会",
+  "src": "zk"
+ },
+ {
+  "word": "sock",
+  "phonetic": "/sɔk/",
+  "gloss": "n. 短袜",
+  "src": "zk"
+ },
+ {
+  "word": "sofa",
+  "phonetic": "/səʊfə/",
+  "gloss": "n.（长）沙发",
+  "src": "zk"
+ },
+ {
+  "word": "soft",
+  "phonetic": "/sɔft; (US) sɔːft/",
+  "gloss": "a. 软的，柔和的",
+  "src": "zk"
+ },
+ {
+  "word": "soil",
+  "phonetic": "/sɔɪl/",
+  "gloss": "n. 土壤，土地",
+  "src": "zk"
+ },
+ {
+  "word": "soldier",
+  "phonetic": "/ˈsəʊldʒə(r)/",
+  "gloss": "n. 士兵，战士",
+  "src": "zk"
+ },
+ {
+  "word": "solve",
+  "phonetic": "/sɒlv/",
+  "gloss": "vt. 解决, 付给, 溶解；vt. 求解；vi. 求解",
+  "src": "ec"
+ },
+ {
+  "word": "some",
+  "phonetic": "/sʌm/",
+  "gloss": "a. 一些，若干；有些；某一 pron. 若干，一些",
+  "src": "zk"
+ },
+ {
+  "word": "somebody",
+  "phonetic": "/ˈsʌmbɔdɪ/",
+  "gloss": "pron. 某人；有人；有名气的人",
+  "src": "zk"
+ },
+ {
+  "word": "someone",
+  "phonetic": "/ˈsʌmwʌn/",
+  "gloss": "pron. 某一个人",
+  "src": "zk"
+ },
+ {
+  "word": "something",
+  "phonetic": "/ˈsʌmθɪŋ/",
+  "gloss": "pron. 某事；某物",
+  "src": "zk"
+ },
+ {
+  "word": "sometimes",
+  "phonetic": "/ˈsʌmtaɪmz/",
+  "gloss": "ad. 有时",
+  "src": "zk"
+ },
+ {
+  "word": "somewhere",
+  "phonetic": "/ˈsʌmweə/",
+  "gloss": "ad. 在某处",
+  "src": "zk"
+ },
+ {
+  "word": "son",
+  "phonetic": "/sʌn/",
+  "gloss": "n. 儿子",
+  "src": "zk"
+ },
+ {
+  "word": "song",
+  "phonetic": "/sɔŋ/",
+  "gloss": "n. 歌唱；歌曲",
+  "src": "zk"
+ },
+ {
+  "word": "soon",
+  "phonetic": "/suːn/",
+  "gloss": "ad. 不久,很快,一会儿",
+  "src": "zk"
+ },
+ {
+  "word": "sore",
+  "phonetic": "/sɒ:/",
+  "gloss": "a. 悲伤的, 痛的, 引起痛苦的；n. 痛处, 溃疡, 疮",
+  "src": "ec"
+ },
+ {
+  "word": "sorry",
+  "phonetic": "/ˈsɔrɪ/",
+  "gloss": "a. 对不起,抱歉;难过的",
+  "src": "zk"
+ },
+ {
+  "word": "sound",
+  "phonetic": "/saʊnd/",
+  "gloss": "vi. 听起来,发出声音 n. 声音",
+  "src": "zk"
+ },
+ {
+  "word": "soup",
+  "phonetic": "/suːp/",
+  "gloss": "n. 汤",
+  "src": "zk"
+ },
+ {
+  "word": "south",
+  "phonetic": "/ˈsauθ/",
+  "gloss": "a. 南(方)的 ad. 在南方；向南方 n. 南；南方；南部",
+  "src": "zk"
+ },
+ {
+  "word": "space",
+  "phonetic": "/speɪs/",
+  "gloss": "n. 空间",
+  "src": "zk"
+ },
+ {
+  "word": "spare",
+  "phonetic": "/spєә/",
+  "gloss": "n. 剩余, 备用品, 备件, 备用零件, 备用轮胎；a. 多余的, 备用的, 空闲的, 节约的, 瘦的；vi. 节约, 省掉, 宽恕",
+  "src": "ec"
+ },
+ {
+  "word": "speak",
+  "phonetic": "/ˈspiːk/",
+  "gloss": "v. 说，讲；谈话；发言",
+  "src": "zk"
+ },
+ {
+  "word": "special",
+  "phonetic": "/ˈspeʃ(ə)l/",
+  "gloss": "a. 特别的，专门的",
+  "src": "zk"
+ },
+ {
+  "word": "speech",
+  "phonetic": "/spiːtʃ/",
+  "gloss": "n. 演讲",
+  "src": "zk"
+ },
+ {
+  "word": "speed",
+  "phonetic": "/spiːd/",
+  "gloss": "n. 速度 v.（使）加速",
+  "src": "zk"
+ },
+ {
+  "word": "spell",
+  "phonetic": "/spel/",
+  "gloss": "vt. 拼写",
+  "src": "zk"
+ },
+ {
+  "word": "spend",
+  "phonetic": "/spend/",
+  "gloss": "vt. 花费, 浪费, 度过, 消耗, 消磨；vi. 花费, 用尽",
+  "src": "ec"
+ },
+ {
+  "word": "spirit",
+  "phonetic": "/ˈspɪrɪt/",
+  "gloss": "n. 精神",
+  "src": "zk"
+ },
+ {
+  "word": "spoon",
+  "phonetic": "/spuːn/",
+  "gloss": "n. 匙, 调羹",
+  "src": "zk"
+ },
+ {
+  "word": "sport",
+  "phonetic": "/spɔːt/",
+  "gloss": "n. 体育运动，锻炼；(复，英)运动会",
+  "src": "zk"
+ },
+ {
+  "word": "spread",
+  "phonetic": "/spred/",
+  "gloss": "n. 传播, 散布, 伸展；a. 双唇展开的, 伸展的；vt. 展开, 铺开, 传播, 推广, 伸出, 涂, 敷, 延伸",
+  "src": "ec"
+ },
+ {
+  "word": "spring",
+  "phonetic": "/sprɪŋ/",
+  "gloss": "n. 春天,春季 n. 泉水,泉",
+  "src": "zk"
+ },
+ {
+  "word": "square",
+  "phonetic": "/skweə(r)/",
+  "gloss": "n. 广场 a. 平方的；方形的，宽而结实的（体格，肩膀）",
+  "src": "zk"
+ },
+ {
+  "word": "stage",
+  "phonetic": "/steidʒ/",
+  "gloss": "n. 阶段, 舞台, 场所, 戏剧, 站, 驿站, 级, 层, 脚手架；vt. 上演, 表演, 筹划；vi. 适于上演, 乘驿车旅行",
+  "src": "ec"
+ },
+ {
+  "word": "stamp",
+  "phonetic": "/stæmp/",
+  "gloss": "n. 邮票",
+  "src": "zk"
+ },
+ {
+  "word": "stand",
+  "phonetic": "/stænd/",
+  "gloss": "n. 站；立；停止；立场；地位；台；坛；摊",
+  "src": "zk"
+ },
+ {
+  "word": "standard",
+  "phonetic": "/ˈstændәd/",
+  "gloss": "n. 标准, 规格, 旗, 军旗, 本位；a. 标准的, 合规格的；[计] 标准",
+  "src": "ec"
+ },
+ {
+  "word": "star",
+  "phonetic": "/stɑː(r)/",
+  "gloss": "n. 星，恒星",
+  "src": "zk"
+ },
+ {
+  "word": "start",
+  "phonetic": "/stɑːt/",
+  "gloss": "v. 开始，着手；出发",
+  "src": "zk"
+ },
+ {
+  "word": "state",
+  "phonetic": "/steɪt/",
+  "gloss": "n. 状态；情形；国家，（美国的）州",
+  "src": "zk"
+ },
+ {
+  "word": "station",
+  "phonetic": "/ˈsteɪʃ(ə)n/",
+  "gloss": "n. 站，所，车站；电台",
+  "src": "zk"
+ },
+ {
+  "word": "stay",
+  "phonetic": "/steɪ/",
+  "gloss": "n.& vi. 停留，逗留，呆",
+  "src": "zk"
+ },
+ {
+  "word": "steal",
+  "phonetic": "/stiːl/",
+  "gloss": "vt. 偷, 窃取",
+  "src": "zk"
+ },
+ {
+  "word": "step",
+  "phonetic": "/step/",
+  "gloss": "n. 脚步,台阶,梯级 vi. 走,跨步",
+  "src": "zk"
+ },
+ {
+  "word": "stick",
+  "phonetic": "/stɪk/",
+  "gloss": "vi. 粘住，钉住；坚持 n. 木棒（棍）,枝条",
+  "src": "zk"
+ },
+ {
+  "word": "still",
+  "phonetic": "/stɪl/",
+  "gloss": "a. 不动的,平静的 ad. 仍然,还",
+  "src": "zk"
+ },
+ {
+  "word": "stomach",
+  "phonetic": "/ˈstʌmək/",
+  "gloss": "n. 胃，胃部",
+  "src": "zk"
+ },
+ {
+  "word": "stone",
+  "phonetic": "/stəʊn/",
+  "gloss": "n. 石头，石料",
+  "src": "zk"
+ },
+ {
+  "word": "stop",
+  "phonetic": "/stɔp/",
+  "gloss": "n. 停；（停车）站 v. 停，停止，阻止",
+  "src": "zk"
+ },
+ {
+  "word": "store",
+  "phonetic": "/stɔː(r)/",
+  "gloss": "n. 商店 vt. 储藏，存储",
+  "src": "zk"
+ },
+ {
+  "word": "storm",
+  "phonetic": "/stɔːm/",
+  "gloss": "n. 风暴，暴（风）雨",
+  "src": "zk"
+ },
+ {
+  "word": "story",
+  "phonetic": "/ˈstɔːrɪ/",
+  "gloss": "n. 故事，小说",
+  "src": "zk"
+ },
+ {
+  "word": "straight",
+  "phonetic": "/streɪt/",
+  "gloss": "a. 一直的，直的 ad. 一直地，直地",
+  "src": "zk"
+ },
+ {
+  "word": "strange",
+  "phonetic": "/streɪndʒ/",
+  "gloss": "a. 奇怪,奇特的,陌生的",
+  "src": "zk"
+ },
+ {
+  "word": "strawberry",
+  "phonetic": "/ˈstrɒ:bәri/",
+  "gloss": "n. 草莓",
+  "src": "ec"
+ },
+ {
+  "word": "street",
+  "phonetic": "/striːt/",
+  "gloss": "n. 街，街道",
+  "src": "zk"
+ },
+ {
+  "word": "stress",
+  "phonetic": "/stres/",
+  "gloss": "n. 压力, 紧迫, 强调, 重音, 重点, 应力；vt. 加压力于, 着重, 重读",
+  "src": "ec"
+ },
+ {
+  "word": "strict",
+  "phonetic": "/strɪkt/",
+  "gloss": "a. 严格的，严密的",
+  "src": "zk"
+ },
+ {
+  "word": "strong",
+  "phonetic": "/strɔŋ/",
+  "gloss": "a. 强(壮)的；坚固的；强烈的；坚强的",
+  "src": "zk"
+ },
+ {
+  "word": "student",
+  "phonetic": "/ˈstjuːdənt/",
+  "gloss": "n. 学生",
+  "src": "zk"
+ },
+ {
+  "word": "study",
+  "phonetic": "/ˈstʌdɪ/",
+  "gloss": "v. 学习；研究 n. 书房",
+  "src": "zk"
+ },
+ {
+  "word": "style",
+  "phonetic": "/stail/",
+  "gloss": "n. 风格, 时尚, 文体, 风度, 字体, 类型；vt. 称呼, (根据新款式)设计, 使合潮流；n. 风格, 样式",
+  "src": "ec"
+ },
+ {
+  "word": "subject",
+  "phonetic": "/ˈsʌbdʒɪkt/",
+  "gloss": "n. 题目；主题；学科；主语；主体",
+  "src": "zk"
+ },
+ {
+  "word": "succeed",
+  "phonetic": "/səkˈsiːd/",
+  "gloss": "vi. 成功",
+  "src": "zk"
+ },
+ {
+  "word": "success",
+  "phonetic": "/səkˈses/",
+  "gloss": "n. 成功",
+  "src": "zk"
+ },
+ {
+  "word": "such",
+  "phonetic": "/sʌtʃ/",
+  "gloss": "] ad. 那么 pron.（泛指）人，事物 a. 这样的，那样的",
+  "src": "zk"
+ },
+ {
+  "word": "sudden",
+  "phonetic": "/ˈsʌd(ə)n/",
+  "gloss": "a. 突然的",
+  "src": "zk"
+ },
+ {
+  "word": "suffer",
+  "phonetic": "/ˈsʌfә/",
+  "gloss": "vt. 遭受, 经历, 忍受；vi. 受痛苦, 受损害",
+  "src": "ec"
+ },
+ {
+  "word": "sugar",
+  "phonetic": "/ˈʃʊɡə(r)/",
+  "gloss": "n. 糖",
+  "src": "zk"
+ },
+ {
+  "word": "suggest",
+  "phonetic": "/səˈdʒest; (US) sə ˈdʒest/",
+  "gloss": "vt. 建议，提议",
+  "src": "zk"
+ },
+ {
+  "word": "suit",
+  "phonetic": "/suːt, sjuːt/",
+  "gloss": "vt. 适合 n. 一套（衣服）",
+  "src": "zk"
+ },
+ {
+  "word": "summer",
+  "phonetic": "/ˈsʌmə(r)/",
+  "gloss": "n. 夏天，夏季",
+  "src": "zk"
+ },
+ {
+  "word": "sun",
+  "phonetic": "/sʌn/",
+  "gloss": "n. 太阳，阳光",
+  "src": "zk"
+ },
+ {
+  "word": "sunny",
+  "phonetic": "/ˈsʌnɪ/",
+  "gloss": "a. 晴朗的;阳光充足的",
+  "src": "zk"
+ },
+ {
+  "word": "supermarket",
+  "phonetic": "/ˈsuːpəmɑːkɪt/",
+  "gloss": "n. 超级市场",
+  "src": "zk"
+ },
+ {
+  "word": "support",
+  "phonetic": "/sәˈpɒ:t/",
+  "gloss": "n. 支持, 支撑, 援助, 供养, 支撑物；vt. 支援, 支撑, 帮助, 支持, 忍受, 供养, 证实；[计] 后援",
+  "src": "ec"
+ },
+ {
+  "word": "suppose",
+  "phonetic": "/səˈpəʊz/",
+  "gloss": "vt. 猜想,假定,料想",
+  "src": "zk"
+ },
+ {
+  "word": "sure",
+  "phonetic": "/ʃʊə(r), ʃɔː(r)/",
+  "gloss": "a. 确信，肯定 ad. (口语)的确，一定，当然",
+  "src": "zk"
+ },
+ {
+  "word": "surface",
+  "phonetic": "/ˈsә:fis/",
+  "gloss": "n. 面, 表面, 水面, 外表, 平面；a. 表面的, 外观的, 肤浅的, 水面上的；vt. 使成平面, 使浮出水面",
+  "src": "ec"
+ },
+ {
+  "word": "surprise",
+  "phonetic": "/səˈpraɪz/",
+  "gloss": "vt. 使惊奇,使诧异 n. 惊奇,诧异",
+  "src": "zk"
+ },
+ {
+  "word": "survey",
+  "phonetic": "/sәˈvei/",
+  "gloss": "n. 纵览, 视察, 测量, 俯瞰, 调查；vt. 审视, 视察, 俯瞰, 通盘考虑；vi. 测量土地",
+  "src": "ec"
+ },
+ {
+  "word": "survive",
+  "phonetic": "/sәˈvaiv/",
+  "gloss": "vt. 比...活得长, 生存, 生还, 幸免于；vi. 活下来, 幸存",
+  "src": "ec"
+ },
+ {
+  "word": "sweater",
+  "phonetic": "/ˈswetə(r)/",
+  "gloss": "n. 厚运动衫，毛衣",
+  "src": "zk"
+ },
+ {
+  "word": "sweep",
+  "phonetic": "/swiːp/",
+  "gloss": "v. 扫除，扫",
+  "src": "zk"
+ },
+ {
+  "word": "sweet",
+  "phonetic": "/swiːt/",
+  "gloss": "n. 甜食;蜜饯;甜点;糖果;芳香 a. 甜的;可爱的;亲切的",
+  "src": "zk"
+ },
+ {
+  "word": "swim",
+  "phonetic": "/swɪm/",
+  "gloss": "vi. 游泳,游 n. 游泳，游",
+  "src": "zk"
+ },
+ {
+  "word": "symbol",
+  "phonetic": "/ˈsimbl/",
+  "gloss": "n. 符号, 象征, 代号, 信条；[计] 符号；码元",
+  "src": "ec"
+ },
+ {
+  "word": "T-shirt",
+  "phonetic": "/tiː-ʃɜːt/",
+  "gloss": "n. T恤衫",
+  "src": "zk"
+ },
+ {
+  "word": "table",
+  "phonetic": "/ˈteɪb(ə)l/",
+  "gloss": "n. 桌子，表格",
+  "src": "zk"
+ },
+ {
+  "word": "tail",
+  "phonetic": "/teɪl/",
+  "gloss": "n. (动物的)尾巴",
+  "src": "zk"
+ },
+ {
+  "word": "take",
+  "phonetic": "/teɪk/",
+  "gloss": "vt. 拿；拿走；做；服用；乘坐；花费",
+  "src": "zk"
+ },
+ {
+  "word": "talent",
+  "phonetic": "/ˈtælәnt/",
+  "gloss": "n. 天才, 才能, 有才干的人, 天资",
+  "src": "ec"
+ },
+ {
+  "word": "talk",
+  "phonetic": "/tɔːk/",
+  "gloss": "n.& v. 谈话,讲话,演讲,交谈",
+  "src": "zk"
+ },
+ {
+  "word": "tall",
+  "phonetic": "/tɔːl/",
+  "gloss": "a. 高的",
+  "src": "zk"
+ },
+ {
+  "word": "tap",
+  "phonetic": "/ˈtæp/",
+  "gloss": "n. 轻打, 水龙头；vt. 轻打, 轻敲, 敲打出, 选择, 装上嘴子, 使流出, 开发, 分接, 向...乞讨；vi. 轻叩, 轻拍, 啪塔啪塔地走",
+  "src": "ec"
+ },
+ {
+  "word": "tape",
+  "phonetic": "/teɪp/",
+  "gloss": "n. 磁带；录音带",
+  "src": "zk"
+ },
+ {
+  "word": "task",
+  "phonetic": "/tɑːsk; (US) tæsk/",
+  "gloss": "n. 任务, 工作",
+  "src": "zk"
+ },
+ {
+  "word": "taste",
+  "phonetic": "/teɪst/",
+  "gloss": "n. 品尝, 尝味；味道 vt. 品尝, 尝味",
+  "src": "zk"
+ },
+ {
+  "word": "taxi",
+  "phonetic": "/ˈtæksɪ/",
+  "gloss": "n. 出租汽车",
+  "src": "zk"
+ },
+ {
+  "word": "tea",
+  "phonetic": "/tiː/",
+  "gloss": "n. 茶；茶叶 ",
+  "src": "zk"
+ },
+ {
+  "word": "teach",
+  "phonetic": "/tiː tʃ/",
+  "gloss": "v. 教书,教",
+  "src": "zk"
+ },
+ {
+  "word": "teacher",
+  "phonetic": "/ˈtiːtʃə(r)/",
+  "gloss": "n. 教师，教员",
+  "src": "zk"
+ },
+ {
+  "word": "team",
+  "phonetic": "/tiːm/",
+  "gloss": "n. 队，组",
+  "src": "zk"
+ },
+ {
+  "word": "teamwork",
+  "phonetic": "/ˈtiːmwəːk/",
+  "gloss": "n. 合作，协同工作",
+  "src": "zk"
+ },
+ {
+  "word": "technology",
+  "phonetic": "/tekˈnɔlədʒɪ/",
+  "gloss": "n. 技术",
+  "src": "zk"
+ },
+ {
+  "word": "teenage",
+  "phonetic": "/ˈti:nidʒ/",
+  "gloss": "a. 十三岁到十九岁的",
+  "src": "ec"
+ },
+ {
+  "word": "tell",
+  "phonetic": "/tel/",
+  "gloss": "vt. 告诉,讲述,吩咐",
+  "src": "zk"
+ },
+ {
+  "word": "temperature",
+  "phonetic": "/ˈtemprɪtʃə(r)/",
+  "gloss": "n. 温度",
+  "src": "zk"
+ },
+ {
+  "word": "tennis",
+  "phonetic": "/ˈtenis/",
+  "gloss": "n. 网球",
+  "src": "ec"
+ },
+ {
+  "word": "tent",
+  "phonetic": "/tent/",
+  "gloss": "n. 帐篷",
+  "src": "zk"
+ },
+ {
+  "word": "term",
+  "phonetic": "/tɜːm/",
+  "gloss": "n. 学期;术语;条款;项",
+  "src": "zk"
+ },
+ {
+  "word": "terrible",
+  "phonetic": "/ˈterɪb(ə)l/",
+  "gloss": "a. 可怕的；糟糕的",
+  "src": "zk"
+ },
+ {
+  "word": "test",
+  "phonetic": "/test/",
+  "gloss": "vt.& n. 测试, 考查，试验",
+  "src": "zk"
+ },
+ {
+  "word": "text",
+  "phonetic": "/tekst/",
+  "gloss": "n. 文本，课文",
+  "src": "zk"
+ },
+ {
+  "word": "than",
+  "phonetic": "/ðen, ðæn/",
+  "gloss": "conj. 比",
+  "src": "zk"
+ },
+ {
+  "word": "thank",
+  "phonetic": "/θæŋk/",
+  "gloss": "vt. 感谢，致谢，道谢 n.（复）感谢，谢意",
+  "src": "zk"
+ },
+ {
+  "word": "that",
+  "phonetic": "/ðæt/",
+  "gloss": "a.& pron.那，那个 conj. 那，那个 ad. 那么，那样",
+  "src": "zk"
+ },
+ {
+  "word": "the",
+  "phonetic": "/ðə, ðɪ, ðiː/",
+  "gloss": "art. 这（那）个,这（那）些",
+  "src": "zk"
+ },
+ {
+  "word": "theatre",
+  "phonetic": "/'θiətə/",
+  "gloss": "n. 剧场，戏院",
+  "src": "zk"
+ },
+ {
+  "word": "their",
+  "phonetic": "/ðeə(r)/",
+  "gloss": "pron. 他(她,它)们的",
+  "src": "zk"
+ },
+ {
+  "word": "theirs",
+  "phonetic": "/ðeəz/",
+  "gloss": "pron. 他（她,它）们的",
+  "src": "zk"
+ },
+ {
+  "word": "them",
+  "phonetic": "/ð(ə)m, ðem/",
+  "gloss": "pron. 他/她/它们（宾格）",
+  "src": "zk"
+ },
+ {
+  "word": "themselves",
+  "phonetic": "/ðəmˈselvz/",
+  "gloss": "pron. 他/她/它们自己",
+  "src": "zk"
+ },
+ {
+  "word": "then",
+  "phonetic": "/ðen/",
+  "gloss": "ad. 当时,那时,然后,那么",
+  "src": "zk"
+ },
+ {
+  "word": "there",
+  "phonetic": "/ðeə(r)/",
+  "gloss": "int. 那!你瞧! n. 那里,那儿 ad. 在那里,往那里",
+  "src": "zk"
+ },
+ {
+  "word": "therefore",
+  "phonetic": "/ˈðєәfɒ:/",
+  "gloss": "adv. 因此, 所以",
+  "src": "ec"
+ },
+ {
+  "word": "these",
+  "phonetic": "/ðiːz/",
+  "gloss": "a. & pron. 这些",
+  "src": "zk"
+ },
+ {
+  "word": "they",
+  "phonetic": "/ðeɪ/",
+  "gloss": "pron. 他（她）们；它们",
+  "src": "zk"
+ },
+ {
+  "word": "thick",
+  "phonetic": "/θɪk/",
+  "gloss": "a. 厚的",
+  "src": "zk"
+ },
+ {
+  "word": "thin",
+  "phonetic": "/θɪn/",
+  "gloss": "a. 薄的；瘦的；稀的",
+  "src": "zk"
+ },
+ {
+  "word": "thing",
+  "phonetic": "/θɪŋ/",
+  "gloss": "n. 东西；(复)物品，用品；事情，事件",
+  "src": "zk"
+ },
+ {
+  "word": "think",
+  "phonetic": "/θɪŋk/",
+  "gloss": "v. 想；认为；考虑",
+  "src": "zk"
+ },
+ {
+  "word": "thirsty",
+  "phonetic": "/ˈθəːstɪ/",
+  "gloss": "a. 渴",
+  "src": "zk"
+ },
+ {
+  "word": "this",
+  "phonetic": "/ðɪs/",
+  "gloss": "a.& pron.这，这个",
+  "src": "zk"
+ },
+ {
+  "word": "those",
+  "phonetic": "/ðəʊz/",
+  "gloss": "a.& pron. 那些",
+  "src": "zk"
+ },
+ {
+  "word": "though",
+  "phonetic": "/ðəʊ/",
+  "gloss": "conj. 虽然，可是",
+  "src": "zk"
+ },
+ {
+  "word": "thought",
+  "phonetic": "/θɔːt/",
+  "gloss": "n. 思考,思想;念头",
+  "src": "zk"
+ },
+ {
+  "word": "throat",
+  "phonetic": "/θrәut/",
+  "gloss": "n. 咽喉, 喉咙, 嗓音；vt. 用喉音说, 开沟于",
+  "src": "ec"
+ },
+ {
+  "word": "through",
+  "phonetic": "/θruː/",
+  "gloss": "prep. 穿（通）过;从始至终 ad. 穿(通)过;自始至终,全部",
+  "src": "zk"
+ },
+ {
+  "word": "throw",
+  "phonetic": "/θrəʊ/",
+  "gloss": "v. 投,掷,扔",
+  "src": "zk"
+ },
+ {
+  "word": "thunder",
+  "phonetic": "/ˈθʌndә/",
+  "gloss": "n. 雷, 雷声；vi. 打雷, 轰隆地响, 怒喝；vt. 大声喊出, 轰隆地发出",
+  "src": "ec"
+ },
+ {
+  "word": "ticket",
+  "phonetic": "/ˈtɪkɪt/",
+  "gloss": "n. 票；卷",
+  "src": "zk"
+ },
+ {
+  "word": "tidy",
+  "phonetic": "/ˈtaidi/",
+  "gloss": "a. 整洁的，干净的 vt. 弄整洁，弄干净",
+  "src": "zk"
+ },
+ {
+  "word": "tie",
+  "phonetic": "/taɪ/",
+  "gloss": "vt.（用绳，线）系，拴，扎 n. 领带，绳子，结；关系",
+  "src": "zk"
+ },
+ {
+  "word": "tiger",
+  "phonetic": "/ˈtaɪɡə(r)/",
+  "gloss": "n. 老虎",
+  "src": "zk"
+ },
+ {
+  "word": "time",
+  "phonetic": "/taɪm/",
+  "gloss": "n. 时间;时期;钟点,次,回 vt. 测定…的时间,记录…的时间",
+  "src": "zk"
+ },
+ {
+  "word": "tiny",
+  "phonetic": "/ˈtaini/",
+  "gloss": "a. 很少的, 微小的",
+  "src": "ec"
+ },
+ {
+  "word": "tired",
+  "phonetic": "/ˈtaɪəd/",
+  "gloss": "a. 疲劳的，累的",
+  "src": "zk"
+ },
+ {
+  "word": "to",
+  "phonetic": "/tʊ, tuː/",
+  "gloss": "prep. 给；对，向，到",
+  "src": "zk"
+ },
+ {
+  "word": "today",
+  "phonetic": "/tədei/",
+  "gloss": "ad.& n. 今天;现在,当前",
+  "src": "zk"
+ },
+ {
+  "word": "tofu",
+  "phonetic": "/ˈtәufu:/",
+  "gloss": "n. 豆腐",
+  "src": "ec"
+ },
+ {
+  "word": "together",
+  "phonetic": "/təˈgeðə/",
+  "gloss": "ad. 一起，共同",
+  "src": "zk"
+ },
+ {
+  "word": "toilet",
+  "phonetic": "/ˈtɔɪlɪt/",
+  "gloss": "n. 厕所",
+  "src": "zk"
+ },
+ {
+  "word": "tomato",
+  "phonetic": "/təˈmɑːtəʊ; (US) təˈmeɪtəʊ/",
+  "gloss": "n. 西红柿，番茄",
+  "src": "zk"
+ },
+ {
+  "word": "tomorrow",
+  "phonetic": "/təˈmɔrəʊ/",
+  "gloss": "ad. & n. 明天",
+  "src": "zk"
+ },
+ {
+  "word": "ton",
+  "phonetic": "/tʌn/",
+  "gloss": "n.（重量单位）吨",
+  "src": "zk"
+ },
+ {
+  "word": "tonight",
+  "phonetic": "/təˈnaɪt/",
+  "gloss": "ad.& n. 今晚，今夜",
+  "src": "zk"
+ },
+ {
+  "word": "too",
+  "phonetic": "/tuː/",
+  "gloss": "ad. 也,还,又,太,非常",
+  "src": "zk"
+ },
+ {
+  "word": "tool",
+  "phonetic": "/tuːl/",
+  "gloss": "n. 工具，器具",
+  "src": "zk"
+ },
+ {
+  "word": "tooth",
+  "phonetic": "/tuːθ/",
+  "gloss": "n. 牙齿",
+  "src": "zk"
+ },
+ {
+  "word": "top",
+  "phonetic": "/tɔp/",
+  "gloss": "n. 顶部,（物体的）上面",
+  "src": "zk"
+ },
+ {
+  "word": "total",
+  "phonetic": "/ˈtəʊt(ə)l/",
+  "gloss": "a. 总数的;完全的 n./ v. 合计,总计",
+  "src": "zk"
+ },
+ {
+  "word": "touch",
+  "phonetic": "/tʌtʃ/",
+  "gloss": "vt. 触摸，接触",
+  "src": "zk"
+ },
+ {
+  "word": "tour",
+  "phonetic": "/tʊə(r)/",
+  "gloss": "n. 参观, 观光, 旅行",
+  "src": "zk"
+ },
+ {
+  "word": "tourist",
+  "phonetic": "/ˈtʊərɪst/",
+  "gloss": "vn. 旅行者，观光者",
+  "src": "zk"
+ },
+ {
+  "word": "towards",
+  "phonetic": "/tәˈwɔ:dz/",
+  "gloss": "prep. 向, 对于, 为了",
+  "src": "ec"
+ },
+ {
+  "word": "tower",
+  "phonetic": "/ˈtaʊə(r)/",
+  "gloss": "n. 塔",
+  "src": "zk"
+ },
+ {
+  "word": "town",
+  "phonetic": "/taʊn/",
+  "gloss": "n. 城镇，城",
+  "src": "zk"
+ },
+ {
+  "word": "toy",
+  "phonetic": "/tɔɪ/",
+  "gloss": "n. 玩具, 玩物",
+  "src": "zk"
+ },
+ {
+  "word": "trade",
+  "phonetic": "/treɪd/",
+  "gloss": "n. 商业,贸易 vt. 交易",
+  "src": "zk"
+ },
+ {
+  "word": "tradition",
+  "phonetic": "/trəˈdɪʃ (ə)n/",
+  "gloss": "n. 传统，风俗",
+  "src": "zk"
+ },
+ {
+  "word": "traffic",
+  "phonetic": "/ˈtræfɪk/",
+  "gloss": "n. 交通，来往车辆",
+  "src": "zk"
+ },
+ {
+  "word": "train",
+  "phonetic": "/treɪn/",
+  "gloss": "n. 火车 v. 培训,训练",
+  "src": "zk"
+ },
+ {
+  "word": "training",
+  "phonetic": "/ˈtreɪnɪŋ/",
+  "gloss": "n. 培训",
+  "src": "zk"
+ },
+ {
+  "word": "translate",
+  "phonetic": "/trænsˈleɪt/",
+  "gloss": "vt. 翻译",
+  "src": "zk"
+ },
+ {
+  "word": "travel",
+  "phonetic": "/ˈtræv(ə)l/",
+  "gloss": "n.& vi. 旅行",
+  "src": "zk"
+ },
+ {
+  "word": "treasure",
+  "phonetic": "/ˈtreʒә/",
+  "gloss": "n. 宝物, 财富；vt. 珍爱, 重视, 秘藏",
+  "src": "ec"
+ },
+ {
+  "word": "treat",
+  "phonetic": "/triːt/",
+  "gloss": "vt. 对待，看待",
+  "src": "zk"
+ },
+ {
+  "word": "tree",
+  "phonetic": "/triː/",
+  "gloss": "n. 树",
+  "src": "zk"
+ },
+ {
+  "word": "trip",
+  "phonetic": "/trɪp/",
+  "gloss": "n. 旅行，旅程",
+  "src": "zk"
+ },
+ {
+  "word": "trouble",
+  "phonetic": "/ˈtrʌb(ə)l/",
+  "gloss": "vt. 使苦恼,使忧虑,使麻烦 n. 问题,疾病,烦恼,麻烦",
+  "src": "zk"
+ },
+ {
+  "word": "trousers",
+  "phonetic": "/ˈtraʊzəz/",
+  "gloss": "n. 裤子，长裤",
+  "src": "zk"
+ },
+ {
+  "word": "truck",
+  "phonetic": "/trʌk/",
+  "gloss": "n. 卡车, 运货车；车皮",
+  "src": "zk"
+ },
+ {
+  "word": "true",
+  "phonetic": "/truː/",
+  "gloss": "a. 真的，真实的；忠诚的",
+  "src": "zk"
+ },
+ {
+  "word": "trust",
+  "phonetic": "/trʌst/",
+  "gloss": "n. 信任, 信赖, 相信, 受托, 职责, 信心, 托拉斯；a. 信托的, 托拉斯的；vt. 信赖, 信任, 相信, 盼望, 赊卖给",
+  "src": "ec"
+ },
+ {
+  "word": "truth",
+  "phonetic": "/truːθ/",
+  "gloss": "n. 真理,事实,真相,实际",
+  "src": "zk"
+ },
+ {
+  "word": "try",
+  "phonetic": "/trai/",
+  "gloss": "v. 试，试图，努力",
+  "src": "zk"
+ },
+ {
+  "word": "turn",
+  "phonetic": "/tɜːn/",
+  "gloss": "v. 旋转，翻转，转变，转弯 n. 轮流，顺序",
+  "src": "zk"
+ },
+ {
+  "word": "TV",
+  "phonetic": "/ˈti:ˈvi:/",
+  "gloss": "电视；[计] 电视, 转移向量",
+  "src": "ec"
+ },
+ {
+  "word": "ugly",
+  "phonetic": "/ˈʌgli/",
+  "gloss": "a. 丑陋的, 邪恶的, 险恶的, 不祥的；n. 丑陋的人(或物)",
+  "src": "ec"
+ },
+ {
+  "word": "umbrella",
+  "phonetic": "/ʌmˈbrelə/",
+  "gloss": "n. 雨伞",
+  "src": "zk"
+ },
+ {
+  "word": "uncle",
+  "phonetic": "/ˈʌŋk(ə)l/",
+  "gloss": "n. 叔,伯,舅,姑夫,姨父",
+  "src": "zk"
+ },
+ {
+  "word": "under",
+  "phonetic": "/ˈʌndə(r)/",
+  "gloss": "ad.& prep. 在…下面，向…下面",
+  "src": "zk"
+ },
+ {
+  "word": "underground",
+  "phonetic": "/ʌndəˈɡraʊnd/",
+  "gloss": "a. 地下的 n. 地铁",
+  "src": "zk"
+ },
+ {
+  "word": "understand",
+  "phonetic": "/.ʌndәˈstænd/",
+  "gloss": "vt. 理解, 了解, 领会, 听说, 懂；vi. 懂得, 认为",
+  "src": "ec"
+ },
+ {
+  "word": "uniform",
+  "phonetic": "/ˈju:nifɒ:m/",
+  "gloss": "n. 制服；a. 统一的, 一律的, 始终如一的",
+  "src": "ec"
+ },
+ {
+  "word": "unit",
+  "phonetic": "/ˈjuːnɪt/",
+  "gloss": "n. 单元，单位",
+  "src": "zk"
+ },
+ {
+  "word": "universe",
+  "phonetic": "/ˈjuːnɪvɜːs/",
+  "gloss": "n. 宇宙",
+  "src": "zk"
+ },
+ {
+  "word": "university",
+  "phonetic": "/juːnɪˈvɜːsɪtɪ/",
+  "gloss": "n. 大学",
+  "src": "zk"
+ },
+ {
+  "word": "unless",
+  "phonetic": "/ʌnˈles/",
+  "gloss": "conj. 如果不，除非",
+  "src": "zk"
+ },
+ {
+  "word": "until",
+  "phonetic": "/ʌnˈtɪl/",
+  "gloss": "prep.& conj. 直到…为止",
+  "src": "zk"
+ },
+ {
+  "word": "up",
+  "phonetic": "/ʌp/",
+  "gloss": "ad. 向上;在上方 prep. 向(高处);向(在)…上(面)游",
+  "src": "zk"
+ },
+ {
+  "word": "upon",
+  "phonetic": "/əˈpɔn/",
+  "gloss": "prep. 在…上面",
+  "src": "zk"
+ },
+ {
+  "word": "us",
+  "phonetic": "/ʌs/",
+  "gloss": "pron. 我们；[经] 美国",
+  "src": "ec"
+ },
+ {
+  "word": "use",
+  "phonetic": "/juːz/",
+  "gloss": "vt. 利用,使用,应用 n. [juːs] 用法,应用,运用",
+  "src": "zk"
+ },
+ {
+  "word": "usual",
+  "phonetic": "/ˈjuːʒʊəl/",
+  "gloss": "a. 通常的，平常的",
+  "src": "zk"
+ },
+ {
+  "word": "vacation",
+  "phonetic": "/veiˈkeiʃәn/",
+  "gloss": "n. 假期, 休假；[法] 假期, 停审期, 休庭期",
+  "src": "ec"
+ },
+ {
+  "word": "value",
+  "phonetic": "/ˈvælju:/",
+  "gloss": "n. 价值, 价格, 购买力, 评价, 估价, 计算结果；vt. 评价, 估价, 重视；[计] 计算结果",
+  "src": "ec"
+ },
+ {
+  "word": "vegetable",
+  "phonetic": "/ˈvedʒɪtəb(ə)l/",
+  "gloss": "n. 蔬菜",
+  "src": "zk"
+ },
+ {
+  "word": "very",
+  "phonetic": "/ˈverɪ/",
+  "gloss": "ad. 很，非常",
+  "src": "zk"
+ },
+ {
+  "word": "victory",
+  "phonetic": "/ˈviktәri/",
+  "gloss": "n. 胜利, 战胜, 克服",
+  "src": "ec"
+ },
+ {
+  "word": "video",
+  "phonetic": "/ˈvɪdɪəʊ/",
+  "gloss": "n. 录像，视频",
+  "src": "zk"
+ },
+ {
+  "word": "view",
+  "phonetic": "/vju:/",
+  "gloss": "n. 视野, 风景, 见解, 视力, 观看, 视图, 指望, 意图, 印象；vt. 看, 考虑, 视察, 查看, 估量；[计] 视图",
+  "src": "ec"
+ },
+ {
+  "word": "village",
+  "phonetic": "/ˈvɪlɪdʒ/",
+  "gloss": "n. 村庄，乡村",
+  "src": "zk"
+ },
+ {
+  "word": "violin",
+  "phonetic": "/vaɪəˈlɪn/",
+  "gloss": "n. 小提琴",
+  "src": "zk"
+ },
+ {
+  "word": "virus",
+  "phonetic": "/ˈvaiәrәs/",
+  "gloss": "n. 病毒, 滤过性病毒, 毒害；[化] 病毒",
+  "src": "ec"
+ },
+ {
+  "word": "visit",
+  "phonetic": "/ˈvizit/",
+  "gloss": "n.& vt. 参观，访问，拜访",
+  "src": "zk"
+ },
+ {
+  "word": "voice",
+  "phonetic": "/vɔɪs/",
+  "gloss": "n. 说话声; 语态",
+  "src": "zk"
+ },
+ {
+  "word": "volleyball",
+  "phonetic": "/vɔlibɔːl/",
+  "gloss": "n. 排球",
+  "src": "zk"
+ },
+ {
+  "word": "voluntary",
+  "phonetic": "/ˈvɒlәntәri/",
+  "gloss": "a. 自动的, 自愿的, 故意的, 志愿的, 自发的；n. 自愿行动, 志愿者, 自由调",
+  "src": "ec"
+ },
+ {
+  "word": "volunteer",
+  "phonetic": "/valən’tɪə/",
+  "gloss": "n.志愿者 v. 自愿做某事",
+  "src": "zk"
+ },
+ {
+  "word": "vote",
+  "phonetic": "/vәut/",
+  "gloss": "n. 投票, 选举, 选票, 表决, 选举权, 得票数；vi. 投票, 选举；vt. 投票选举, 投票决定, 公认, 使投票",
+  "src": "ec"
+ },
+ {
+  "word": "wait",
+  "phonetic": "/weɪt/",
+  "gloss": "vi. 等，等候",
+  "src": "zk"
+ },
+ {
+  "word": "wake",
+  "phonetic": "/weɪk/",
+  "gloss": "v. 醒来,叫醒",
+  "src": "zk"
+ },
+ {
+  "word": "walk",
+  "phonetic": "/wɔːk/",
+  "gloss": "n.& v. 步行；散步",
+  "src": "zk"
+ },
+ {
+  "word": "wall",
+  "phonetic": "/wɒ:l/",
+  "gloss": "n. 墙, 墙壁, 垣, 内壁, 分界物, 屏障；a. 墙的；vt. 给...建墙, 禁闭, 用墙围住",
+  "src": "ec"
+ },
+ {
+  "word": "wallet",
+  "phonetic": "/ˈwɔlɪt/",
+  "gloss": "n. (放钱,证件等的)皮夹",
+  "src": "zk"
+ },
+ {
+  "word": "want",
+  "phonetic": "/wɔnt/",
+  "gloss": "vt. 想,想要,需要,必要",
+  "src": "zk"
+ },
+ {
+  "word": "war",
+  "phonetic": "/wɔː(r)/",
+  "gloss": "n. 战争",
+  "src": "zk"
+ },
+ {
+  "word": "warm",
+  "phonetic": "/wɔːm/",
+  "gloss": "a. 暖和的,温暖的;热情的",
+  "src": "zk"
+ },
+ {
+  "word": "warn",
+  "phonetic": "/wɒ:n/",
+  "gloss": "vt. 警告, 提醒, 通知；vi. 发出警告",
+  "src": "ec"
+ },
+ {
+  "word": "wash",
+  "phonetic": "/wɒʃ/",
+  "gloss": "n. 洗, 洗涤, 冲洗, 洗的衣服, 冲积物, 洼地；vt. 洗, 洗涤, 洗清, 用水冲洗, 流过, 弄湿, 粉刷, 镀金属薄层于；vi. 洗涤, 洗澡, 被冲蚀, 漂浮",
+  "src": "ec"
+ },
+ {
+  "word": "waste",
+  "phonetic": "/weɪst/",
+  "gloss": "n.& vt. 浪费",
+  "src": "zk"
+ },
+ {
+  "word": "watch",
+  "phonetic": "/wɔtʃ/",
+  "gloss": "vt. 观看，注视；当心，注意 n. 手表，表",
+  "src": "zk"
+ },
+ {
+  "word": "water",
+  "phonetic": "/ˈwɔːtə(r)/",
+  "gloss": "n. 水v. 浇水",
+  "src": "zk"
+ },
+ {
+  "word": "watermelon",
+  "phonetic": "/ˈwɒtә.melәn/",
+  "gloss": "n. 西瓜",
+  "src": "ec"
+ },
+ {
+  "word": "wave",
+  "phonetic": "/weɪv/",
+  "gloss": "n.（热、光、声等的）波，波浪 v. 挥手，挥动，波动",
+  "src": "zk"
+ },
+ {
+  "word": "way",
+  "phonetic": "/weɪ/",
+  "gloss": "n. 路，路线；方式，手段",
+  "src": "zk"
+ },
+ {
+  "word": "we",
+  "phonetic": "/wiː, wɪ/",
+  "gloss": "pron. 我们",
+  "src": "zk"
+ },
+ {
+  "word": "weak",
+  "phonetic": "/wiːk/",
+  "gloss": "a. 差的，弱的，淡的",
+  "src": "zk"
+ },
+ {
+  "word": "wealth",
+  "phonetic": "/welθ/",
+  "gloss": "n. 财富, 资源, 财产, 丰富, 富裕, 大量；[经] 财富",
+  "src": "ec"
+ },
+ {
+  "word": "wear",
+  "phonetic": "/weə(r)/",
+  "gloss": "v. 穿，戴",
+  "src": "zk"
+ },
+ {
+  "word": "weather",
+  "phonetic": "/weðə(r)/",
+  "gloss": "n. 天气",
+  "src": "zk"
+ },
+ {
+  "word": "website",
+  "phonetic": "",
+  "gloss": "n. 网站（全球资讯网的主机站）",
+  "src": "ec"
+ },
+ {
+  "word": "week",
+  "phonetic": "/wiːk/",
+  "gloss": "n. 星期，周",
+  "src": "zk"
+ },
+ {
+  "word": "weekday",
+  "phonetic": "/ˈwiːkdeɪ/",
+  "gloss": "n. 平日,工作日",
+  "src": "zk"
+ },
+ {
+  "word": "weekend",
+  "phonetic": "/wiːkˈend, ˈwiːkend/",
+  "gloss": "n. 周末",
+  "src": "zk"
+ },
+ {
+  "word": "weigh",
+  "phonetic": "/weɪ/",
+  "gloss": "vt. 称…的重量，重（若干）",
+  "src": "zk"
+ },
+ {
+  "word": "weight",
+  "phonetic": "/weɪt/",
+  "gloss": "n. 重，重量",
+  "src": "zk"
+ },
+ {
+  "word": "welcome",
+  "phonetic": "/ˈwelkəm/",
+  "gloss": "int.n. & v. 欢迎 a. 受欢迎的",
+  "src": "zk"
+ },
+ {
+  "word": "well",
+  "phonetic": "/wel/",
+  "gloss": "(better, best) ad. 好 a.好的,健康的 int. 好吧,那么,哎呀 n. 井",
+  "src": "zk"
+ },
+ {
+  "word": "west",
+  "phonetic": "/west/",
+  "gloss": "a. (在)西；向西,从西来的 ad. 在西方,向西方 n. 西部；西方",
+  "src": "zk"
+ },
+ {
+  "word": "wet",
+  "phonetic": "/wet/",
+  "gloss": "a. 湿的,潮的,多雨的",
+  "src": "zk"
+ },
+ {
+  "word": "whale",
+  "phonetic": "/hweil/",
+  "gloss": "n. 鲸；vi. 捕鲸；vt. 使惨败, 猛揍",
+  "src": "ec"
+ },
+ {
+  "word": "what",
+  "phonetic": "/wɔt; (US) hwɑt/",
+  "gloss": "pron. 什么,怎么样 a. 多么，何等；什么",
+  "src": "zk"
+ },
+ {
+  "word": "whatever",
+  "phonetic": "/wɔtˈevə(r)/",
+  "gloss": "conj. & pron. 无论什么，不管什么",
+  "src": "zk"
+ },
+ {
+  "word": "wheel",
+  "phonetic": "/wiːl; (US) hwiːl/",
+  "gloss": "n. 轮，机轮",
+  "src": "zk"
+ },
+ {
+  "word": "when",
+  "phonetic": "/wen/",
+  "gloss": "conj. 当…的时候 ad. 什么时候，何时",
+  "src": "zk"
+ },
+ {
+  "word": "whenever",
+  "phonetic": "/wenˈevə(r)/",
+  "gloss": "conj. 每当，无论何时",
+  "src": "zk"
+ },
+ {
+  "word": "where",
+  "phonetic": "/weə(r); (US) hweər/",
+  "gloss": "ad. 在哪里；往哪里",
+  "src": "zk"
+ },
+ {
+  "word": "whether",
+  "phonetic": "/ˈweðə(r); (US) ˈhweðər/",
+  "gloss": "conj. 是否",
+  "src": "zk"
+ },
+ {
+  "word": "which",
+  "phonetic": "/wɪtʃ; (US) hwɪtʃ/",
+  "gloss": "pron. 哪一个；哪些",
+  "src": "zk"
+ },
+ {
+  "word": "while",
+  "phonetic": "/waɪl; (US) hwaɪl/",
+  "gloss": "conj. 在…的时候,和…同时 n. 一会儿，一段时间",
+  "src": "zk"
+ },
+ {
+  "word": "white",
+  "phonetic": "/waɪt; (US) hwaɪt/",
+  "gloss": "a. 白色的 n. 白色",
+  "src": "zk"
+ },
+ {
+  "word": "who",
+  "phonetic": "/huː/",
+  "gloss": "pron. 谁",
+  "src": "zk"
+ },
+ {
+  "word": "whole",
+  "phonetic": "/həʊl/",
+  "gloss": "a. 整个的",
+  "src": "zk"
+ },
+ {
+  "word": "whom",
+  "phonetic": "/huːm/",
+  "gloss": "pron. (who的宾格 )",
+  "src": "zk"
+ },
+ {
+  "word": "whose",
+  "phonetic": "/huːz/",
+  "gloss": "pron. 谁的",
+  "src": "zk"
+ },
+ {
+  "word": "why",
+  "phonetic": "/waɪ; (US) hwaɪ/",
+  "gloss": "ad./ int. 为什么, 你难道不知道（表示反驳、不耐烦等）",
+  "src": "zk"
+ },
+ {
+  "word": "wide",
+  "phonetic": "/waid/",
+  "gloss": "a. 宽阔的",
+  "src": "zk"
+ },
+ {
+  "word": "wife",
+  "phonetic": "/waɪf/",
+  "gloss": "n. 妻子",
+  "src": "zk"
+ },
+ {
+  "word": "wild",
+  "phonetic": "/waild/",
+  "gloss": "n. 荒野, 荒地；a. 野性的, 野蛮的, 野生的, 失控的, 任性的, 杂乱的, 轻率的, 狂热的, 疯狂的；adv. 狂暴地, 失控地",
+  "src": "ec"
+ },
+ {
+  "word": "will",
+  "phonetic": "/wɪl/",
+  "gloss": "n. 意志, 遗嘱",
+  "src": "zk"
+ },
+ {
+  "word": "win",
+  "phonetic": "/wɪn/",
+  "gloss": "n. 获胜，赢得 ",
+  "src": "zk"
+ },
+ {
+  "word": "wind",
+  "phonetic": "/wɪnd/",
+  "gloss": "vt. 缠，连带；蜿蜒，弯曲 n. 风",
+  "src": "zk"
+ },
+ {
+  "word": "window",
+  "phonetic": "/ˈwɪndəʊ/",
+  "gloss": "n. 窗户；计算机的窗",
+  "src": "zk"
+ },
+ {
+  "word": "windy",
+  "phonetic": "/ˈwɪndɪ/",
+  "gloss": "a. 有风的，多风的",
+  "src": "zk"
+ },
+ {
+  "word": "wing",
+  "phonetic": "/wiŋ/",
+  "gloss": "n. 翅膀, 翼, 机翼, 派别；vt. 给...装上翼, 飞过, 使飞, 空运, 增加...速度；vi. 飞行",
+  "src": "ec"
+ },
+ {
+  "word": "winner",
+  "phonetic": "/ˈwɪnə(r)/",
+  "gloss": "n. 获胜者",
+  "src": "zk"
+ },
+ {
+  "word": "winter",
+  "phonetic": "/ˈwɪntə(r)/",
+  "gloss": "n. 冬天，冬季",
+  "src": "zk"
+ },
+ {
+  "word": "wise",
+  "phonetic": "/waiz/",
+  "gloss": "a. 明智的, 慎虑的, 聪明的, 博学的, 狡猾的, 机灵的；vi. 知道；vt. 教导, 告诉, 劝导",
+  "src": "ec"
+ },
+ {
+  "word": "wish",
+  "phonetic": "/wɪʃ/",
+  "gloss": "n. 愿望，祝愿 vt. 希望，想要，祝愿",
+  "src": "zk"
+ },
+ {
+  "word": "with",
+  "phonetic": "/wɪð/",
+  "gloss": "prep.关于,带有,以,和,用,有",
+  "src": "zk"
+ },
+ {
+  "word": "within",
+  "phonetic": "/wiˈðin/",
+  "gloss": "n. 内部, 里头；adv. 在内部, 在内心里；prep. 在...之内",
+  "src": "ec"
+ },
+ {
+  "word": "without",
+  "phonetic": "/wɪðaʊt/",
+  "gloss": "prep. 没有",
+  "src": "zk"
+ },
+ {
+  "word": "wolf",
+  "phonetic": "/wʊlf/",
+  "gloss": "n. 狼",
+  "src": "zk"
+ },
+ {
+  "word": "woman",
+  "phonetic": "/ˈwʊmən/",
+  "gloss": "n. 妇女，女人",
+  "src": "zk"
+ },
+ {
+  "word": "wonder",
+  "phonetic": "/ˈwʌndə(r)/",
+  "gloss": "v. 对…疑惑，感到惊奇,想知道 n. 惊讶,惊叹;奇迹",
+  "src": "zk"
+ },
+ {
+  "word": "wonderful",
+  "phonetic": "/ˈwʌndəfʊl/",
+  "gloss": "a. 美妙的，精彩的；了不起的；太好了",
+  "src": "zk"
+ },
+ {
+  "word": "wood",
+  "phonetic": "/wud/",
+  "gloss": "n.木头,木材,(复)树木,森林",
+  "src": "zk"
+ },
+ {
+  "word": "word",
+  "phonetic": "/wəːd/",
+  "gloss": "n. 词，单词；话",
+  "src": "zk"
+ },
+ {
+  "word": "work",
+  "phonetic": "/wəːk/",
+  "gloss": "n. 工作,劳动,事情 vi. 工作;(机器、器官等)运转,活动",
+  "src": "zk"
+ },
+ {
+  "word": "worker",
+  "phonetic": "/wəːkə(r)/",
+  "gloss": "n. 工人；工作者",
+  "src": "zk"
+ },
+ {
+  "word": "world",
+  "phonetic": "/wəːld/",
+  "gloss": "n. 世界",
+  "src": "zk"
+ },
+ {
+  "word": "worry",
+  "phonetic": "/wʌrɪ/",
+  "gloss": "n.& v. 烦恼,担忧,发怒,困扰",
+  "src": "zk"
+ },
+ {
+  "word": "worse",
+  "phonetic": "/wə:s/",
+  "gloss": "a. (bad的比较级)更坏的",
+  "src": "zk"
+ },
+ {
+  "word": "worst",
+  "phonetic": "/wə:st/",
+  "gloss": "a. (bad的最高级)最坏的",
+  "src": "zk"
+ },
+ {
+  "word": "worth",
+  "phonetic": "/wə:θ/",
+  "gloss": "a. 有…的价值,值得…的",
+  "src": "zk"
+ },
+ {
+  "word": "would",
+  "phonetic": "/wəd, wud/",
+  "gloss": "modal v.（will的过去时）将会,打算,想要,过去常常",
+  "src": "zk"
+ },
+ {
+  "word": "wound",
+  "phonetic": "/wu:nd/",
+  "gloss": "vt.伤,伤害 n. 创伤,伤口",
+  "src": "zk"
+ },
+ {
+  "word": "write",
+  "phonetic": "/raɪt/",
+  "gloss": "(wrote, written) v. 写，书写；写作，著述",
+  "src": "zk"
+ },
+ {
+  "word": "wrong",
+  "phonetic": "/rɔŋ/",
+  "gloss": "a. 错误,不正常,有毛病的",
+  "src": "zk"
+ },
+ {
+  "word": "X-ray",
+  "phonetic": "/eks-reɪ/",
+  "gloss": "n. X射线；X光",
+  "src": "zk"
+ },
+ {
+  "word": "yard",
+  "phonetic": "/jɑːd/",
+  "gloss": "n. 码；院子；场地",
+  "src": "zk"
+ },
+ {
+  "word": "year",
+  "phonetic": "/jɪə(r), jəː(r)/",
+  "gloss": "n. 年",
+  "src": "zk"
+ },
+ {
+  "word": "yellow",
+  "phonetic": "/ˈjeləʊ/",
+  "gloss": "a. 黄色的",
+  "src": "zk"
+ },
+ {
+  "word": "yes",
+  "phonetic": "/jes/",
+  "gloss": "ad. 是，好，同意",
+  "src": "zk"
+ },
+ {
+  "word": "yesterday",
+  "phonetic": "/ˈjestədeɪ/",
+  "gloss": "n.& ad. 昨天",
+  "src": "zk"
+ },
+ {
+  "word": "yet",
+  "phonetic": "/jet/",
+  "gloss": "ad. 尚，还，仍然",
+  "src": "zk"
+ },
+ {
+  "word": "yogurt",
+  "phonetic": "/ˈjɔ^әt/",
+  "gloss": "n. 酸乳酪；[医] 酸乳",
+  "src": "ec"
+ },
+ {
+  "word": "you",
+  "phonetic": "/juː, jʊ/",
+  "gloss": "pron. 你；你们",
+  "src": "zk"
+ },
+ {
+  "word": "young",
+  "phonetic": "/jʌŋ/",
+  "gloss": "a. 年轻的",
+  "src": "zk"
+ },
+ {
+  "word": "your",
+  "phonetic": "/jɔː/",
+  "gloss": "pron. 你的；你们的",
+  "src": "zk"
+ },
+ {
+  "word": "yours",
+  "phonetic": "/jɔːz, jʊəz/",
+  "gloss": "pron. 你的；你们的",
+  "src": "zk"
+ },
+ {
+  "word": "yourself",
+  "phonetic": "/jɔːˈself; (US) jʊərˈself/",
+  "gloss": "pron. 你自己",
+  "src": "zk"
+ },
+ {
+  "word": "youth",
+  "phonetic": "/juːθ/",
+  "gloss": "n. 青春；青年",
+  "src": "zk"
+ },
+ {
+  "word": "zero",
+  "phonetic": "/ˈzɪərəʊ/",
+  "gloss": "n. & num. 零,零度,零点",
+  "src": "zk"
+ },
+ {
+  "word": "zoo",
+  "phonetic": "/zuː/",
+  "gloss": "n. 动物园",
+  "src": "zk"
+ }
+]

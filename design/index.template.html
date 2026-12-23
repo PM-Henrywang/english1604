@@ -1,0 +1,1500 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>背单词 · 1604 — 页面设计稿</title>
+<style>
+:root{
+  --ink:#15181f; --sub:#5b6472; --mute:#8a919d; --line:#e6e3dc;
+  --card:#ffffff; --brand:#1f3a8a; --brand2:#2f4da3; --soft:#eef1f7;
+  --accent:#a8621f; --ok:#17794a; --warn:#bd7a10; --bad:#b3372f;
+  --r:14px; --shadow:0 1px 2px rgba(18,20,26,.05);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink); -webkit-font-smoothing:antialiased;
+  background:#eceeef;
+  min-height:100vh;
+}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+input,select{font:inherit;color:inherit}
+
+/* ---------- 顶部工具条 ---------- */
+.top{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:18px 26px 10px;max-width:1180px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;letter-spacing:.2px}
+.logo{width:30px;height:30px;border-radius:9px;background:var(--brand);
+  color:#fff;display:grid;place-items:center;font-size:15px;font-weight:600}
+.ver{font-size:11px;font-weight:600;color:var(--brand2);background:var(--soft);padding:2px 7px;border-radius:999px;letter-spacing:.4px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+.tabs button{display:flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;font-size:13px;font-weight:600;color:var(--sub);
+  border:1px solid transparent;transition:.18s}
+.tabs button:hover{background:#fff;color:var(--ink)}
+.tabs button.on{background:#fff;color:var(--brand);border-color:#dbe3f8;box-shadow:0 4px 12px -8px rgba(31,58,138,.5)}
+.tools{display:flex;gap:8px}
+.tools button{font-size:12.5px;font-weight:600;padding:7px 12px;border-radius:10px;border:1px solid #dde4f2;background:#fff;color:var(--sub)}
+.tools button:hover{color:var(--brand);border-color:#c7d4f5}
+
+/* ---------- 舞台 ---------- */
+.stage{display:flex;justify-content:center;align-items:flex-start;gap:34px;padding:16px 26px 46px;max-width:1180px;margin:0 auto}
+.device{position:relative;width:390px;height:844px;flex:none;background:#0b1020;border-radius:46px;padding:10px;
+  box-shadow:0 40px 80px -40px rgba(15,23,42,.6), 0 2px 0 rgba(255,255,255,.5) inset}
+.screen{position:relative;width:100%;height:100%;background:#f4f6fb;border-radius:37px;overflow:hidden}
+.notch{position:absolute;top:18px;left:50%;transform:translateX(-50%);width:104px;height:26px;background:#0b1020;border-radius:999px;z-index:30}
+
+/* ---------- 设计说明 ---------- */
+.notes{width:300px;flex:none;font-size:13px;line-height:1.75;color:var(--sub)}
+.notes h3{font-size:13px;color:var(--ink);margin:6px 0 8px;letter-spacing:.3px}
+.notes .note-card{background:rgba(255,255,255,.72);border:1px solid #e3e9f6;border-radius:16px;padding:14px 16px;margin-bottom:12px;backdrop-filter:blur(6px)}
+.notes ul{margin:0;padding-left:16px}
+.notes li{margin:3px 0}
+.notes b{color:var(--ink);font-weight:600}
+.notes .swatches{display:flex;gap:8px;margin-top:6px}
+.sw{width:26px;height:26px;border-radius:8px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
+.notes .mini{font-size:11.5px;color:var(--mute)}
+
+/* ---------- App 通用 ---------- */
+.app{position:absolute;inset:0;display:flex;flex-direction:column;background:#f4f6fb}
+.app-head{padding:40px 20px 12px;display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.app-head.between{align-items:center;padding-top:40px}
+.app-body{flex:1;overflow-y:auto;padding:2px 16px 96px;scrollbar-width:thin}
+.app-body::-webkit-scrollbar{width:0}
+.hi .date{font-size:12px;color:var(--mute);letter-spacing:.3px}
+.hi .greet{font-size:19px;font-weight:600;margin-top:3px;letter-spacing:.2px}
+.streak{display:flex;align-items:center;gap:5px;background:#fdf9f1;border-radius:999px;padding:6px 11px;font-size:12.5px;font-weight:600;
+  color:#8a5a12;border:1px solid #efe4cd}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--shadow);margin-bottom:12px}
+.card h4{margin:0 0 12px;font-size:13.5px;font-weight:600;display:flex;align-items:center;justify-content:space-between}
+.card h4 .hint{font-size:11.5px;font-weight:500;color:var(--mute)}
+.muted{color:var(--mute)}
+.bar{height:8px;border-radius:999px;background:#eef1f8;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:999px;background:var(--brand2);transition:width .5s cubic-bezier(.4,0,.2,1)}
+
+/* 进度环 */
+.pc{display:flex;align-items:center;gap:16px}
+.ring{position:relative;width:124px;height:124px;flex:none}
+.ring svg{transform:rotate(-90deg)}
+.ring .rg-bg{stroke:#eef1f8}
+.ring .rg-fg{stroke:url(#g1);stroke-linecap:round;transition:stroke-dashoffset .6s cubic-bezier(.4,0,.2,1)}
+.ring .center{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.ring .center b{display:block;font-size:25px;letter-spacing:-.5px;line-height:1;font-variant-numeric:tabular-nums}
+.ring .center span{display:block;font-size:10px;color:var(--mute);margin-top:5px;white-space:nowrap;letter-spacing:0}
+.pc .right{flex:1;min-width:0}
+.pc .right .t{font-size:12.5px;color:var(--mute)}
+.pc .right .v{font-size:14px;font-weight:700;margin:2px 0 10px;white-space:nowrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:2px}
+.stats div{text-align:center;padding:8px 2px;border-radius:12px;background:#f7f9fd}
+.stats b{display:block;font-size:15px;font-weight:600;letter-spacing:-.2px;font-variant-numeric:tabular-nums}
+.stats span{font-size:10.5px;color:var(--mute);display:flex;align-items:center;justify-content:center;gap:4px;margin-top:2px}
+.dot{width:6px;height:6px;border-radius:50%;display:inline-block}
+
+/* 任务 */
+.task{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px dashed #eef1f8}
+.task:last-child{border-bottom:0}
+.task .cb{width:22px;height:22px;border-radius:7px;border:1.6px solid #d5ddec;display:grid;place-items:center;flex:none;color:#fff}
+.task.done .cb{background:var(--ok);border-color:var(--ok)}
+.task .tx{flex:1;font-size:13.5px;font-weight:600}
+.task .tx small{display:block;font-weight:500;color:var(--mute);font-size:11.5px;margin-top:2px}
+.task .cnt{font-size:12px;color:var(--sub);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:12px;padding:12px 16px;font-size:14px;font-weight:600;
+  transition:.18s;border:1px solid transparent}
+.btn:active{transform:scale(.985)}
+.btn.primary{background:var(--brand);color:#fff;width:100%}
+.btn.ghost{background:#fff;border-color:#e2e8f5;color:var(--brand)}
+.btn.soft{background:var(--soft);color:var(--brand)}
+.btn.sm{padding:8px 12px;border-radius:10px;font-size:12.5px}
+.btn.ok{background:var(--ok);color:#fff}
+.btn.warn{background:var(--warn);color:#fff}
+.btn.bad{background:var(--bad);color:#fff}
+
+/* 日历 */
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:2px}
+.cal .wd{font-size:10.5px;color:var(--mute);text-align:center;padding-bottom:4px;font-weight:600}
+.cal .d{aspect-ratio:1;display:grid;place-items:center;border-radius:10px;font-size:11.5px;color:#a8b4c6;position:relative}
+.cal .d.has{background:var(--soft);color:var(--brand);font-weight:700}
+.cal .d.today{background:var(--brand);color:#fff;font-weight:600}
+.cal .d.off{opacity:.35}
+
+/* 底部导航 */
+.tabbar{position:absolute;left:0;right:0;bottom:0;height:66px;display:flex;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(12px);border-top:1px solid #edf0f7;padding-bottom:8px;z-index:10}
+.tabbar button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10.5px;color:#9aa7ba;font-weight:600}
+.tabbar button.on{color:var(--brand)}
+.tabbar svg{width:22px;height:22px}
+
+/* 背单词 */
+.mini-progress{flex:1;margin:0 12px}
+.mini-progress .bar{height:6px}
+.mini-progress .row{display:flex;justify-content:space-between;font-size:11px;color:var(--mute);margin-top:5px}
+.icon-btn{width:34px;height:34px;border-radius:11px;background:#fff;display:grid;place-items:center;color:var(--sub);box-shadow:0 6px 14px -12px rgba(16,24,40,.6);border:1px solid #eef1f8}
+.study-wrap{flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 18px}
+.wordcard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px 22px 26px;box-shadow:var(--shadow);text-align:center;position:relative;min-height:330px;display:flex;flex-direction:column;justify-content:center;cursor:pointer;transition:.25s}
+.wordcard:active{transform:scale(.995)}
+.word-row{display:flex;align-items:center;justify-content:center;gap:10px}
+.speak{width:36px;height:36px;flex:none;border-radius:11px;border:1px solid var(--line);background:#fff;
+  display:grid;place-items:center;color:var(--brand2);transition:.16s}
+.speak:active{background:var(--soft);transform:scale(.96)}
+.speak.sm{width:30px;height:30px;border-radius:9px}
+.speak.sm svg{width:15px;height:15px}
+.tips{text-align:left;margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
+.tips .tips-t{font-size:11px;font-weight:600;color:var(--mute);letter-spacing:.4px;margin-bottom:6px}
+.tips .tip{font-size:12.5px;color:#3a4350;line-height:1.6;padding-left:12px;position:relative}
+.tips .tip:before{content:"";position:absolute;left:0;top:8px;width:4px;height:4px;border-radius:50%;background:#c2c8d2}
+.ex{text-align:left;margin-top:14px;border-top:1px solid var(--line);padding-top:11px}
+.ex-h{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.ex-h .ex-t{font-size:11px;font-weight:600;color:var(--mute);letter-spacing:.4px}
+.btn-listen{display:inline-flex;align-items:center;gap:5px;height:26px;padding:0 9px;border-radius:8px;
+  border:1px solid #dfe4ee;background:#fff;color:var(--brand2);font-size:11.5px;font-weight:600}
+.btn-listen:active{background:var(--soft)}
+.btn-listen svg{width:13px;height:13px}
+.ex-line{display:flex;align-items:flex-start;gap:8px;margin-top:7px}
+.ex-en{flex:1;font-family:Arial,"Segoe UI",sans-serif;font-size:13.5px;line-height:1.55;color:var(--ink)}
+.ex-en b{font-weight:700;color:var(--brand2)}
+.ex-zh{font-size:11.5px;color:var(--sub);line-height:1.6;margin-top:4px}
+.ex-say{flex:none;width:26px;height:26px;border-radius:8px;border:1px solid var(--line);background:#fff;
+  display:grid;place-items:center;color:var(--brand2);margin-top:-2px}
+.ex-say:active{background:var(--soft)}
+.ex-say svg{width:13px;height:13px}
+.ex-empty{font-size:11.5px;color:var(--mute);line-height:1.6;margin-top:6px}
+.wordmeta{font-size:11.5px;color:var(--mute);display:flex;justify-content:center;gap:8px;margin-bottom:16px}
+.chip{font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:999px;background:#f2f5fb;color:var(--sub)}
+.chip.ok{background:#e8f6ee;color:var(--ok)} .chip.warn{background:#fdf1dd;color:#b5700b} .chip.bad{background:#fdecec;color:var(--bad)}
+.word-big{font-size:38px;font-weight:600;letter-spacing:.3px;line-height:1.15;word-break:break-word}
+.phonetic{font-family:"Lucida Sans Unicode","Segoe UI",serif;font-size:15px;color:var(--sub);margin-top:12px;min-height:22px}
+.flip-hint{font-size:12px;color:var(--mute);margin-top:22px;display:flex;align-items:center;justify-content:center;gap:6px}
+.gloss{margin-top:18px;text-align:left;display:flex;flex-direction:column;gap:8px;border-top:1px dashed #eef1f8;padding-top:14px}
+.gloss .g{font-size:13.5px;color:#33415c;line-height:1.65;display:flex;gap:8px}
+.gloss .g>span:last-child,.play-a .g>span:last-child{flex:1;min-width:0;word-break:break-word;overflow-wrap:anywhere}
+.play-a .g{display:flex;gap:8px;font-size:13.5px;color:#33415c;line-height:1.65;margin:0 0 4px}
+.gloss .pos{flex:none;font-size:11px;font-weight:700;color:var(--brand2);background:var(--soft);border-radius:6px;padding:1px 6px;height:19px;line-height:17px;margin-top:2px}
+.study-actions{padding:14px 18px 84px}
+.study-actions .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.study-actions .grid .btn{padding:14px 8px;border-radius:15px;font-size:13.5px}
+.kbd-tip{text-align:center;font-size:11px;color:var(--mute);margin-top:10px}
+
+/* 词表 */
+.search{display:flex;align-items:center;gap:8px;background:#fff;border-radius:13px;padding:10px 13px;border:1px solid #e8ecf4;margin-bottom:10px}
+.search input{border:0;outline:0;flex:1;font-size:14px;background:transparent}
+.chips{display:flex;gap:7px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px;background:#fff;color:var(--sub);border:1px solid #e8ecf4}
+.chips button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.list{background:#fff;border-radius:16px;padding:2px 14px;box-shadow:var(--shadow)}
+.row{display:flex;align-items:center;gap:11px;padding:11px 0;border-bottom:1px solid #f1f4fa;cursor:pointer}
+.row:last-child{border-bottom:0}
+.row .no{width:34px;flex:none;font-size:11px;color:#b8c3d4;font-variant-numeric:tabular-nums;text-align:right}
+.row .mid{flex:1;min-width:0}
+.row .w{font-size:14.5px;font-weight:700;letter-spacing:.2px;display:flex;align-items:baseline;gap:7px}
+.row .ph{font-family:"Lucida Sans Unicode","Segoe UI",serif;font-size:11.5px;color:var(--mute);font-weight:400}
+.row .gl{font-size:12px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.loadmore{text-align:center;padding:14px 0 4px}
+
+/* 自测 */
+.field{margin-bottom:12px}
+.field label{display:block;font-size:12px;color:var(--sub);font-weight:600;margin-bottom:6px}
+.field input[type=text],.field input[type=number],.field select{width:100%;padding:11px 12px;border-radius:11px;border:1px solid #e4eaf5;background:#fbfcff;outline:0;font-size:14px}
+.field input:focus,.field select:focus{border-color:#b9c9f2;background:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.seg{display:flex;background:#f1f4fb;border-radius:11px;padding:3px}
+.seg button{flex:1;padding:8px 4px;border-radius:9px;font-size:12.5px;font-weight:600;color:var(--sub)}
+.seg button.on{background:#fff;color:var(--brand);box-shadow:0 2px 6px -2px rgba(16,24,40,.18)}
+.paper{background:#fff;border-radius:16px;padding:22px 20px;box-shadow:var(--shadow)}
+.paper h2{font-size:16px;margin:0 0 4px;text-align:center;letter-spacing:.5px}
+.paper .pmeta{text-align:center;font-size:11.5px;color:var(--mute);margin:0 0 18px;
+  border-bottom:1px dashed #e6eaf3;padding-bottom:12px}
+.q{display:flex;gap:10px;font-size:13.5px;padding:9px 0;border-bottom:1px solid #f4f6fb;line-height:1.6}
+.q:last-child{border-bottom:0}
+.q .qn{width:22px;flex:none;color:#b8c3d4;font-size:11.5px;padding-top:2px;font-variant-numeric:tabular-nums}
+.q .qt{flex:1}
+.q .line{display:inline-block;min-width:96px;border-bottom:1px solid #d8dfec;height:15px;margin-left:4px}
+.paper{background:transparent;box-shadow:none;padding:0}
+.paper h2,.paper .pmeta{padding:0 14px}
+.paper .q{flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:11px 13px;margin:0 0 9px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.paper .q.judged{background:#fcfcfd}
+.paper .q.judged .qn{color:#b6c0d0}
+.paper .q.wrong{border-color:#f0c8c2;background:#fffafa}
+.qhead{display:flex;align-items:flex-start;gap:10px;width:100%}
+.qhead .qt{flex:1;min-width:0;word-break:break-word;overflow-wrap:anywhere}
+.qhead .qn{width:18px;flex:none;padding-top:2px}
+.rv{border:1px solid #dfe5f0;background:#fff;border-radius:9px;padding:3px 11px;font-size:11.5px;
+  color:var(--brand2);font-weight:600;cursor:pointer;line-height:1.7;flex:none;margin-left:auto;white-space:nowrap}
+.rv:hover{background:var(--soft);border-color:#c9d4ea}
+.sol{margin:9px 0 1px 28px;padding:10px 12px;background:#f8f9fc;border:1px solid #edf0f6;border-radius:10px}
+.sol .gwrap .g{display:flex;gap:7px;font-size:12.5px;color:#33415c;line-height:1.62;margin:0 0 3px}
+.sol .gwrap .pos{color:var(--brand2);font-family:Arial,Helvetica,sans-serif;font-size:11px;flex:none;min-width:36px}
+.sol .ph{font-family:"Lucida Sans Unicode","Segoe UI",sans-serif;color:#66748c;font-size:11.5px;margin-left:6px}
+.jd{display:flex;gap:8px;margin-top:8px}
+.jbtn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:4px 13px;font-size:12px;
+  font-weight:600;cursor:pointer;color:#4a5568}
+.jbtn.ok.on{background:#e6f6ec;border-color:#bfe6cd;color:#17794a}
+.jbtn.bad.on{background:#fdecea;border-color:#f5c6c1;color:#b3372f}
+.rec{cursor:pointer}
+.rec{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid #f1f4fa}
+.rec:last-child{border-bottom:0}
+.rec .thumb{width:44px;height:44px;border-radius:10px;background:var(--soft);display:grid;place-items:center;color:var(--brand2);flex:none}
+.rec .t{flex:1;min-width:0}
+.rec .t b{font-size:13px;display:block}
+.rec .t span{font-size:11px;color:var(--mute)}
+.rec .sc{font-size:13px;font-weight:700;color:var(--ok)}
+.empty{text-align:center;padding:26px 10px;color:var(--mute);font-size:12.5px}
+
+/* 复习 */
+.review-badge{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px}
+.rule{display:flex;gap:10px;align-items:flex-start;font-size:12px;color:var(--sub);line-height:1.6}
+.rule b{color:var(--ink)}
+
+/* 周报 */
+.hero{border-radius:16px;padding:20px 18px;color:#fff;position:relative;overflow:hidden;background:#1b2a4a}
+.hero .wk{font-size:11.5px;opacity:.72;letter-spacing:.5px}
+.hero .cheer{font-size:19px;font-weight:600;line-height:1.4;margin:8px 0 10px;letter-spacing:.2px}
+.hero .stars{display:flex;gap:4px;font-size:15px}
+.hero .stars i{font-style:normal;opacity:.28}
+.hero .stars i.on{opacity:1}
+.rstats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.hero .rstats div{background:rgba(255,255,255,.09);border-radius:10px;padding:10px 6px;text-align:center}
+.hero .rstats b{display:block;font-size:19px;letter-spacing:-.5px;color:#fff;font-variant-numeric:tabular-nums}
+.hero .rstats b span{color:rgba(255,255,255,.65)!important}
+.hero .rstats span{font-size:10.5px;color:rgba(255,255,255,.72)}
+.bars{display:flex;align-items:flex-end;gap:8px;height:96px;margin-top:6px}
+.bars .col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:100%}
+.bars .col i{display:block;width:100%;max-width:26px;border-radius:7px 7px 3px 3px;background:#dfe7fb;transition:height .4s}
+.bars .col.today i{background:var(--brand2)}
+.bars .col span{font-size:10px;color:var(--mute)}
+.bars .col b{font-size:10px;color:var(--sub);font-weight:600;height:12px}
+.goal{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px dashed #eef1f8}
+.goal:last-child{border-bottom:0}
+.goal .ic{width:30px;height:30px;border-radius:10px;background:var(--soft);display:grid;place-items:center;color:var(--brand2);flex:none}
+.goal .tx{flex:1;font-size:12.5px}
+.goal .tx small{display:block;color:var(--mute);font-size:11px;margin-top:1px}
+
+/* 弹层 / Toast */
+.sheet-mask{position:absolute;inset:0;background:rgba(15,23,42,.34);display:flex;align-items:flex-end;z-index:40;animation:fade .18s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.sheet{width:100%;max-height:90%;overflow:auto;background:#fff;border-radius:24px 24px 0 0;padding:18px 18px 26px;animation:up .24s cubic-bezier(.4,0,.2,1)}
+@keyframes up{from{transform:translateY(18px);opacity:.6}to{transform:none;opacity:1}}
+.sheet .grab{width:38px;height:4px;border-radius:99px;background:#e3e9f4;margin:0 auto 14px}
+.sheet h3{margin:0 0 4px;font-size:16px}
+.sheet .sub{font-size:12px;color:var(--mute);margin-bottom:14px}
+.sheet .gl{font-size:13px;color:#33415c;line-height:1.7;margin-bottom:14px}
+.sheet .gl .pos{font-size:11px;font-weight:700;color:var(--brand2);margin-right:5px}
+.toast{position:absolute;left:50%;bottom:96px;transform:translateX(-50%);background:rgba(16,24,40,.9);color:#fff;
+  font-size:12.5px;padding:9px 15px;border-radius:999px;z-index:50;animation:fade .2s ease;white-space:nowrap}
+
+/* 打印：只留试卷 */
+@media print{
+  .rv{display:none}
+  body *{visibility:hidden}
+  .paper,.paper *{visibility:visible}
+  .paper{position:absolute;left:0;top:0;width:100%;box-shadow:none;border-radius:0;padding:0}
+  .paper .q{padding:10px 0 30px;margin:0;border:0;border-bottom:1px solid #dfe3ea;border-radius:0;
+    box-shadow:none;background:#fff}
+  .paper h2,.paper .pmeta{padding:0}
+}
+
+@media (max-width: 1060px){ .notes{display:none} }
+@media (max-width: 720px){
+  .top{padding:12px 14px 4px}
+  .brand{font-size:15px}
+  .tabs{order:3;width:100%;margin:4px 0 0}
+  .stage{padding:8px 8px 30px}
+  .device{width:100%;max-width:390px;height:min(844px, calc(100vh - 150px));border-radius:36px;padding:0;background:none;box-shadow:none}
+  .device .notch{display:none}
+  .screen{border-radius:24px;box-shadow:0 20px 50px -30px rgba(15,23,42,.5)}
+}
+.qgrid{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-top:2px}
+.qnum{font:inherit;font-size:12px;padding:6px 0;border:1px solid var(--line);background:#fff;border-radius:8px;color:var(--sub);cursor:pointer}
+.qnum.on{background:#fdecea;border-color:#e9b3ad;color:#a3352c;font-weight:600}
+.play-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 18px;min-height:286px;display:flex;flex-direction:column;justify-content:center;gap:14px;text-align:center}
+.play-q{font-size:34px;font-weight:600;color:var(--ink);letter-spacing:.2px;line-height:1.25}
+.play-q.zh{font-size:17px;font-weight:500;line-height:1.7;text-align:left}
+.play-hide{color:var(--mute);font-size:12.5px}
+.play-a{text-align:left;display:flex;flex-direction:column;gap:6px;border-top:1px dashed var(--line);padding-top:14px;margin-top:2px}
+.play-a .word{font-size:24px;font-weight:600;color:var(--ink)}
+.play-bar{display:flex;gap:9px;margin-top:12px}
+.play-bar .btn{flex:1}
+.play-prog{height:4px;background:#e8e6e0;border-radius:99px;overflow:hidden;margin-bottom:12px}
+.play-prog i{display:block;height:100%;background:var(--brand2);border-radius:99px;transition:width .25s}
+.wrong-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.wrong-chips span{font-size:12px;padding:4px 9px;border-radius:99px;background:#fdecea;color:#8f2e27}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="brand"><span class="logo">W</span> 背单词 · 1604 <span class="ver">页面设计稿</span></div>
+  <nav class="tabs" id="tabs"></nav>
+  <div class="tools">
+    <button data-act="demo">填充演示进度</button>
+    <button data-act="reset">清空</button>
+  </div>
+</header>
+
+<main class="stage">
+  <div class="device">
+    <div class="notch"></div>
+    <div class="screen" id="screen"></div>
+  </div>
+  <aside class="notes" id="notes"></aside>
+</main>
+
+<script>
+const WORDS = __WORDS__;
+const TABS = [
+  {id:"home",   label:"首页",   icon:'<path d="M3 10.6 12 3l9 7.6V20a1 1 0 0 1-1 1h-5.5v-6.2h-5V21H4a1 1 0 0 1-1-1z"/>'},
+  {id:"study",  label:"背单词", icon:'<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15.5H6.5A2.5 2.5 0 0 0 4 21z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/>'},
+  {id:"list",   label:"词表",   icon:'<path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.6" cy="6" r="1.1"/><circle cx="3.6" cy="12" r="1.1"/><circle cx="3.6" cy="18" r="1.1"/>'},
+  {id:"quiz",   label:"自测",   icon:'<path d="M9 4h6v3H9z"/><path d="M7 5H5.5A1.5 1.5 0 0 0 4 6.5v13A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5v-13A1.5 1.5 0 0 0 18.5 5H17"/><path d="m8.5 13 2.2 2.2 4.4-4.4"/>'},
+  {id:"review", label:"复习",   icon:'<path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/>'},
+  {id:"report", label:"周报", nav:false, icon:'<path d="M4 20V9.5M10 20V4.5M16 20v-7M22 20H2"/>'}
+];
+const NOTES = {
+  home:['<b>第一屏先给结论</b>：进度环 = 已会 ÷ 1604，一眼知道背到哪。',
+        '<b>四个数字</b>分开统计：已会 / 不熟 / 记错 / 未学，颜色与标记按钮一致。',
+        '<b>学习进度比</b>单独一块，按"老师布置几次、完成几次"算，不跟背诵进度混在一起。',
+        '<b>今日任务</b>三条可点、可勾，完成后打卡按钮才亮，形成闭环。'],
+  study:['<b>一屏一张卡</b>：先只给英文，逼自己回忆；点卡片或按空格看音标释义。',
+         '<b>三个按钮固定在最下面</b>，拇指可及，颜色=状态色（绿/橙/红）。',
+         '<b>序号跟老师 PDF 对齐</b>，随时知道背到第几个、对应老师哪一段。',
+         '键盘 1 / 2 / 3 快捷标记，空格翻面；手机上是整块卡片点按。'],
+  list:['<b>序号列与老师 PDF 完全一致</b>，按老师说的"从 320 到 380"就能直接找到。',
+        '<b>搜索中英文都认</b>，考前可切"只看错词"突击。',
+        '点任意一行弹出详情，可当场改状态，也能从这里跳去背这个词。',
+        '长列表按需加载，1604 条滑动不卡。'],
+  quiz:['<b>范围用序号输入</b>，对应老师留的段；出卷、打印、做纸质卷子。',
+        '<b>交卷只记三件事</b>：错了几题、错哪几题、拍照存证——不逼你在线答题。',
+        '错词标成"记错"后直接进复习队列（暂不做单独错题本），同时计入学习进度比。',
+        '试卷打印版只留题号、题干和答题线，<b>不含答案</b>。'],
+  review:['<b>队列顺序</b>：记错 → 不熟 → 到期该复习的已会，错词永远优先。',
+          '<b>间隔规则</b>：记错 1 天、不熟 2 天、已会 7/15/30/60 天递增。',
+          '<b>抽查模式</b>单独开关：只抽已会词，答错立刻降级为不熟。',
+          '卡片上保留"上次结果 + 复习次数"，知道这个词反复在哪儿栽跟头。'],
+  report:['<b>给孩子看的第一眼是鼓励</b>：大字先夸"坚持了几天、背会多少词"，再放数据。',
+          '<b>三个大数字</b>：打卡天数 / 新词 / 复习量，配一周柱状图，一眼看到自己每天的付出。',
+          '<b>自测成绩单独说</b>：只讲"完成了几次、平均多少"，不排名、不比较。',
+          '<b>结尾给下周目标</b>：小步、可完成，让下周还有盼头。']
+};
+
+const $ = (s,r=document)=>r.querySelector(s);
+const val = (id, d="") => { const el = $("#"+id); return el ? el.value : d; };
+const esc = s => String(s).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const BACK = '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+/* ---------------- 状态（仅演示，不持久化） ---------------- */
+const st = {
+  tab: "home",
+  marks: new Map(),          // no -> 1已会 2不熟 3记错
+  checkins: new Set(),       // 'YYYY-MM-DD'
+  quizzes: [],               // 自测记录
+  daily: {},                 // 'YYYY-MM-DD' -> {new, rev, quiz}
+  tasks: {review:false, sample:false, neww:false},
+  settings: {dailyNew:15, reviewCap:60, sample:10, reportDay:"周日 20:00"},
+  studyNo: 1,
+  flipped: false,
+  filter: "all",
+  q: "",
+  show: 120,
+  detail: null,              // 弹出的单词
+  quizDraft: null,           // 正在出的卷
+  qmode: "英→汉",
+  qorder: "顺序",
+  sheet: null,               // 'done' | 'settings' | null
+  reviewMode: "queue",
+  reviewNo: null,
+  reviewDone: new Set(),
+  quizWrong: [],            // 最近一次自测的错词（no）
+  wrongPick: new Set(),     // 纸面卷勾选的错题
+  play: null,               // 在线自测进行中的状态
+  recOpen: null,            // 打开详情的是第几条自测记录
+  rev: {},                  // 逐词：已揭开谜底的 no -> true
+  sol: {}                   // 逐词：判定 1 记得 / 0 不记得
+};
+const byNo = new Map(WORDS.map(w=>[w.no,w]));
+const TODAY = new Date();
+
+/* ---------------- 工具 ---------------- */
+const pad = n => String(n).padStart(2,"0");
+const iso = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+function daysAgo(n){ const d = new Date(TODAY); d.setDate(d.getDate()-n); return d; }
+function counts(){
+  let a=0,b=0,c=0;
+  for(const v of st.marks.values()){ if(v===1)a++; else if(v===2)b++; else if(v===3)c++; }
+  return {learned:a, unsure:b, wrong:c, unlearned:WORDS.length-a-b-c, total:WORDS.length};
+}
+function streak(){
+  let n=0, d=new Date(TODAY);
+  if(!st.checkins.has(iso(d))) d = daysAgo(1);
+  while(st.checkins.has(iso(d))){ n++; d.setDate(d.getDate()-1); }
+  return n;
+}
+function posSplit(line){
+  const m = line.match(/^((?:modal v|n|v|vt|vi|adj|adv|prep|pron|conj|num|int|art|abbr|det|aux|pl)\.)\s*(.*)$/);
+  return m ? [m[1], m[2]] : ["", line];
+}
+function wordState(no){ return st.marks.get(no) || 0; }
+function stateChip(s){
+  return s===1?'<span class="chip ok">已会</span>':s===2?'<span class="chip warn">不熟</span>':s===3?'<span class="chip bad">记错</span>':'<span class="chip">未学</span>';
+}
+function ringHTML(pct){
+  const r=54, C=2*Math.PI*r, off=C*(1-pct/100);
+  return `<div class="ring">
+    <svg width="124" height="124" viewBox="0 0 124 124">
+      <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#6f8cf5"/><stop offset="100%" stop-color="#1f3a8a"/></linearGradient></defs>
+      <circle class="rg-bg" cx="62" cy="62" r="${r}" fill="none" stroke-width="11"/>
+      <circle class="rg-fg" cx="62" cy="62" r="${r}" fill="none" stroke-width="11"
+        stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}"/>
+    </svg>
+    <div class="center"><div><b>${Math.round(pct)}%</b><span>已会 ${counts().learned} / 1604</span></div></div>
+  </div>`;
+}
+
+/* ---------------- 演示数据 ---------------- */
+function seedDemo(){
+  st.marks.clear();
+  // 演示：按老师序号背到第 600 个，其中夹杂少量不熟/记错
+  WORDS.forEach(x=>{
+    if(x.no > 600) return;
+    if(x.no % 29 === 0) st.marks.set(x.no, 3);
+    else if(x.no % 13 === 0) st.marks.set(x.no, 2);
+    else st.marks.set(x.no, 1);
+  });
+  st.checkins.clear();
+  for(let i=1;i<=6;i++) st.checkins.add(iso(daysAgo(i)));
+  st.quizzes = [
+    {title:"词汇自测 1", from:1, to:40, mode:"英→汉", done:true, score:"38/40", at:"11-21"},
+    {title:"词汇自测 2", from:41, to:80, mode:"汉→英", done:true, score:"36/40", at:"11-23"},
+    {title:"词汇自测 3", from:81, to:120, mode:"混合", done:true, score:"33/40", at:"11-26"},
+    {title:"词汇自测 4", from:121, to:160, mode:"英→汉", done:false, score:"", at:""}
+  ];
+  // 本周每天的学习流水（周一→周日）
+  st.daily = {};
+  const newSeq = [12,15,0,9,18,14,0];
+  const revSeq = [16,22,0,11,19,24,0];
+  weekDays().forEach((d,i)=>{
+    if(iso(d) > iso(TODAY)) return;
+    const k = iso(d);
+    st.daily[k] = {new: newSeq[i], rev: revSeq[i], quiz: 0};
+  });
+  st.tasks = {review:false, sample:false, neww:false};
+  st.studyNo = firstUnlearned();
+  st.tab = "home";
+}
+function firstUnlearned(){
+  for(const w of WORDS) if(!st.marks.has(w.no)) return w.no;
+  return 1;
+}
+function ratio(){
+  const n = st.quizzes.length, dn = st.quizzes.filter(q=>q.done).length;
+  const words = st.quizzes.reduce((s,q)=>s+(q.to-q.from+1),0);
+  return {n, dn, pct: n? Math.round(dn/n*100):0, words};
+}
+/* 本周（周一为起点）的学习流水 */
+function weekDays(){
+  const out = [], d = new Date(TODAY);
+  const dow = (d.getDay()+6)%7;            // 周一=0
+  d.setDate(d.getDate()-dow);
+  for(let i=0;i<7;i++){ const x=new Date(d); x.setDate(d.getDate()+i); out.push(x); }
+  return out;
+}
+function weekStat(){
+  const days = weekDays();
+  let nw=0, rev=0, check=0, quiz=0;
+  const series = days.map(d=>{
+    const k = iso(d), v = st.daily[k] || {};
+    nw += v.new||0; rev += v.rev||0; quiz += v.quiz||0;
+    if(st.checkins.has(k)) check++;
+    return {label:"一二三四五六日"[(d.getDay()+6)%7], n: v.new||0, today: iso(d)===iso(TODAY)};
+  });
+  return {series, nw, rev, check, quiz, days};
+}
+
+/* ---------------- 首页 ---------------- */
+function homeHTML(){
+  const c = counts();
+  const pct = c.learned / c.total * 100;
+  const r = ratio();
+  const wk = ["日","一","二","三","四","五","六"];
+  const y = TODAY.getFullYear(), m = TODAY.getMonth();
+  const first = new Date(y,m,1).getDay(), dim = new Date(y,m+1,0).getDate();
+  let cal = wk.map(d=>`<div class="wd">${d}</div>`).join("");
+  for(let i=0;i<first;i++) cal += `<div class="d off"></div>`;
+  for(let d=1;d<=dim;d++){
+    const ds = `${y}-${pad(m+1)}-${pad(d)}`;
+    const cls = st.checkins.has(ds) ? "d has" : "d";
+    cal += `<div class="${cls}${d===TODAY.getDate()?" today":""}">${d}</div>`;
+  }
+  const doneToday = st.checkins.has(iso(TODAY));
+  const dueReview = c.wrong + c.unsure;
+  return `<div class="app">
+    <div class="app-head">
+      <div class="hi"><div class="date">${m+1}月${TODAY.getDate()}日 · 周${wk[TODAY.getDay()]}</div>
+        <div class="greet">${doneToday?"今天已打卡 ✔":"晚上好，继续加油"}</div></div>
+      <div style="display:flex;gap:7px;align-items:center">
+        <div class="streak"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4 0 6.2-2.7 6.2-6.2C18.2 11 12 4 12 4S5.8 11 5.8 15.8C5.8 19.3 8 22 12 22z"/><path d="M12 18.4a2.4 2.4 0 0 0 2.4-2.4c0-1.7-2.4-3.9-2.4-3.9s-2.4 2.2-2.4 3.9a2.4 2.4 0 0 0 2.4 2.4z" opacity=".55"/></svg> 连续 ${streak()} 天</div>
+        <button class="icon-btn" data-act="settings" aria-label="设置">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1A1.7 1.7 0 0 0 4.7 9a1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="app-body">
+      <section class="card">
+        <div class="pc">
+          ${ringHTML(pct)}
+          <div class="right">
+            <div class="t">背诵进度</div>
+            <div class="v">已会 ${c.learned} 词 · 还剩 ${c.unlearned}</div>
+            <div class="stats">
+              <div><b style="color:var(--ok)">${c.learned}</b><span><i class="dot" style="background:var(--ok)"></i>已会</span></div>
+              <div><b style="color:var(--warn)">${c.unsure}</b><span><i class="dot" style="background:var(--warn)"></i>不熟</span></div>
+              <div><b style="color:var(--bad)">${c.wrong}</b><span><i class="dot" style="background:var(--bad)"></i>记错</span></div>
+              <div><b style="color:#9aa7ba">${c.unlearned}</b><span><i class="dot" style="background:#cdd6e4"></i>未学</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h4>学习进度比 <span class="hint">按自测次数 · 以老师布置为准</span></h4>
+        ${r.n ? `
+        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px">
+          <b style="font-size:22px;letter-spacing:-.5px">${r.pct}%</b>
+          <span class="muted" style="font-size:11.5px">已完成 ${r.dn} / ${r.n} 次自测 · 覆盖 ${r.words} 词</span>
+        </div>
+        <div class="bar"><i style="width:${r.pct}%"></i></div>
+        <div class="mini" style="margin-top:8px;font-size:11px;color:var(--mute)">已完成的自测次数 ÷ 老师布置的次数</div>`
+        : `<div class="empty" style="padding:12px 0 6px">老师还没布置自测 · 布置后在这里记范围和成绩</div>
+           <button class="btn soft sm" data-act="tab:quiz">去登记自测范围</button>`}
+      </section>
+
+      <section class="card">
+        <h4>今日任务 <span class="hint">全部做完自动点亮打卡</span></h4>
+        <div class="task ${st.tasks.review?"done":""}" data-act="task:review"><div class="cb">${st.tasks.review?"✓":""}</div>
+          <div class="tx">复习到期单词<small>错词优先，再轮到不熟</small></div><div class="cnt">${dueReview} 个</div></div>
+        <div class="task ${st.tasks.sample?"done":""}" data-act="task:sample"><div class="cb">${st.tasks.sample?"✓":""}</div>
+          <div class="tx">抽查已会的词<small>防止背完又忘</small></div><div class="cnt">${st.settings.sample} 个</div></div>
+        <div class="task ${st.tasks.neww?"done":""}" data-act="task:neww"><div class="cb">${st.tasks.neww?"✓":""}</div>
+          <div class="tx">学新词<small>按老师序号往后推</small></div><div class="cnt">${st.settings.dailyNew} 个</div></div>
+        <div style="display:grid;grid-template-columns:1.4fr 1fr;gap:9px;margin-top:14px">
+          <button class="btn primary" data-act="tab:study">开始今日学习</button>
+          <button class="btn ${doneToday?"soft":"ghost"}" data-act="checkin">${doneToday?"已打卡":"打卡"}</button>
+        </div>
+      </section>
+
+      <section class="card" data-act="tab:report" style="cursor:pointer">
+        <div style="display:flex;align-items:center;gap:12px">
+          <div style="width:42px;height:42px;border-radius:13px;background:#fff;display:grid;place-items:center;box-shadow:0 8px 16px -12px rgba(31,58,138,.9)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3b5bdb" stroke-width="1.9" stroke-linecap="round"><path d="M4 20V9.5M10 20V4.5M16 20v-7M22 20H2"/></svg>
+          </div>
+          <div style="flex:1">
+            <b style="font-size:13.5px">本周报告</b>
+            <div class="muted" style="font-size:11.5px;margin-top:2px">${weekStat().check} 天打卡 · ${weekStat().nw} 个新词 · 点开看看这周的进步</div>
+          </div>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#93a1b5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+        </div>
+      </section>
+
+      <section class="card">
+        <h4>${m+1} 月打卡 <span class="hint">连续 ${streak()} 天</span></h4>
+        <div class="cal">${cal}</div>
+      </section>
+    </div>
+    ${tabbarHTML("home")}
+  </div>`;
+}
+
+/* ---------------- 发音 / 背诵要点 ---------------- */
+let enVoice = null, zhVoice = null;
+function pickVoice(){
+  if(!("speechSynthesis" in window)) return;
+  const vs = speechSynthesis.getVoices() || [];
+  enVoice = vs.find(v=>/^en[-_]US/i.test(v.lang)) || vs.find(v=>/^en[-_]GB/i.test(v.lang)) || vs.find(v=>/^en/i.test(v.lang)) || null;
+  zhVoice = vs.find(v=>/^zh[-_]CN/i.test(v.lang)) || vs.find(v=>/^zh/i.test(v.lang)) || null;
+}
+if("speechSynthesis" in window){
+  pickVoice(); speechSynthesis.onvoiceschanged = pickVoice;
+}
+function saySents(items){
+  if(!("speechSynthesis" in window)){ toast("这台设备不支持朗读"); return; }
+  speechSynthesis.cancel();
+  items.forEach(it=>{
+    const clean = String(it.t).replace(/\s*\(.*?\)\s*/g, "").replace(/[’']/g, "'").trim();
+    if(!clean) return;
+    const u = new SpeechSynthesisUtterance(clean);
+    u.lang = it.lang || "en-US";
+    u.rate = it.rate || (u.lang === "en-US" ? .88 : 1);
+    u.pitch = 1;
+    const v = u.lang === "en-US" ? enVoice : zhVoice;
+    if(v) u.voice = v;
+    speechSynthesis.speak(u);
+  });
+}
+function say(text){ saySents([{t:text, lang:"en-US"}]); }
+
+/* 中文讲解时把词性缩写读成人话，画面上的字不动 */
+const POS_SAY = {"modal v.":"情态动词","aux.":"助动词","abbr.":"缩写词","prep.":"介词","pron.":"代词",
+  "conj.":"连词","adj.":"形容词","adv.":"副词","vt.":"及物动词","vi.":"不及物动词","num.":"数词",
+  "art.":"冠词","det.":"限定词","int.":"感叹词","n.":"名词","v.":"动词"};
+function speakable(zh){
+  let s = String(zh);
+  Object.keys(POS_SAY).sort((a,b)=>b.length-a.length).forEach(k=>{ s = s.split(k).join(POS_SAY[k]); });
+  return s.replace(/\//g, "或").replace(/[（）()]/g, " ").replace(/\s+/g, " ").trim();
+}
+function tipsOf(w){
+  return (w.tip && w.tip.length) ? w.tip : ["先听一遍发音，再按音节读两遍；合上书回想意思，想不起来就翻面。"];
+}
+function explain(w){
+  const items = [{t:"这个词是 " + String(w.w).replace(/[()（）]/g," ") + "。", lang:"zh-CN", rate:1}];
+  tipsOf(w).forEach(t=>items.push({t:speakable(t), lang:"zh-CN", rate:1}));
+  const s = (w.ex && w.ex[0]) ? w.ex[0] : null;
+  if(s) items.push({t:s.en, lang:"en-US", rate:.86});
+  saySents(items);
+}
+function tipsHTML(w){
+  const arr = tipsOf(w);
+  return `<div class="tips"><div class="tips-t">背诵要点</div>${arr.map(t=>`<div class="tip">${esc(t)}</div>`).join("")}</div>`;
+}
+function exHTML(w){
+  const s = (w.ex && w.ex[0]) ? w.ex[0] : null;
+  const play = `<button class="btn-listen" data-act="explain:${w.no}">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6.5 8.5H4v7h2.5L11 19z"/><path d="M15.2 8.6a5 5 0 0 1 0 6.8"/><path d="M17.8 6a8.5 8.5 0 0 1 0 12"/></svg>听讲解</button>`;
+  if(!s) return `<div class="ex"><div class="ex-h"><span class="ex-t">例句 · 讲解</span>${play}</div>
+     <div class="ex-empty">这个词暂时没有配例句，点「听讲解」会读它的背诵要点。</div></div>`;
+  const en = esc(s.en).replace(new RegExp("\\b("+String(w.w).replace(/[.*+?^${}()|[\]\\]/g,"\\$&").replace(/[()（）]/g,"")+"\\w*)","i"), "<b>$1</b>");
+  return `<div class="ex">
+    <div class="ex-h"><span class="ex-t">例句 · 讲解</span>${play}</div>
+    <div class="ex-line">
+      <span class="ex-en">${en}</span>
+      <button class="ex-say" data-act="exsay:${w.no}" aria-label="朗读例句">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6.5 8.5H4v7h2.5L11 19z"/><path d="M15.2 8.6a5 5 0 0 1 0 6.8"/><path d="M17.8 6a8.5 8.5 0 0 1 0 12"/></svg>
+      </button>
+    </div>
+    <div class="ex-zh">${esc(s.zh)}</div>
+  </div>`;
+}
+
+/* ---------------- 背单词 ---------------- */
+function studyHTML(){
+  const no = st.studyNo, w = byNo.get(no) || WORDS[0];
+  const stt = wordState(no);
+  const c = counts();
+  const pct = (c.learned+c.unsure+c.wrong)/c.total*100;
+  return `<div class="app">
+    <div class="app-head between">
+      <button class="icon-btn" data-act="tab:home" aria-label="返回">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <div class="mini-progress">
+        <div class="bar"><i style="width:${pct}%"></i></div>
+        <div class="row"><span>第 ${no} 个 / 1604</span><span>还剩 ${c.unlearned}</span></div>
+      </div>
+      <button class="icon-btn" data-act="tab:list" aria-label="词表">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.6" cy="6" r="1.1" fill="currentColor" stroke="none"/><circle cx="3.6" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="3.6" cy="18" r="1.1" fill="currentColor" stroke="none"/></svg>
+      </button>
+    </div>
+    <div class="study-wrap">
+      <div class="wordcard" data-act="flip">
+        <div class="wordmeta"><span>${w.g.length>1?w.g.length+" 个词性":""}</span>${stateChip(stt)}</div>
+        <div class="word-row">
+          <div class="word-big">${esc(w.w)}</div>
+          <button class="speak" data-act="say:${w.no}" aria-label="朗读单词"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6.5 8.5H4v7h2.5L11 19z"/><path d="M15.2 8.6a5 5 0 0 1 0 6.8"/><path d="M17.8 6a8.5 8.5 0 0 1 0 12"/></svg></button>
+        </div>
+        ${st.flipped
+          ? `<div class="phonetic">${esc(w.ph||"—")}</div>
+             <div class="gloss">${w.g.map(g=>{const [p,t]=posSplit(g);
+                 return `<div class="g">${p?`<span class="pos">${esc(p)}</span>`:""}<span>${esc(t)}</span></div>`}).join("")}</div>${exHTML(w)}${tipsHTML(w)}`
+          : `<div class="flip-hint">
+               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="3.4"/></svg>
+               点一下看音标和释义</div>`}
+      </div>
+    </div>
+    <div class="study-actions">
+      <div class="grid">
+        <button class="btn ok" data-act="mark:1">认识</button>
+        <button class="btn warn" data-act="mark:2">不熟</button>
+        <button class="btn bad" data-act="mark:3">记错</button>
+      </div>
+      <div class="kbd-tip">键盘 1 认识 · 2 不熟 · 3 记错 · 空格翻面</div>
+    </div>
+    ${tabbarHTML("study")}
+  </div>`;
+}
+
+/* ---------------- 词表 ---------------- */
+function filtered(){
+  const q = st.q.trim().toLowerCase();
+  return WORDS.filter(w=>{
+    const s = wordState(w.no);
+    if(st.filter==="unlearned" && s!==0) return false;
+    if(st.filter==="learned" && s!==1) return false;
+    if(st.filter==="unsure" && s!==2) return false;
+    if(st.filter==="wrong" && s!==3) return false;
+    if(!q) return true;
+    return w.w.toLowerCase().includes(q) || w.g.join(" ").includes(st.q.trim());
+  });
+}
+function listRowsHTML(){
+  const arr = filtered();
+  const show = arr.slice(0, st.show);
+  const rows = show.map(w=>{
+    const s = wordState(w.no);
+    const col = s===1?"var(--ok)":s===2?"var(--warn)":s===3?"var(--bad)":"#dbe2ee";
+    return `<div class="row" data-act="open:${w.no}">
+      <div class="no">${w.no}</div>
+      <div class="mid">
+        <div class="w">${esc(w.w)}<span class="ph">${esc(w.ph||"")}</span></div>
+        <div class="gl">${esc(w.g[0])}</div>
+      </div>
+      <button class="speak sm" data-act="say:${w.no}" aria-label="朗读"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6.5 8.5H4v7h2.5L11 19z"/><path d="M15.2 8.6a5 5 0 0 1 0 6.8"/><path d="M17.8 6a8.5 8.5 0 0 1 0 12"/></svg></button>
+      <i class="dot" style="background:${col};width:8px;height:8px"></i>
+    </div>`;
+  }).join("");
+  const more = arr.length > show.length
+    ? `<div class="loadmore"><button class="btn ghost sm" data-act="more">加载更多（还有 ${arr.length-show.length} 个）</button></div>`
+    : "";
+  return rows ? rows + more : `<div class="empty">没有匹配的单词</div>`;
+}
+function listHTML(){
+  const arr = filtered();
+  const chips = [["all","全部"],["unlearned","未学"],["learned","已会"],["unsure","不熟"],["wrong","记错"]]
+    .map(([k,t])=>`<button class="${st.filter===k?"on":""}" data-act="filter:${k}">${t}</button>`).join("");
+  return `<div class="app">
+    <div class="app-head" style="padding-bottom:6px">
+      <div class="hi"><div class="greet">词表</div><div class="date">老师 PDF · 序号 1–1604</div></div>
+      <div class="streak" style="color:var(--brand);border-color:#e3eaf9;background:#fff">${arr.length} 词</div>
+    </div>
+    <div class="app-body">
+      <div class="search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#93a1b5" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+        <input id="q" placeholder="搜英文或中文" value="${esc(st.q)}">
+      </div>
+      <div class="chips">${chips}</div>
+      <div class="list" id="wordlist">${listRowsHTML()}</div>
+    </div>
+    ${tabbarHTML("list")}
+  </div>`;
+}
+
+/* ---------------- 自测 ---------------- */
+function quizHTML(){
+  if(st.play) return playHTML();
+  if(st.quizDraft) return paperHTML();
+  const recs = st.quizzes.map((q,qi)=>`
+    <div class="rec" data-act="rec:${qi}">
+      <div class="thumb"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="m8 12 3 3 5-6"/></svg></div>
+      <div class="t"><b>${esc(q.title)}</b><span>${q.from}–${q.to} · ${q.mode} · ${q.at||"未完成"}</span></div>
+      <div class="sc" style="color:${q.done?"var(--ok)":"var(--mute)"}">${q.done?esc(q.score):"待做"}</div>
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9aa6bd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="m9 6 6 6-6 6"/></svg>
+    </div>`).join("");
+  return `<div class="app">
+    <div class="app-head" style="padding-bottom:6px">
+      <div class="hi"><div class="greet">自测</div><div class="date">老师留的范围，出卷 → 纸面作答 → 拍照</div></div>
+    </div>
+    <div class="app-body">
+      <section class="card">
+        <h4>新建自测 <span class="hint">范围填序号</span></h4>
+        <div class="field"><label>名称</label><input type="text" id="qtitle" placeholder="例：Unit 3 单词自测" value="单词自测"></div>
+        <div class="two">
+          <div class="field"><label>从 第几个</label><input type="number" id="qfrom" min="1" max="1604" value="121"></div>
+          <div class="field"><label>到 第几个</label><input type="number" id="qto" min="1" max="1604" value="160"></div>
+        </div>
+        <div class="field"><label>方向</label>
+          <div class="seg" id="segmode">
+            <button data-act="mode:英→汉" class="on">英 → 汉</button>
+            <button data-act="mode:汉→英">汉 → 英</button>
+            <button data-act="mode:混合">混合</button>
+          </div>
+        </div>
+        <div class="field"><label>顺序</label>
+          <div class="seg" id="segorder">
+            <button data-act="order:顺序" class="on">按序号</button>
+            <button data-act="order:乱序">乱序</button>
+          </div>
+        </div>
+        <button class="btn primary" data-act="gen">生成试卷（纸面）</button>
+      </section>
+
+      <section class="card">
+        <h4>自测记录 <span class="hint">${st.quizzes.filter(q=>q.done).length}/${st.quizzes.length} 已完成</span></h4>
+        ${recs || `<div class="empty">还没有自测记录</div>`}
+      </section>
+    </div>
+    ${tabbarHTML("quiz")}
+    ${st.recOpen!==null ? recSheetHTML() : ""}
+  </div>`;
+}
+
+function paperHTML(){
+  const d = st.quizDraft;
+  const total = d.items.length;
+  const sol = st.sol || {}, rev = st.rev || {};
+  const judged = d.items.filter(it=>sol[it.no]!==undefined).length;
+  const qs = d.items.map((it,i)=>{
+    const [p,t] = posSplit(it.g[0]);
+    const left = d.mode==="汉→英" || (d.mode==="混合" && i%2===1)
+      ? `<span style="color:#5a6a86">${esc(p?t:"")}</span>`
+      : `<b>${esc(it.w)}</b>`;
+    const shown = !!rev[it.no];
+    const jd = sol[it.no];
+    return `<div class="q${jd!==undefined?" judged":""}${jd===0?" wrong":""}">
+      <div class="qhead">
+        <div class="qn">${i+1}</div>
+        <div class="qt">${left}</div>
+        <button class="rv" data-act="rv:${it.no}">${shown?"收起":"揭开谜底"}</button>
+      </div>
+      ${shown?`<div class="sol">
+        ${(d.mode==="汉→英" || (d.mode==="混合" && i%2===1))?`<div style="font-weight:700;font-size:15px;margin:0 0 5px">${esc(it.w)}${it.ph?`<span class="ph">${esc(it.ph)}</span>`:""}</div>`:""}
+        <div class="gwrap">${glossHTML(it)}${(d.mode==="英→汉"||(d.mode==="混合"&&i%2===0))&&it.ph?`<span class="ph">${esc(it.ph)}</span>`:""}</div>
+        ${(it.ex&&it.ex[0])?`<div style="font-size:11.5px;color:#66748c;margin-top:4px;line-height:1.6">
+          ${esc(it.ex[0].en)}${it.ex[0].zh?`<br><span style="color:#8a919d">${esc(it.ex[0].zh)}</span>`:""}</div>`:""}
+        <div class="jd">
+          <button class="jbtn ok${jd===1?" on":""}" data-act="jd:1:${it.no}">记得</button>
+          <button class="jbtn bad${jd===0?" on":""}" data-act="jd:0:${it.no}">不记得</button>
+        </div>
+      </div>`:""}
+    </div>`;
+  }).join("");
+  return `<div class="app">
+    <div class="app-head between">
+      <button class="icon-btn" data-act="back-quiz">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <div style="text-align:center;flex:1"><b style="font-size:14px">${esc(d.title)}</b>
+        <div class="muted" style="font-size:11px">${d.from}–${d.to} · ${d.mode} · 已判 ${judged}/${total}</div></div>
+      <span style="width:34px"></span>
+    </div>
+    <div class="app-body" style="padding-bottom:120px">
+      <div class="paper">
+        <h2>${esc(d.title)}</h2>
+        <div class="pmeta">初中课标词汇 1604 · 第 ${d.from} – ${d.to} 个 · 共 ${total} 题 · ${d.mode}<br>
+          先在心里写出答案，再点这个词后面的「揭开谜底」，对照释义和例句判记得 / 不记得</div>
+        ${qs}
+        <div style="margin-top:18px;font-size:11.5px;color:var(--mute);text-align:center">姓名 ____________　日期 ____________　得分 ________</div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px">
+        <button class="btn ghost" data-act="print">打印 / 存 PDF</button>
+        <button class="btn ok" data-act="insave">保存结果</button>
+      </div>
+    </div>
+    ${tabbarHTML("quiz")}
+    ${st.sheet==="done" ? doneSheetHTML() : ""}
+    ${st.recOpen!==null ? recSheetHTML() : ""}
+  </div>`;
+}
+
+function draftFromRec(q){
+  const items = WORDS.filter(w=>w.no>=q.from && w.no<=q.to);
+  st.quizDraft = {title:q.title, from:q.from, to:q.to, mode:q.mode, order:q.order,
+                  items: q.order==="乱序" ? items.slice().sort(()=>Math.random()-.5) : items};
+  st.wrongPick = new Set(q.wrong || []); st.rev = {}; st.sol = {};
+  return st.quizDraft;
+}
+function recItemIndex(q, no){
+  const items = WORDS.filter(w=>w.no>=q.from && w.no<=q.to);
+  return items.findIndex(w=>w.no===no) + 1;
+}
+function recSheetHTML(){
+  const q = st.quizzes[st.recOpen]; if(!q) return "";
+  const wrong = (q.wrong || []).map(no=>recItemIndex(q,no)).filter(n=>n>0);
+  return `<div class="sheet-mask" data-act="rec-close">
+    <div class="sheet" data-stop="1">
+      <div class="grab"></div>
+      <h3>${esc(q.title)}</h3>
+      <div class="sub">${q.from}–${q.to} · ${q.mode} · ${q.order||"按序号"} · ${q.at||"未完成"}${q.done?" · "+esc(q.score):""}</div>
+      ${wrong.length?`<div class="field"><label>做错的题号</label><div class="muted" style="font-size:12.5px">第 ${wrong.join("、")} 题</div></div>`:""}
+      <div style="display:grid;gap:9px;margin-top:8px">
+        <button class="btn primary" data-act="playrec">打开这份 · 逐词揭开谜底</button>
+        <button class="btn ghost" data-act="reprint">再看这份纸面卷</button>
+        ${q.done?"":`<button class="btn ok" data-act="recdone">记录成绩</button>`}
+        <button class="btn ghost" data-act="rec-close">关闭</button>
+      </div>
+    </div>
+  </div>`;
+}
+function doneSheetHTML(){
+  return `<div class="sheet-mask" data-act="close-sheet">
+    <div class="sheet" data-stop="1">
+      <div class="grab"></div>
+      <h3>记录这次自测</h3>
+      <div class="sub">纸面写完后，把错题标出来、拍张照存证</div>
+      <div class="field"><label>点一下错的题号 <span class="hint" id="wrongscore"></span></label>
+        <div id="wronggrid" class="qgrid">${wrongGridHTML()}</div>
+      </div>
+      <div class="field"><label>拍照上传</label>
+        <label style="display:block;border:1.5px dashed #d7e0f2;border-radius:12px;padding:16px;text-align:center;color:var(--sub);font-size:12.5px;background:#fbfcff">
+          <input type="file" accept="image/*" capture="environment" id="photo" style="display:none">
+          点这里拍照 / 选择照片
+        </label>
+        <div id="photothumb" style="margin-top:8px"></div>
+      </div>
+      <button class="btn primary" data-act="save-quiz">保存记录</button>
+    </div>
+  </div>`;
+}
+
+function wrongGridHTML(){
+  const d = st.quizDraft; if(!d) return "";
+  return d.items.map((it,i)=>{
+    const on = st.wrongPick.has(it.no) ? " on" : "";
+    return `<button class="qnum${on}" data-act="wtoggle:${it.no}">${i+1}</button>`;
+  }).join("");
+}
+function wrongScoreText(){
+  const d = st.quizDraft; if(!d) return "";
+  const n = st.wrongPick.size, t = d.items.length;
+  return n ? `错了 ${n} 题 · ${t-n}/${t}` : `全对 · ${t}/${t}`;
+}
+function refreshWrongPick(){
+  const g = screen.querySelector("#wronggrid"); if(g) g.innerHTML = wrongGridHTML();
+  const t = screen.querySelector("#wrongscore"); if(t) t.textContent = wrongScoreText();
+}
+function playDir(d){ return d.mode==="混合" ? (d.i%2===0?"英→汉":"汉→英") : d.mode; }
+function glossHTML(w, cls){
+  return w.g.map(g=>{ const [p,t]=posSplit(g);
+    return `<div class="${cls||"g"}">${p?`<span class="pos">${esc(p)}</span>`:""}<span>${esc(t)}</span></div>`; }).join("");
+}
+function playHTML(){
+  const d = st.play;
+  if(d.done) return playResultHTML();
+  const w = byNo.get(d.items[d.i].no);
+  const dir = playDir(d);
+  const prompt = dir==="英→汉"
+    ? `<div class="play-q">${esc(w.w)}</div>
+       <button class="btn ghost" style="align-self:center;padding:6px 14px" data-act="say:${w.no}">听发音</button>`
+    : `<div class="play-q zh">${glossHTML(w,"g2")}</div>`;
+  const answer = dir==="英→汉"
+    ? `<div class="play-a"><div class="phonetic">${esc(w.ph||"")}</div>${glossHTML(w)}</div>${exHTML(w)}`
+    : `<div class="play-a"><div class="word">${esc(w.w)}</div><div class="phonetic">${esc(w.ph||"")}</div></div>${exHTML(w)}`;
+  const pct = Math.round((d.i/d.items.length)*100);
+  return `<div class="app">
+    <div class="app-head between">
+      <button class="icon-btn" data-act="play-quit">${BACK}</button>
+      <div style="text-align:center;flex:1"><b style="font-size:14px">${esc(d.title)}</b>
+        <div class="muted" style="font-size:11px">第 ${d.i+1} / ${d.items.length} 题 · ${dir}</div></div>
+      <span style="width:34px"></span>
+    </div>
+    <div class="app-body">
+      <div class="play-prog"><i style="width:${pct}%"></i></div>
+      <div class="play-card">
+        ${prompt}
+        ${d.show ? answer : `<div class="play-hide">先在心里（或纸上）写出答案，再看谜底</div>`}
+      </div>
+      ${d.show ? `
+      <div class="play-bar">
+        <button class="btn bad" data-act="judge:3">不记得</button>
+        <button class="btn ok" data-act="judge:1">记得</button>
+      </div>` : `
+      <div class="play-bar">
+        <button class="btn ghost" data-act="play-skip">跳过</button>
+        <button class="btn primary" data-act="reveal">揭开谜底</button>
+      </div>`}
+    </div>
+    ${tabbarHTML("quiz")}
+  </div>`;
+}
+function playResultHTML(){
+  const d = st.play, total = d.items.length, right = d.right.length;
+  const wrongs = d.wrong.map(no=>byNo.get(no)).filter(Boolean);
+  return `<div class="app">
+    <div class="app-head between">
+      <button class="icon-btn" data-act="play-quit">${BACK}</button>
+      <div style="text-align:center;flex:1"><b style="font-size:14px">自测结果</b>
+        <div class="muted" style="font-size:11px">${esc(d.title)} · ${d.from}–${d.to} · ${d.mode}</div></div>
+      <span style="width:34px"></span>
+    </div>
+    <div class="app-body">
+      <section class="card" style="text-align:center">
+        <div class="muted" style="font-size:12px">看清楚、想清楚以后记下的分</div>
+        <div style="font-size:40px;font-weight:600;margin:8px 0;color:var(--ink)">${right}<span style="font-size:17px;color:var(--mute)"> / ${total}</span></div>
+        <div class="muted" style="font-size:12px">错的词已经排到复习队列最前面</div>
+      </section>
+      ${wrongs.length ? `<section class="card"><h4>要再看的 ${wrongs.length} 个</h4>
+        <div class="wrong-chips">${wrongs.map(w=>`<span>${esc(w.w)}</span>`).join("")}</div></section>`
+      : `<section class="card"><h4>这一轮全对</h4><div class="muted" style="font-size:12.5px">没有漏的，可以换下一批了。</div></section>`}
+      <div class="play-bar" style="margin-top:4px">
+        ${wrongs.length ? `<button class="btn ghost" data-act="play-retry">只测错词</button>` : ""}
+        <button class="btn primary" data-act="play-save">完成并记录</button>
+      </div>
+    </div>
+    ${tabbarHTML("quiz")}
+  </div>`;
+}
+function startPlay(){
+  const d = st.quizDraft;
+  st.play = {title:d.title, from:d.from, to:d.to, mode:d.mode, order:d.order,
+             items:d.items.map(it=>({no:it.no})), i:0, show:false, right:[], wrong:[], done:false};
+  st.quizDraft = null; render();
+}
+
+/* ---------------- 复习 ---------------- */
+function queue(){
+  const wrongs = WORDS.filter(w=>wordState(w.no)===3);
+  const unsures = WORDS.filter(w=>wordState(w.no)===2);
+  const learned = WORDS.filter(w=>wordState(w.no)===1);
+  if(st.reviewMode==="sample") return learned.slice(0,10);
+  const qw = new Set(st.quizWrong || []);
+  return [...wrongs, ...unsures]
+    .sort((a,b)=>(qw.has(b.no)?1:0)-(qw.has(a.no)?1:0))
+    .slice(0, 60);
+}
+function reviewHTML(){
+  const qs = queue();
+  if(!st.reviewNo || !byNo.get(st.reviewNo) || !qs.some(w=>w.no===st.reviewNo)) st.reviewNo = qs.length? qs[0].no : null;
+  const w = st.reviewNo? byNo.get(st.reviewNo) : null;
+  const c = counts();
+  const sample = st.reviewMode==="sample";
+  return `<div class="app">
+    <div class="app-head" style="padding-bottom:6px">
+      <div class="hi"><div class="greet">复习</div><div class="date">错词优先 · 抽已会词防遗忘</div></div>
+      <div class="streak" style="background:#fff;color:var(--brand);border-color:#e3eaf9">${qs.length} 个待复习</div>
+    </div>
+    <div class="app-body">
+      <div class="seg" style="margin-bottom:12px">
+        <button data-act="review:queue" class="${sample?"":"on"}">复习队列</button>
+        <button data-act="review:sample" class="${sample?"on":""}">抽查已会</button>
+      </div>
+      ${w ? `
+      <div class="wordcard" data-act="flip" style="min-height:300px">
+        <div class="wordmeta">
+          ${wordState(w.no)===3?'<span class="chip bad">记错</span>':'<span class="chip warn">不熟</span>'}
+          <span>第 ${w.no} 个</span>
+        </div>
+        <div class="word-row">
+          <div class="word-big">${esc(w.w)}</div>
+          <button class="speak" data-act="say:${w.no}" aria-label="朗读单词"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6.5 8.5H4v7h2.5L11 19z"/><path d="M15.2 8.6a5 5 0 0 1 0 6.8"/><path d="M17.8 6a8.5 8.5 0 0 1 0 12"/></svg></button>
+        </div>
+        ${st.flipped
+          ? `<div class="phonetic">${esc(w.ph||"—")}</div>
+             <div class="gloss">${w.g.map(g=>{const [p,t]=posSplit(g);
+                return `<div class="g">${p?`<span class="pos">${esc(p)}</span>`:""}<span>${esc(t)}</span></div>`}).join("")}</div>${exHTML(w)}${tipsHTML(w)}`
+          : `<div class="flip-hint">点一下看释义</div>`}
+      </div>
+      <div style="display:flex;gap:8px;justify-content:center;margin:10px 0 12px">
+        <span class="chip">上次：${wordState(w.no)===3?"记错":"不熟"}</span>
+        <span class="chip">已复习 ${1+((w.no*13)%4)} 次</span>
+        <span class="chip">${sample?"抽查":"今天到期"}</span>
+      </div>
+      <div class="grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:9px">
+        <button class="btn ok" data-act="rmark:1">记得</button>
+        <button class="btn warn" data-act="rmark:2">还是不熟</button>
+        <button class="btn bad" data-act="rmark:3">又记错</button>
+      </div>` : `<div class="empty">队列清空了，休息一下</div>`}
+
+      <section class="card" style="margin-top:14px">
+        <h4>复习规则</h4>
+        <div class="rule" style="margin-bottom:8px"><span style="color:var(--bad)">●</span><div><b>记错</b>：1 天后必须再见面，权重最高</div></div>
+        <div class="rule" style="margin-bottom:8px"><span style="color:var(--warn)">●</span><div><b>不熟</b>：2 天后复习；连着两次记得才升级</div></div>
+        <div class="rule" style="margin-bottom:8px"><span style="color:var(--ok)">●</span><div><b>已会</b>：7 → 15 → 30 → 60 天，间隔越拉越长</div></div>
+        <div class="rule"><span style="color:var(--brand2)">◆</span><div>每天还会从已会词里<b>随机抽 10 个</b>，答错就降级</div></div>
+      </section>
+      <section class="card">
+        <h4>当前分布</h4>
+        <div class="stats">
+          <div><b style="color:var(--bad)">${c.wrong}</b><span>错词</span></div>
+          <div><b style="color:var(--warn)">${c.unsure}</b><span>不熟</span></div>
+          <div><b style="color:var(--ok)">${c.learned}</b><span>已会</span></div>
+          <div><b style="color:#9aa7ba">${c.unlearned}</b><span>未学</span></div>
+        </div>
+      </section>
+    </div>
+    ${tabbarHTML("review")}
+  </div>`;
+}
+
+/* ---------------- 周报 ---------------- */
+function reportHTML(){
+  const w = weekStat(), c = counts(), r = ratio();
+  const maxN = Math.max(...w.series.map(s=>s.n), 1);
+  const stars = Math.max(1, Math.min(5, Math.round(w.check*5/7)));
+  const doneQ = st.quizzes.filter(q=>q.done);
+  const avg = (()=>{
+    if(!doneQ.length) return 0;
+    const ps = doneQ.map(q=>{ const m = String(q.score).match(/(\d+)\s*\/\s*(\d+)/); return m ? +m[1]/+m[2]*100 : 0; });
+    return Math.round(ps.reduce((a,b)=>a+b,0)/ps.length);
+  })();
+  const pct = Math.round(c.learned/c.total*100);
+  const d0 = w.days[0], d6 = w.days[6];
+  const range = `${d0.getMonth()+1}.${d0.getDate()} – ${d6.getMonth()+1}.${d6.getDate()}`;
+  const cheer = w.check>=6 ? "几乎每天都来，你太稳了！" : w.check>=3 ? "坚持下来就是赢，继续保持！" : "这周有点忙也没关系，下周咱们慢慢来～";
+  const bars = w.series.map(s=>`<div class="col ${s.today?"today":""}">
+      <b>${s.n||""}</b>
+      <i style="height:${Math.max(4, Math.round(s.n/maxN*66))}px"></i>
+      <span>${s.label}</span></div>`).join("");
+  return `<div class="app">
+    <div class="app-head between">
+      <button class="icon-btn" data-act="tab:home">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <div style="text-align:center;flex:1"><b style="font-size:14px">本周报告</b>
+        <div class="muted" style="font-size:11px">${range}</div></div>
+      <button class="icon-btn" data-act="share">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/><path d="M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>
+      </button>
+    </div>
+    <div class="app-body">
+      <div class="hero">
+        <div class="wk">第 ${weekNo()} 周 · ${range}</div>
+        <div class="cheer">${cheer}</div>
+        <div class="stars">${[0,1,2,3,4].map(i=>`<i class="${i<stars?"on":""}">★</i>`).join("")}</div>
+        <div class="rstats">
+          <div><b>${w.check}<span style="font-size:12px;color:var(--mute)">/7</span></b><span>打卡天数</span></div>
+          <div><b>${w.nw}</b><span>新词</span></div>
+          <div><b>${w.rev}</b><span>复习词次</span></div>
+        </div>
+      </div>
+
+      <section class="card" style="margin-top:12px">
+        <h4>每天的努力 <span class="hint">今天高亮</span></h4>
+        <div class="bars">${bars}</div>
+      </section>
+
+      <section class="card">
+        <h4>自测情况 <span class="hint">按次数</span></h4>
+        ${r.n ? `<div style="display:flex;align-items:baseline;justify-content:space-between">
+          <div><b style="font-size:21px">${r.dn} / ${r.n}</b><span class="muted" style="font-size:12px"> 次完成</span></div>
+          <div style="font-size:12px;color:var(--sub)">平均 ${avg} 分</div>
+        </div>
+        <div class="bar" style="margin-top:10px"><i style="width:${r.pct}%"></i></div>
+        <div class="mini" style="margin-top:8px;font-size:11px;color:var(--mute)">学习进度比 <b style="color:var(--brand)">${r.pct}%</b> · 按已完成次数 ÷ 老师布置次数</div>`
+        : `<div style="font-size:12.5px;color:var(--sub);line-height:1.7">老师还没布置自测。<br><span style="color:var(--mute);font-size:11.5px">布置后在「自测」页登记范围，这里就有次数和平均分了。</span></div>`}
+      </section>
+
+      <section class="card">
+        <h4>累计成果</h4>
+        <div style="display:flex;align-items:baseline;justify-content:space-between">
+          <div><b style="font-size:21px">${c.learned}</b><span class="muted" style="font-size:12px"> 个词已会 · 全表 ${pct}%</span></div>
+          <div style="font-size:12px;color:var(--sub)">还剩 ${c.unlearned} 个</div>
+        </div>
+        <div class="bar" style="margin-top:10px"><i style="width:${pct}%;background:#1a7f4b"></i></div>
+      </section>
+
+      <section class="card">
+        <h4>下周小目标 <span class="hint">够得着就行</span></h4>
+        <div class="goal"><div class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5V5.5"/></svg></div><div class="tx">再背 <b>${Math.round(w.nw*0.9/10)*10 || 100}</b> 个新词<small>平均每天 ${Math.max(5,Math.round(w.nw*0.9/7))} 个，比这周稍多一点</small></div></div>
+        <div class="goal"><div class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4 0 6.2-2.7 6.2-6.2C18.2 11 12 4 12 4S5.8 11 5.8 15.8C5.8 19.3 8 22 12 22z"/></svg></div><div class="tx">打卡 <b>${Math.min(7, w.check+1)}</b> 天<small>${w.check>=6?"保持住就很棒":"比这周多一天就赢了"}</small></div></div>
+        <div class="goal"><div class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.3 2.5 2.5 4.7-5"/></svg></div><div class="tx">完成老师安排的自测<small>写完拍照存进来就行</small></div></div>
+      </section>
+
+      <section class="card">
+        <h4>写给你的一句话</h4>
+        <div style="font-size:13px;line-height:1.8;color:#33415c">
+          ${pct>=50?`你已经背会一半以上的词表了（${pct}%），这个速度保持下去，期末前能过一遍。`:`你已经背会 ${c.learned} 个词，虽然还不到一半，但每个词都是自己一个一个啃下来的。`}
+          ${r.n?`老师布置的自测，你完成了 ${r.dn} 次。`:"老师布置自测后，记得来记一笔。"}
+          别急着和别人比，和上周的自己比就够了。
+        </div>
+      </section>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:4px 0 6px">
+        <button class="btn ghost" data-act="print">打印这周报告</button>
+        <button class="btn primary" data-act="share">发给家长看</button>
+      </div>
+    </div>
+    ${tabbarHTML("home")}
+  </div>`;
+}
+function weekNo(){
+  const y = new Date(TODAY.getFullYear(),0,1);
+  return Math.ceil(((TODAY - y)/86400000 + y.getDay()+1)/7);
+}
+
+/* ---------------- 设置 ---------------- */
+function settingsHTML(){
+  const s = st.settings;
+  return `<div class="sheet-mask" data-act="close-settings">
+    <div class="sheet">
+      <div class="grab"></div>
+      <h3>每日设置</h3>
+      <div class="sub">改完立刻生效，背单词和今日任务都按这个来</div>
+      <div class="two">
+        <div class="field"><label>每天学新词</label><input type="number" id="setNew" min="1" max="100" value="${s.dailyNew}"></div>
+        <div class="field"><label>每天抽查已会</label><input type="number" id="setSample" min="0" max="60" value="${s.sample}"></div>
+      </div>
+      <div class="field"><label>每天复习上限</label><input type="number" id="setRev" min="10" max="300" value="${s.reviewCap}"></div>
+      <div class="field"><label>周报提醒</label>
+        <select id="setReport">
+          <option ${s.reportDay.startsWith("周日")?"selected":""}>周日 20:00</option>
+          <option ${s.reportDay.startsWith("周五")?"selected":""}>周五 20:00</option>
+          <option>关闭提醒</option>
+        </select>
+      </div>
+      <div style="background:#f7f9fd;border-radius:12px;padding:11px 13px;font-size:11.5px;color:var(--sub);line-height:1.7;margin-bottom:12px">
+        数据保存在<b>这台电脑</b>；手机连同一个 WiFi 打开同一地址，看到的是同一份进度。
+      </div>
+      <button class="btn primary" data-act="save-settings">保存</button>
+    </div>
+  </div>`;
+}
+
+
+function tabbarHTML(active){
+  const items = TABS.filter(t=>t.nav!==false).map(t=>`<button class="${t.id===active?"on":""}" data-act="tab:${t.id}">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${t.icon}</svg>
+    <span>${t.label}</span></button>`).join("");
+  return `<nav class="tabbar">${items}</nav>`;
+}
+function detailHTML(){
+  if(!st.detail) return "";
+  const w = byNo.get(st.detail), s = wordState(w.no);
+  return `<div class="sheet-mask" data-act="close-detail">
+    <div class="sheet">
+      <div class="grab"></div>
+      <h3 style="display:flex;align-items:center;gap:8px">${esc(w.w)} ${stateChip(s)}</h3>
+      <div class="sub">第 ${w.no} 个 · ${esc(w.ph||"无音标")}</div>
+      <div class="gl">${w.g.map(g=>{const [p,t]=posSplit(g);
+         return `<div style="margin-bottom:4px">${p?`<span class="pos">${esc(p)}</span>`:""}${esc(t)}</div>`}).join("")}</div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+        <button class="btn ok sm" data-act="dmark:1">已会</button>
+        <button class="btn warn sm" data-act="dmark:2">不熟</button>
+        <button class="btn bad sm" data-act="dmark:3">记错</button>
+      </div>
+      <button class="btn ghost sm" style="width:100%;margin-top:9px" data-act="jump">去背这个词</button>
+    </div>
+  </div>`;
+}
+
+/* ---------------- 渲染 ---------------- */
+const screen = $("#screen"), notes = $("#notes"), tabs = $("#tabs");
+function renderTabs(){
+  tabs.innerHTML = TABS.map(t=>`<button class="${t.id===st.tab?"on":""}" data-act="tab:${t.id}">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${t.icon}</svg>
+    ${t.label}</button>`).join("");
+}
+function render(){
+  const map = {home:homeHTML, study:studyHTML, list:listHTML, quiz:quizHTML, review:reviewHTML, report:reportHTML};
+  screen.innerHTML = map[st.tab]();
+  if(st.tab!=="list") screen.insertAdjacentHTML("beforeend", detailHTML());
+  if(st.sheet==="settings") screen.insertAdjacentHTML("beforeend", settingsHTML());
+  notes.innerHTML = `<div class="note-card"><h3>本页设计要点</h3><ul>${NOTES[st.tab].map(x=>`<li>${x}</li>`).join("")}</ul></div>
+    <div class="note-card"><h3>配色</h3>
+      <div class="swatches">
+        <span class="sw" style="background:#1f3a8a"></span><span class="sw" style="background:#3b5bdb"></span>
+        <span class="sw" style="background:#f97316"></span><span class="sw" style="background:#15a34a"></span>
+        <span class="sw" style="background:#e8971a"></span><span class="sw" style="background:#dc3b3b"></span>
+        <span class="sw" style="background:#f4f6fb"></span>
+      </div>
+      <div class="mini" style="margin-top:8px">深蓝为主色（稳、耐看），状态用绿/橙/红，整页底色 #f4f6fb。</div></div>
+    <div class="note-card"><h3>说明</h3>
+      <div class="mini">词目严格取自老师 PDF（序号 1–1604）；音标来自课标数据合并，仅作参照。<br>
+      这里只是设计稿：进度、打卡、照片都只在本页演示，不保存。</div></div>`;
+  renderTabs();
+}
+
+/* ---------------- 交互 ---------------- */
+function toast(msg){
+  const old = screen.querySelector(".toast"); if(old) old.remove();
+  const el = document.createElement("div"); el.className = "toast"; el.textContent = msg;
+  screen.appendChild(el); setTimeout(()=>el.remove(), 1600);
+}
+function mark(no, v){
+  const first = !st.marks.has(no);          // 这一词第一次标记 = 今天新学
+  if(v===1) st.marks.set(no,1); else st.marks.set(no,v);
+  const k = iso(TODAY), d = Object.assign({new:0, rev:0, quiz:0}, st.daily[k] || {});
+  if(first) d.new++; else d.rev++;
+  st.daily[k] = d;
+  if(st.tab==="study"){ st.studyNo = nextNo(no); st.flipped = false; }
+}
+function nextNo(no){
+  for(let i=no+1;i<=1604;i++) if(!st.marks.has(i)) return i;
+  for(let i=1;i<no;i++) if(!st.marks.has(i)) return i;
+  return Math.min(no+1,1604);
+}
+
+screen.addEventListener("click", e=>{
+  const stop = e.target.closest("[data-stop]"); if(stop && stop.contains(e.target) && !e.target.closest("[data-act]")) {}
+  const el = e.target.closest("[data-act]");
+  if(!el) return;
+  const [act, arg] = el.dataset.act.split(":");
+  if(act==="tab"){
+    st.tab = arg; st.flipped=false; st.detail=null; st.sheet=null; render(); return;
+  }
+  if(act==="flip"){ st.flipped = !st.flipped; render(); return; }
+  if(act==="say"){ const sp = byNo.get(+arg); if(sp){ say(sp.w); } else { e.stopPropagation(); } return; }
+  if(act==="exsay"){ e.stopPropagation(); const sp = byNo.get(+arg); if(sp && sp.ex && sp.ex[0]) say(sp.ex[0].en); return; }
+  if(act==="explain"){ e.stopPropagation(); const sp = byNo.get(+arg); if(sp) explain(sp); return; }
+  if(act==="mark"){ mark(st.studyNo, +arg); toast(+arg===1?"已记住 ✔":+arg===2?"标记为不熟":"标记为记错"); render(); return; }
+  if(act==="filter"){ st.filter = arg; st.show=120; render(); return; }
+  if(act==="more"){ st.show += 200; $("#wordlist").innerHTML = listRowsHTML(); return; }
+  if(act==="open"){ st.detail = +arg; render(); return; }
+  if(act==="close-detail"){ if(e.target.closest(".sheet")) return; st.detail=null; render(); return; }
+  if(act==="dmark"){ mark(st.detail, +arg); st.detail=null; toast("已更新"); render(); return; }
+  if(act==="jump"){ st.studyNo = st.detail; st.detail=null; st.tab="study"; st.flipped=false; render(); return; }
+  if(act==="checkin"){ st.checkins.add(iso(TODAY)); toast("打卡成功 · 连续 "+streak()+" 天"); render(); return; }
+  if(act==="settings"){ st.sheet = st.sheet==="settings" ? null : "settings"; render(); return; }
+  if(act==="close-settings"){ if(e.target.closest(".sheet")) return; st.sheet=null; render(); return; }
+  if(act==="save-settings"){
+    const g = id => Math.max(0, Math.min(999, +(val(id)||0)));
+    st.settings.dailyNew = Math.max(1, g("setNew") || 15);
+    st.settings.sample   = g("setSample");
+    st.settings.reviewCap= Math.max(10, g("setRev") || 60);
+    st.settings.reportDay = val("setReport") || st.settings.reportDay;
+    st.sheet = null; toast("设置已保存"); render(); return;
+  }
+  if(act==="task"){ st.tasks[arg] = !st.tasks[arg]; render(); return; }
+  if(act==="share"){ toast("周报已生成长图，可发给家长（设计稿演示）"); return; }
+  if(act==="demo"){ seedDemo(); toast("已填充演示进度"); render(); return; }
+  if(act==="reset"){ st.marks.clear(); st.checkins.clear(); st.quizzes=[]; st.quizDraft=null; st.detail=null; st.flipped=false; st.tab="home"; st.studyNo=1; render(); return; }
+  if(act==="mode"){ st.qmode=arg; el.parentNode.querySelectorAll("button").forEach(b=>b.classList.toggle("on", b===el)); return; }
+  if(act==="order"){ st.qorder=arg; el.parentNode.querySelectorAll("button").forEach(b=>b.classList.toggle("on", b===el)); return; }
+  if(act==="gen"){ genQuiz(); return; }
+  if(act==="back-quiz"){ st.quizDraft=null; st.sheet=null; render(); return; }
+  if(act==="print"){ window.print(); return; }
+  if(act==="rv"){ st.rev[+arg] = !(st.rev||{})[+arg]; const y=window.scrollY; render(); window.scrollTo(0,y); return; }
+  if(act==="jd"){ const p2 = el.dataset.act.split(":"); st.sol[+p2[2]] = +p2[1]; const y2=window.scrollY; render(); window.scrollTo(0,y2); return; }
+  if(act==="insave"){ saveInline(); return; }
+  if(act==="done-sheet"){ st.sheet="done"; render(); return; }
+  if(act==="close-sheet"){ if(e.target.closest(".sheet")) return; st.sheet=null; render(); return; }
+  if(act==="save-quiz"){ saveQuiz(); return; }
+  if(act==="play"){ genQuiz(true); return; }
+  if(act==="rec"){ st.recOpen = +arg; render(); return; }
+  if(act==="rec-close"){ st.recOpen = null; render(); return; }
+  if(act==="playrec"){
+    const q = st.recOpen!==null ? st.quizzes[st.recOpen] : null;
+    if(q){ draftFromRec(q); st.recOpen = null; render(); }
+    return;
+  }
+  if(act==="reprint"){
+    const q = st.recOpen!==null ? st.quizzes[st.recOpen] : null;
+    if(q){ draftFromRec(q); st.recOpen = null; st.sheet = null; render(); }
+    return;
+  }
+  if(act==="recdone"){
+    const q = st.recOpen!==null ? st.quizzes[st.recOpen] : null;
+    if(q){ draftFromRec(q); st.recOpen = null; st.sheet = "done"; render(); }
+    return;
+  }
+  if(act==="reveal"){ if(st.play){ st.play.show = true; render(); } return; }
+  if(act==="play-quit"){ st.play = null; render(); return; }
+  if(act==="play-skip"){ if(st.play){ st.play.wrong.push(st.play.items[st.play.i].no); nextPlay(); } return; }
+  if(act==="play-retry"){ if(st.play){
+      const d = st.play, items = d.wrong.map(no=>({no}));
+      st.play = {title:d.title, from:d.from, to:d.to, mode:d.mode, order:d.order,
+                 items, i:0, show:false, right:[], wrong:[], done:false}; render();
+    } return; }
+  if(act==="play-save"){ if(st.play){ savePlay(); } return; }
+  if(act==="judge"){
+    const v = +arg;
+    if(st.play && st.play.show){
+      const no = st.play.items[st.play.i].no;
+      st.marks.set(no, v === 1 ? 1 : 3);
+      if(v === 1) st.play.right.push(no); else st.play.wrong.push(no);
+      nextPlay();
+    }
+    return;
+  }
+  if(act==="wtoggle"){
+    const no = +arg;
+    if(st.wrongPick.has(no)) st.wrongPick.delete(no); else st.wrongPick.add(no);
+    refreshWrongPick(); return;
+  }
+  if(act==="review"){ st.reviewMode=arg; st.reviewNo=null; st.flipped=false; render(); return; }
+  if(act==="rmark"){
+    const no = st.reviewNo; const v = +arg;
+    st.marks.set(no, v);
+    const qs = queue().filter(w=>w.no!==no);
+    st.reviewNo = qs.length? qs[0].no : null; st.flipped=false;
+    toast(v===1?"记得 ✔":v===2?"继续保持":"已降级为记错"); render(); return;
+  }
+});
+
+screen.addEventListener("input", e=>{
+  if(e.target.id==="q"){
+    st.q = e.target.value; st.show=120;
+    $("#wordlist").innerHTML = listRowsHTML();
+  }
+  if(e.target.id==="photo" && e.target.files && e.target.files[0]){
+    const f = e.target.files[0];
+    const img = document.createElement("img");
+    img.src = URL.createObjectURL(f);
+    img.style.cssText = "width:100%;border-radius:10px;display:block";
+    const box = screen.querySelector("#photothumb"); if(box){ box.innerHTML=""; box.appendChild(img); }
+  }
+});
+
+document.addEventListener("keydown", e=>{
+  if(e.target.tagName==="INPUT"||e.target.tagName==="SELECT") return;
+  if(st.tab==="study"){
+    if(e.key==="1"){ mark(st.studyNo,1); toast("已记住 ✔"); render(); }
+    if(e.key==="2"){ mark(st.studyNo,2); toast("标记为不熟"); render(); }
+    if(e.key==="3"){ mark(st.studyNo,3); toast("标记为记错"); render(); }
+    if(e.key===" "){ e.preventDefault(); st.flipped=!st.flipped; render(); }
+  }
+  if(st.tab==="review" && st.reviewNo){
+    if(e.key==="1"){ st.marks.set(st.reviewNo,1); const qs=queue().filter(w=>w.no!==st.reviewNo); st.reviewNo=qs.length?qs[0].no:null; st.flipped=false; render(); }
+  }
+});
+
+function genQuiz(online){
+  const title = (val("qtitle")||"单词自测").trim() || "单词自测";
+  let from = Math.max(1, Math.min(1604, +(val("qfrom")||1)));
+  let to = Math.max(1, Math.min(1604, +(val("qto")||40)));
+  if(to < from) [from,to] = [to,from];
+  const mode = st.qmode || "英→汉";
+  const order = st.qorder || "顺序";
+  let items = WORDS.filter(w=>w.no>=from && w.no<=to);
+  if(order==="乱序") items = items.slice().sort(()=>Math.random()-.5);
+  st.wrongPick = new Set(); st.rev = {}; st.sol = {};
+  st.quizDraft = {title, from, to, mode, order, items};
+  st.sheet = null;
+  if(online){ startPlay(); return; }
+  render();
+}
+function nextPlay(){
+  const d = st.play;
+  d.i++; d.show = false;
+  if(d.i >= d.items.length){ d.done = true; }
+  render();
+}
+function savePlay(){
+  const d = st.play, total = d.items.length, right = d.right.length;
+  st.quizzes.push({title:d.title, from:d.from, to:d.to, mode:d.mode, done:true, kind:"online",
+                   score:`${right}/${total}`, at:`${TODAY.getMonth()+1}-${TODAY.getDate()}`,
+                   wrong:d.wrong.slice()});
+  st.quizWrong = d.wrong.slice();
+  const kq = iso(TODAY), dq = Object.assign({new:0, rev:0, quiz:0}, st.daily[kq] || {});
+  dq.quiz++; st.daily[kq] = dq;
+  st.play = null; st.tab = "quiz";
+  toast("已记录 · 错词排到复习队列最前面"); render();
+}
+function saveInline(){
+  const d = st.quizDraft; if(!d) return;
+  const sol = st.sol || {};
+  const done = d.items.filter(it=>sol[it.no]!==undefined);
+  if(!done.length){ toast("先揭开几个谜底、判一下记得不记得"); return; }
+  const wrong = done.filter(it=>sol[it.no]===0).map(it=>it.no);
+  const total = done.length;
+  st.quizzes.push({title:d.title, from:d.from, to:d.to, mode:d.mode, order:d.order, done:true, kind:"inline",
+                   score:`${total-wrong.length}/${total}`, at:`${TODAY.getMonth()+1}-${TODAY.getDate()}`, wrong});
+  wrong.forEach(n=>st.marks.set(n,3));
+  st.quizWrong = wrong;
+  const kq = iso(TODAY), dq = Object.assign({new:0, rev:0, quiz:0}, st.daily[kq] || {});
+  dq.quiz++; st.daily[kq] = dq;
+  st.quizDraft = null; st.sheet = null; st.tab = "quiz"; st.rev = {}; st.sol = {};
+  toast(`已保存 · ${total-wrong.length}/${total} 记得${wrong.length?"，错词进入复习队列":""}`);
+  render();
+}
+function saveQuiz(){
+  const d = st.quizDraft;
+  const nos = [...st.wrongPick];
+  const total = d.items.length;
+  st.quizzes.push({title:d.title, from:d.from, to:d.to, mode:d.mode, order:d.order, done:true, kind:"paper",
+                   score:`${Math.max(0,total-nos.length)}/${total}`, at:`${TODAY.getMonth()+1}-${TODAY.getDate()}`,
+                   wrong:nos});
+  nos.forEach(n=>st.marks.set(n,3));
+  st.quizWrong = nos;
+  const kq = iso(TODAY), dq = Object.assign({new:0, rev:0, quiz:0}, st.daily[kq] || {});
+  dq.quiz++; st.daily[kq] = dq;
+  st.quizDraft = null; st.sheet = null; st.tab = "quiz";
+  toast("已保存 · 错词进入复习队列"); render();
+}
+
+/* 初始化：预填一份演示进度，方便直接看效果；地址后加 #report / #quiz 可直达 */
+seedDemo();
+const hash0 = location.hash.replace("#","");
+if(TABS.some(t=>t.id===hash0)) st.tab = hash0;
+if(hash0==="settings") st.sheet = "settings";
+render();
+</script>
+</body>
+</html>
